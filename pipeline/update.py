@@ -8,7 +8,8 @@
 
 A problem with one source never blocks the others: it is written to state/status.json and
 the last good data for that source stays in use. Exit code 1 means nothing may be published.
-Usage: python -I pipeline/update.py [--only CC,CC] [--no-partners]
+Usage: python -I pipeline/update.py [--only CC,CC] [--force CC,CC or all] [--no-partners]
+--force downloads and rebuilds those countries even when nothing is new (tests a source end to end).
 """
 import json, os, shutil, signal, sys, time, traceback
 from concurrent.futures import ThreadPoolExecutor
@@ -61,7 +62,7 @@ def too_slow(*_):
 signal.signal(signal.SIGALRM, too_slow)
 
 
-def official(only, issues, done):
+def official(only, issues, done, force=()):
     sj = WORK / "sources.json"
     have = read(sj, {})
     todo = [cc for cc in fetch.CHECK if not only or cc in only]
@@ -76,7 +77,7 @@ def official(only, issues, done):
     for cc, i, err in found:
         if err:
             issues[cc] = "could not check for new data: " + err; log(cc, issues[cc]); continue
-        if i["version"] == have.get(cc, {}).get("version"):
+        if i["version"] == have.get(cc, {}).get("version") and not {cc, "ALL"} & set(force):
             continue
         log(f"{cc}: new release {i['version']} (was {have.get(cc, {}).get('version')})")
         counts, kept = WORK / f"counts/{cc}.json", None
@@ -186,7 +187,7 @@ def main():
     old = read(META, None)
     if old is None:
         raise SystemExit("no earlier meta.json: restore the state bundle first")
-    official(only, issues, done)
+    official(only, issues, done, [c.strip().upper() for c in arg("--force").split(",") if c.strip()])
     if not only:
         towers(issues, done)
         try:
