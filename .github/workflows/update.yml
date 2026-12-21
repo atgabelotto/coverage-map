@@ -1,0 +1,76 @@
+name: Update coverage data
+on:
+  schedule:
+    - cron: "17 4 3 * *"   # the 3rd of every month, 04:17 UTC
+  workflow_dispatch:
+    inputs:
+      republish:
+        description: "Only republish the page and plan files (no new data)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        id: tip
+        with: { path: ~/tippecanoe-bin, key: tippecanoe-2.82.0-u24 }
+      - name: Build tippecanoe
+        if: steps.tip.outputs.cache-hit != 'true'
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq libsqlite3-dev zlib1g-dev
+          git clone -q --depth 1 --branch 2.82.0 https://github.com/felt/tippecanoe /tmp/t
+          make -s -j4 -C /tmp/t tippecanoe
+          mkdir -p ~/tippecanoe-bin && cp /tmp/t/tippecanoe ~/tippecanoe-bin/
+      - run: echo "$HOME/tippecanoe-bin" >> "$GITHUB_PATH"
+      - name: Restore the last good data
+        run: |
+          gh release download --pattern 'state.tar.gz*' --dir /tmp/state
+          cat /tmp/state/state.tar.gz* > /tmp/state.tgz
+          tar -xzf /tmp/state.tgz && ls data/work | head -40
+      - name: Check sources and rebuild
+        if: ${{ !inputs.republish }}
+        env:
+          OPENCELLID_KEY: ${{ secrets.OPENCELLID_KEY }}
+        run: python -I pipeline/update.py
+      - name: Rebuild the page and plans only
+        if: ${{ inputs.republish }}
+        run: python -I pipeline/build.py
+      - name: Publish
+        run: |
+          tag="v$(date -u +%Y%m%d-%H%M)"
+          python -I pipeline/release.py "$tag" out
+          git config user.name "coverage-map updater"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p state && touch state/.gitkeep
+          git add plans state && { git diff --cached --quiet || git commit -qm "Data update $tag"; }
+          git push -q
+          gh release create "$tag" out/* --title "Map data $tag" --notes-file <(python3 -c "
+          import json,pathlib
+          p=pathlib.Path('state/status.json'); s=json.loads(p.read_text()) if p.exists() else {}
+          print('\n'.join('- '+x for x in s.get('updated',[])) or 'Page and plan files.')
+          if s.get('problems'): print('\nKept the last good data for:\n'+'\n'.join(f'- {k}: {v[\"what\"]}' for k,v in s['problems'].items()))")
+      - name: Remove releases older than the last six
+        run: |
+          gh release list --limit 50 --json tagName --jq '.[].tagName' | grep -E '^v[0-9]{8}-[0-9]{4}$' | sort -r | tail -n +7 |
+            while read -r t; do gh release delete "$t" --yes --cleanup-tag; done
+      - name: Report problems by mail
+        # published anyway with the last good data; a red run makes GitHub send a mail
+        if: ${{ !inputs.republish }}
+        run: |
+          python3 - <<'PY'
+          import json
+          p = json.load(open("state/status.json"))["problems"]
+          for k, v in p.items(): print(f"::warning::{k}: {v['what']} (run {v['runs']} in a row)")
+          raise SystemExit(any(v["runs"] == 1 or v["runs"] % 6 == 0 for v in p.values()))
+          PY
