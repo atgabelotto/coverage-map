@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roaming coverage map</title>
+<meta name="description" content="Check where an international roaming or eSIM plan has coverage on your trip, and compare plans, using official regulator coverage data for each partner network.">
+<meta property="og:title" content="Where does my plan work?">
+<meta property="og:description" content="Check a roaming or travel eSIM plan against your trip: coverage at every stop and along the road, compared across plans, from official regulator data.">
+<meta property="og:image" content="https://coverage.689505.com/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sea:#bfe3ee;--land:#fbfbf2;--ink:#13242e;--soft:#4a5d68;--line:#d9d6c4;--g4:#1b6e9b;--g5:#d6127e;--g3:#e3a008;--sat:#6d4bc4;--none:#c0392b;--ok:#1f7a4d;--warn:#a8551b;--ca:#1d5fa8;--cb:#d9730d;--both:#8fa39a}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{font:15.5px/1.5 Overpass,system-ui,sans-serif;color:var(--ink);background:var(--sea);display:grid;grid-template-columns:minmax(320px,400px) minmax(0,1fr);overflow:hidden}
+aside{background:var(--land);border-right:1px solid var(--line);overflow-y:auto;padding:20px 20px 28px;z-index:2}
+h1{font-size:30px;line-height:1.05;margin:0 0 6px;font-weight:800}
+.sub{color:var(--soft);font-size:14px;margin:0 0 14px}
+h2{font-size:13px;font-weight:800;margin:20px 0 8px;color:var(--soft)}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);border:1.5px solid var(--ink);border-radius:10px;overflow:hidden;margin-bottom:4px}
+.tabs button{font:inherit;font-weight:800;font-size:15px;min-height:44px;border:0;background:#fff;color:var(--ink);cursor:pointer}
+.tabs button+button{border-left:1.5px solid var(--ink)}
+.tabs button[aria-pressed=true]{background:var(--ink);color:#fff}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{font:inherit;font-weight:600;font-size:14.5px;min-height:40px;padding:6px 12px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);border-radius:20px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+button:focus-visible,select:focus-visible,input:focus-visible,.cc:focus-visible{outline:3px solid var(--g5);outline-offset:2px}
+select{font:inherit;font-size:16px;min-height:40px;width:100%;border:1.5px solid var(--ink);border-radius:6px;background:#fff;padding:4px 8px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin-top:10px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+.legend i.ln{height:4px;width:18px;vertical-align:3px;border-radius:2px}
+.cc{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:10px;cursor:pointer}
+.cc[aria-current=true]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.cc h3{margin:0 0 4px;font-size:17px;display:flex;justify-content:space-between;gap:8px}
+.cc h3 span{font-size:13px;font-weight:600;color:var(--soft)}
+.bar{display:flex;height:10px;border-radius:5px;overflow:hidden;background:#e9e7db;margin:8px 0 6px}
+.bar b{display:block}
+.nets{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px}
+.net{font-size:13px;padding:1px 8px;border-radius:10px;border:1px solid var(--ok);color:var(--ok);white-space:nowrap}
+.net.assumed{border-style:dashed;border-color:var(--warn);color:var(--warn)}
+.fine{font-size:13px;color:var(--soft);margin:6px 0 0}
+.fine a,.note a{color:var(--ink)}
+input[type=search]{font:inherit;font-size:16px;min-height:40px;width:100%;border:1.5px solid var(--ink);border-radius:6px;padding:4px 10px;background:#fff}
+.tier,.cc h3 .tier{font-size:12px;font-weight:600;padding:0 7px;border-radius:9px;color:#fff;background:var(--ok);margin-left:6px;vertical-align:2px}
+.tier.est{background:var(--warn)}.tier.town{background:#5d6d2f}
+.note{font-size:13.5px;background:#fff6e8;border-left:3px solid var(--warn);padding:8px 10px;margin:12px 0 0}
+.row{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:end}
+.row label{font-size:13px;font-weight:800;color:var(--soft);display:block;margin-bottom:4px}
+.icon{font:inherit;font-weight:800;min-width:40px;min-height:40px;border:1.5px solid var(--ink);border-radius:6px;background:#fff;cursor:pointer;color:var(--ink)}
+.check{display:flex;gap:8px;align-items:flex-start;font-size:14px;margin-top:10px}
+.check input{width:18px;height:18px;margin-top:2px;accent-color:var(--ink)}
+/* trip */
+.combo{position:relative}
+.combo ul{position:absolute;left:0;right:0;top:100%;margin:2px 0 0;padding:4px 0;list-style:none;background:#fff;border:1.5px solid var(--ink);border-radius:6px;z-index:5;box-shadow:0 6px 18px #0002;max-height:320px;overflow:auto}
+.combo li{padding:7px 10px;cursor:pointer;line-height:1.3}
+.combo li small{color:var(--soft)}
+.combo li[aria-selected=true],.combo li:hover{background:#eef4f6}
+#stops{list-style:none;margin:10px 0 0;padding:0}
+#stops li{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 6px 6px 8px;margin-bottom:6px}
+#stops .n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;font-weight:800;display:grid;place-items:center}
+#stops .nm{flex:1;line-height:1.25}
+#stops .nm small{display:block;color:var(--soft);font-size:12.5px}
+#stops button{font:inherit;width:32px;height:32px;border:1px solid var(--line);border-radius:6px;background:#fff;cursor:pointer;color:var(--ink)}
+#stops button:disabled{opacity:.3;cursor:default}
+.hint{font-size:13px;color:var(--soft);margin:6px 0 0}
+.rank{list-style:none;margin:0;padding:0}
+.rank button{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:8px;cursor:pointer}
+.rank button[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.rank b.nm{font-size:16px}
+.best{font-size:12px;font-weight:800;padding:0 7px;border-radius:9px;color:#fff;background:var(--ok);margin-left:6px;vertical-align:2px}
+.score{float:right;font-size:20px;font-weight:800}
+.score small{font-size:12px;color:var(--soft);font-weight:600}
+table.st{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}
+table.st th,table.st td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:center}
+table.st th:first-child,table.st td:first-child{text-align:left}
+table.st th{font-size:12.5px;color:var(--soft)}
+.b{display:inline-block;min-width:34px;font-size:12px;font-weight:800;padding:1px 6px;border-radius:9px;color:#fff}
+.b5{background:var(--g5)}.b4{background:var(--g4)}.b3{background:var(--g3);color:var(--ink)}.bs{background:var(--sat)}.bn{background:var(--none)}.bx{background:#9aa0a3}.bl{background:#fff;color:var(--warn);border:1px dashed var(--warn)}
+.leg{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin-bottom:8px;font-size:14px}
+.leg h3{font-size:14.5px;margin:0 0 4px}
+.leg ul{margin:4px 0 0;padding-left:18px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.btn{font:inherit;font-weight:800;font-size:14.5px;min-height:40px;padding:6px 14px;border:1.5px solid var(--ink);border-radius:20px;background:#fff;color:var(--ink);cursor:pointer}
+.btn.primary{background:var(--ink);color:#fff}
+.empty{background:#fff;border:1px dashed var(--line);border-radius:8px;padding:14px;color:var(--soft);font-size:14px;margin-top:12px}
+.pin{width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font:800 13px/26px Overpass,system-ui,sans-serif;text-align:center;border:2px solid #fff;box-shadow:0 1px 4px #0006}
+#map{height:100%}
+.maplibregl-popup-content{font:14px/1.4 Overpass,system-ui,sans-serif;color:var(--ink)}
+.maplibregl-popup-content ul{margin:4px 0;padding-left:16px}
+#status{position:absolute;right:12px;bottom:34px;background:var(--land);padding:6px 10px;border-radius:6px;font-size:13px;box-shadow:0 1px 4px #0003;max-width:calc(100% - 24px)}
+[hidden]{display:none!important}
+#locate{position:absolute;left:12px;top:12px;z-index:3;font:inherit;font-weight:800;font-size:14.5px;min-height:40px;padding:6px 14px;border:1.5px solid var(--ink);border-radius:20px;background:#fff;color:var(--ink);cursor:pointer;box-shadow:0 1px 4px #0003}
+#spot{position:absolute;left:12px;top:62px;z-index:3;width:min(320px,calc(100% - 24px));max-height:calc(100% - 120px);overflow:auto;background:var(--land);border:1px solid var(--line);border-radius:10px;padding:12px 14px;box-shadow:0 4px 16px #0003;font-size:14px}
+#spot h3{margin:0 0 4px;font-size:16px;display:flex;justify-content:space-between;gap:8px}
+#spot h3 button{border:0;background:none;font-size:18px;cursor:pointer;color:var(--ink);padding:0 4px}
+#spot ul{margin:4px 0 8px;padding-left:18px}
+.pl{display:flex;justify-content:space-between;gap:8px;padding:2px 0;border-top:1px solid var(--line)}
+.me{width:16px;height:16px;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 0 0 6px #1a73e855}
+details.off{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+details.off summary{font-weight:800;cursor:pointer}
+details.off .row2{display:flex;gap:8px;margin-top:8px}
+details.off .row2 select{flex:1}
+#offlist{font-size:13.5px;margin:8px 0 0;padding-left:18px}
+@media(max-width:760px){body{grid-template-columns:minmax(0,1fr);grid-template-rows:50vh minmax(0,1fr)}aside{order:2;border-right:0;border-top:1px solid var(--line)}#wrap{order:1}}
+</style>
+</head>
+<body>
+<aside>
+<h1>Where does my plan work?</h1>
+<p class="sub" id="cclist"></p>
+
+<div class="tabs" id="tabs" role="group" aria-label="Mode">
+  <button type="button" data-m="trip">Trip</button>
+  <button type="button" data-m="compare">Compare</button>
+  <button type="button" data-m="explore">Explore</button>
+</div>
+
+<!-- TRIP -->
+<section id="p-trip" hidden>
+  <h2>Your stops</h2>
+  <div class="combo">
+    <input id="cityq" type="search" placeholder="Add a city, e.g. Lisbon" aria-label="Add a stop" autocomplete="off"
+      role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="citylist">
+    <ul id="citylist" role="listbox" hidden></ul>
+  </div>
+  <p class="hint">Or click the map to drop a pin.</p>
+  <ol id="stops"></ol>
+
+  <h2>Plans to check</h2>
+  <div class="seg" id="tripplans" role="group" aria-label="Plans to check"></div>
+  <label class="check"><input type="checkbox" id="roads" checked><span>Follow roads between stops (routes from the public OSRM router, OpenStreetMap data). Legs over 1,000 km count as flights and aren't checked.</span></label>
+
+  <div id="tripout" aria-live="polite"></div>
+</section>
+
+<!-- COMPARE -->
+<section id="p-compare" hidden>
+  <h2>Pick two plans</h2>
+  <div class="row">
+    <div><label for="cmpa">Plan A</label><select id="cmpa"></select></div>
+    <button type="button" class="icon" id="swap" aria-label="Swap plans A and B" title="Swap">⇄</button>
+    <div><label for="cmpb">Plan B</label><select id="cmpb"></select></div>
+  </div>
+  <label class="check"><input type="checkbox" id="cmp5"><span>Compare 5G only</span></label>
+  <div class="legend" id="cmplegend"></div>
+  <h2>Countries</h2>
+  <div id="cmpcards"></div>
+</section>
+
+<!-- EXPLORE -->
+<section id="p-explore" hidden>
+  <h2>Plan</h2>
+  <div class="seg" id="plans" role="group" aria-label="Plan"></div>
+  <h2>Or one network</h2>
+  <select id="opsel" aria-label="Show one network"></select>
+  <div class="legend"><span><i style="background:var(--g5)"></i>5G</span><span><i style="background:var(--g4)"></i>4G only</span><span><i style="background:var(--g3)"></i>2G/3G only (slow)</span><span><i style="background:var(--sat)"></i>Satellite</span></div>
+  <div id="plannote"></div>
+  <h2>Countries</h2>
+  <input id="q" type="search" placeholder="Find a country" aria-label="Find a country" autocomplete="off" style="margin-bottom:10px">
+  <div id="countries"></div>
+  <p class="fine" id="more"></p>
+</section>
+
+<details class="off" id="offline">
+  <summary>Save maps for offline use</summary>
+  <p class="fine" id="offnote">Save a country's coverage on this device before you travel, so the map and trip checks work without data.</p>
+  <div class="row2"><select id="offcc" aria-label="Country to save"></select><button type="button" class="btn" id="offsave">Save</button></div>
+  <p class="fine" id="offprog" aria-live="polite"></p>
+  <ul id="offlist"></ul>
+  <button type="button" class="btn" id="offclear" style="min-height:32px;margin-top:6px" hidden>Clear offline data</button>
+</details>
+
+<p class="fine" style="margin-top:22px">Official coverage is outdoor and predicted by the carriers, filed with each regulator. "Towns only" countries report coverage inside towns and villages, so roads between them show as no data. Paler shading marks estimates built from licensed base station sites or OpenCelliD cell tower locations (CC BY-SA 4.0), not official maps. Indoor service, congestion and plan speed limits differ. Partner networks marked with a dashed outline are assumed: the plan provider does not name them. City names from GeoNames (CC BY 4.0). Routes © OpenStreetMap contributors. Built <span id="built"></span>.</p>
+</aside>
+<div id="wrap" style="position:relative;height:100%"><div id="map"></div>
+<button type="button" id="locate">◎ Am I covered here?</button>
+<div id="spot" hidden aria-live="polite"></div>
+<div id="status">Loading map…</div></div>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://unpkg.com/pmtiles@3.2.0/dist/pmtiles.js"></script>
+<script>
+{
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => n >= 1e6 ? (n/1e6).toFixed(2)+'M' : n >= 1e3 ? Math.round(n/1e3)+'k' : String(Math.round(n));
+const km = n => n >= 100 ? Math.round(n).toLocaleString('en') : n >= 10 ? Math.round(n) : n.toFixed(1);
+const pct = (a, b) => b ? Math.round(100 * a / b) : 0;
+const $ = id => document.getElementById(id);
+const DN = new Intl.DisplayNames(['en'], {type: 'region'});
+const G5 = '#d6127e', G4 = '#1b6e9b', G3 = '#e3a008', SAT = '#6d4bc4', NONE = '#c0392b', CA = '#1d5fa8', CB = '#d9730d', BOTH = '#8fa39a', CLEAR = 'rgba(0,0,0,0)';
+
+let meta, PM, mapReady = false;
+let mode = 'trip', plan = 'all', op = '', cc = null;
+let cmpA, cmpB, cmp5 = false;
+const trip = {stops: [], plans: [], roads: true, res: null, show: null, run: 0, fit: false};
+
+// ---------- map ----------
+const protocol = new pmtiles.Protocol();
+maplibregl.addProtocol('pmtiles', protocol.tile);
+const STYLE = 'https://tiles.openfreemap.org/styles/positron';
+const BLANK = {version: 8, sources: {}, layers: [{id: 'bg', type: 'background', paint: {'background-color': '#fbfbf2'}}]};
+const map = new maplibregl.Map({container: 'map', style: navigator.onLine ? STYLE : BLANK,
+  center: [-40, 40], zoom: 2, attributionControl: {compact: true}});
+map.addControl(new maplibregl.NavigationControl({showCompass: false}), 'top-right');
+window.__cov = {map, get meta() { return meta; }};  // handle for debugging in the browser console
+
+// ---------- plan logic (shared by map, stats and trip) ----------
+const planById = id => meta.plans.find(p => p.id === id);
+const shortName = p => p.short || p.name.split(' ')[0];
+const opName = o => meta.operators[o]?.name || o;
+const tierOf = c => c?.tier || (c?.estimated ? 'towers' : 'official');
+const TIER = {official: ['Official', ''], checked: ['Official + estimate', ''], towns: ['Towns only', 'town'], mixed: ['Towns + estimate', 'town'], sites: ['Estimate', 'est'], towers: ['Estimate', 'est']};
+const tierBadge = c => { const [t, cls] = TIER[tierOf(c)]; return `<span class="tier ${cls}">${t}</span>`; };
+const cname = k => meta.countries[k]?.name || (() => { try { return DN.of(k); } catch { return k; } })();
+
+// '5G' | '4G' | '3G' (2G/3G only) | '' (no coverage) | null (plan has no partner listed in this country)
+// a: networks with 4G/5G here, f: with 5G, o: with only 2G/3G
+function techOf(a, f, spec, k, o) {
+  a = a || ''; f = f || ''; o = o || '';
+  if (spec.op) return f.includes(`|${spec.op}|`) ? '5G' : a.includes(`|${spec.op}|`) ? '4G' : o.includes(`|${spec.op}|`) ? '3G' : '';
+  const p = planById(spec.id);
+  if (isSat(p)) return p.countries[k] ? 'SAT' : '';
+  if (p.id === 'all') return f ? '5G' : a ? '4G' : o ? '3G' : '';
+  const e = p.countries[k]; if (!e) return null;
+  let t = '';
+  for (const n of e.networks) {
+    const fast = n.tech.includes('4G') || n.tech.includes('5G');   // partners listed as 2G/3G only count as 3G
+    if (n.tech.includes('5G') && f.includes(`|${n.op}|`)) return '5G';
+    if (fast && a.includes(`|${n.op}|`)) t = '4G';
+    else if (!t && (o.includes(`|${n.op}|`) || a.includes(`|${n.op}|`))) t = '3G';
+  }
+  return t;
+}
+function techExpr(spec) {
+  const A = ['coalesce', ['get', 'a'], ''], F = ['coalesce', ['get', 'f'], ''], O = ['coalesce', ['get', 'o'], ''];
+  if (spec.op) return ['case', ['in', `|${spec.op}|`, F], '5G', ['in', `|${spec.op}|`, A], '4G', ['in', `|${spec.op}|`, O], '3G', ''];
+  const p = planById(spec.id);
+  if (isSat(p)) { const ks = Object.keys(p.countries); return ks.length ? ['match', ['get', 'cc'], ks, 'SAT', ''] : ''; }
+  if (p.id === 'all') return ['case', ['!=', F, ''], '5G', ['!=', A, ''], '4G', ['!=', O, ''], '3G', ''];
+  const arms = [];
+  for (const [k, e] of Object.entries(p.countries)) {
+    const f5 = e.networks.filter(n => n.tech.includes('5G')).map(n => ['in', `|${n.op}|`, F]);
+    const fast = e.networks.filter(n => n.tech.includes('4G') || n.tech.includes('5G'));
+    const a4 = fast.map(n => ['in', `|${n.op}|`, A]);
+    const o3 = [...e.networks.map(n => ['in', `|${n.op}|`, O]), ...e.networks.filter(n => !fast.includes(n)).map(n => ['in', `|${n.op}|`, A])];
+    const c = ['case']; if (f5.length) c.push(['any', ...f5], '5G'); if (a4.length) c.push(['any', ...a4], '4G'); c.push(['any', ...o3], '3G', '');
+    arms.push(k, c);
+  }
+  return arms.length ? ['match', ['get', 'cc'], ...arms, ''] : '';
+}
+const ckm = k => meta.countries[k]?.cell_km2 || meta.cell_km2;   // hexagons shrink away from the equator
+function stats(spec, k) {
+  let any = 0, g5 = 0, g3 = 0;
+  for (const [a, f, o, n] of meta.combos[k] || []) { const t = techOf(a, f, spec, k, o); if (t === '5G') { g5 += n; any += n; } else if (t === '4G') any += n; else if (t === '3G') g3 += n; }
+  const z = ckm(k);
+  return {any: any * z, g5: g5 * z, g3: g3 * z};   // any = 4G or better
+}
+const cellsOf = k => (meta.combos[k] || []).reduce((s, c) => s + c[3], 0);
+const allArea = k => cellsOf(k) * ckm(k);
+const isSat = p => p?.kind === 'satellite';
+const FAST = c => c === '5G' || c === '4G' || c === 'SAT';   // counts towards the "4G or better" score
+const planCountries = p => p.id === 'all' ? Object.keys(meta.countries) : Object.keys(p.countries).filter(k => meta.countries[k]);
+
+function paint() {
+  if (!mapReady) return;
+  let color, filter, op1 = .74;
+  if (mode === 'compare') {
+    const TA = techExpr({id: cmpA}), TB = techExpr({id: cmpB});
+    const has = T => cmp5 ? ['==', T, '5G'] : ['!=', T, ''];
+    const cat = ['case', ['all', has(TA), has(TB)], 'both', has(TA), 'a', has(TB), 'b', ''];
+    color = ['match', cat, 'a', CA, 'b', CB, 'both', BOTH, CLEAR]; filter = ['!=', cat, ''];
+    map.setLayoutProperty('sat-fill', 'visibility', 'none');
+  } else {
+    const spec = mode === 'trip' ? {id: trip.show || 'all'} : op ? {op} : {id: plan};
+    const P = spec.id && planById(spec.id);
+    if (isSat(P)) {
+      const ks = Object.keys(P.countries);
+      map.setFilter('cov-fill', ['==', ['get', 'cc'], '-']);
+      map.setFilter('sat-fill', ks.length ? ['in', ['get', 'cc'], ['literal', ks]] : ['==', ['get', 'cc'], '-']);
+      map.setPaintProperty('sat-fill', 'fill-opacity', mode === 'trip' ? .3 : .5);
+      map.setLayoutProperty('sat-fill', 'visibility', 'visible');
+      for (const id of ['trip-solid', 'trip-dash', 'trip-case']) map.setLayoutProperty(id, 'visibility', mode === 'trip' ? 'visible' : 'none');
+      markers.forEach(m => m.getElement().hidden = mode !== 'trip');
+      return;
+    }
+    map.setLayoutProperty('sat-fill', 'visibility', 'none');
+    const T = techExpr(spec);
+    color = ['match', T, '5G', G5, '4G', G4, '3G', G3, CLEAR]; filter = ['!=', T, ''];
+    if (mode === 'trip') op1 = .45;
+  }
+  map.setPaintProperty('cov-fill', 'fill-color', color);
+  map.setPaintProperty('cov-fill', 'fill-opacity', ['case', ['==', ['get', 'est'], 1], op1 * .8, op1]);
+  map.setFilter('cov-fill', filter);
+  for (const id of ['trip-solid', 'trip-dash', 'trip-case']) map.setLayoutProperty(id, 'visibility', mode === 'trip' ? 'visible' : 'none');
+  markers.forEach(m => m.getElement().hidden = mode !== 'trip');
+}
+
+// ---------- modes & hash ----------
+function setMode(m) {
+  mode = m;
+  for (const b of $('tabs').children) b.setAttribute('aria-pressed', b.dataset.m === m);
+  for (const k of ['trip', 'compare', 'explore']) $('p-' + k).hidden = k !== m;
+  if (m === 'explore') renderExplore();
+  if (m === 'compare') renderCompare();
+  if (m === 'trip') renderTrip();
+  paint(); writeHash();
+}
+$('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setMode(b.dataset.m); });
+
+function writeHash() {
+  const q = new URLSearchParams({m: mode});
+  if (mode === 'explore') op ? q.set('op', op) : q.set('plan', plan);
+  if (mode === 'compare') { q.set('a', cmpA); q.set('b', cmpB); if (cmp5) q.set('g', '5'); }
+  if (mode === 'trip') {
+    if (trip.stops.length) q.set('s', trip.stops.map(s => `${s.lat.toFixed(4)},${s.lng.toFixed(4)},${s.name.replace(/~/g, '-')}`).join('~'));
+    q.set('p', trip.plans.join(','));
+    if (!trip.roads) q.set('r', '0');
+  }
+  const h = '#' + q.toString();
+  if (location.hash !== h) history.replaceState(null, '', h);
+}
+function readHash() {
+  const h = location.hash.slice(1);
+  if (!h) return;
+  if (!h.includes('=')) { if (planById(h)) { mode = 'explore'; plan = h; } else if (meta.op_stats[h]) { mode = 'explore'; op = h; } return; }
+  const q = new URLSearchParams(h);
+  if (['trip', 'compare', 'explore'].includes(q.get('m'))) mode = q.get('m');
+  if (q.get('plan') && planById(q.get('plan'))) plan = q.get('plan');
+  if (q.get('op') && meta.op_stats[q.get('op')]) op = q.get('op');
+  if (q.get('a') && planById(q.get('a')) && !isSat(planById(q.get('a')))) cmpA = q.get('a');
+  if (q.get('b') && planById(q.get('b'))) cmpB = q.get('b');
+  cmp5 = q.get('g') === '5';
+  if (q.get('s')) trip.stops = q.get('s').split('~').map(x => { const [la, ln, ...n] = x.split(','); return {lat: +la, lng: +ln, name: n.join(',') || 'Pin'}; })
+    .filter(s => isFinite(s.lat) && isFinite(s.lng)).slice(0, 12);
+  if (q.get('p')) trip.plans = q.get('p').split(',').filter(planById);
+  trip.roads = q.get('r') !== '0';
+}
+
+// ---------- EXPLORE ----------
+function renderExplore() {
+  $('plans').innerHTML = meta.plans.map(p => `<button type="button" data-id="${esc(p.id)}" aria-pressed="${p.id === plan && !op}">${esc(p.name)}</button>`).join('');
+  const p = planById(plan);
+  $('plannote').innerHTML = !op && (p.note || p.price) ? `<p class="note">${esc(p.note || '')}${p.price ? ` Price: <a href="${esc(p.price.url)}">${esc(p.price.text)}</a> (checked ${esc(p.price.checked)}).` : ''}</p>` : '';
+  renderOps(); renderCountries();
+}
+function card(k) {
+  const c = meta.countries[k], spec = op ? {op} : {id: plan};
+  if (!op && isSat(planById(plan))) return `<button type="button" class="cc" data-cc="${esc(k)}" aria-current="${cc === k}">
+    <h3><span style="font-size:17px;color:var(--ink);font-weight:800">${esc(c.name)}</span><span><span class="b bs">Satellite</span></span></h3>
+    <div>Starlink service launched here: usable anywhere with open sky${planById(plan).no_motion?.includes(k) ? ', but not while moving on land' : ''}.</div>
+    <p class="fine">Source: <a href="https://starlink.com/map">Starlink availability map</a>, checked ${esc(planById(plan).verified || '')}.</p>
+  </button>`;
+  const nets = op ? [{op, status: 'confirmed'}] : plan === 'all' ? Object.keys(meta.operators).filter(o => meta.operators[o].cc === k && meta.op_stats[o]).map(o => ({op: o, status: 'confirmed'})) : planById(plan).countries[k].networks;
+  const s = stats(spec, k), all = allArea(k) || 1;
+  const links = nets.map(n => c.official?.[n.op] ? `<a href="${esc(c.official[n.op])}">${esc(opName(n.op))} map</a>` : '').filter(Boolean).join(' · ');
+  return `<button type="button" class="cc" data-cc="${esc(k)}" aria-current="${cc === k}">
+    <h3><span style="font-size:17px;color:var(--ink);font-weight:800">${esc(c.name)}${tierBadge(c)}</span><span>${plan !== 'all' || op ? pct(s.any, all) + '% of all-network area' : ''}</span></h3>
+    <div class="nets">${nets.map(n => `<span class="net ${n.status === 'assumed' ? 'assumed' : ''}" title="${esc(n.why || '')}">${esc(opName(n.op))}</span>`).join('')}</div>
+    <div class="bar" aria-hidden="true"><b style="width:${100 * s.g5 / all}%;background:var(--g5)"></b><b style="width:${100 * (s.any - s.g5) / all}%;background:var(--g4)"></b><b style="width:${100 * s.g3 / all}%;background:var(--g3)"></b></div>
+    <div>${s.any ? `${fmt(s.any)} km² with 4G or 5G` : 'No 4G or 5G found'}${s.g5 ? `, ${fmt(s.g5)} km² with 5G` : ''}${s.g3 ? `; ${fmt(s.g3)} km² more with only 2G/3G` : ''}</div>
+    <p class="fine">${esc(c.tech_note)}. Source: <a href="${esc(c.url)}">${esc(c.source)}</a>.${links ? ' Official: ' + links : ''}</p>
+  </button>`;
+}
+function renderCountries() {
+  const C = meta.countries, q = $('q').value.trim().toLowerCase();
+  let keys = op ? [meta.operators[op].cc] : planCountries(planById(plan));
+  const total = keys.length;
+  if (q) keys = keys.filter(k => C[k].name.toLowerCase().includes(q) || k.toLowerCase() === q).slice(0, 25);
+  else keys = keys.filter(k => k === cc || tierOf(C[k]) !== 'towers');
+  const rank = k => ['official', 'checked', 'mixed', 'towns', 'sites', 'towers'].indexOf(tierOf(C[k]));
+  keys.sort((a, b) => (b === cc) - (a === cc) || rank(a) - rank(b) || C[a].name.localeCompare(C[b].name));
+  $('countries').innerHTML = keys.map(card).join('') || '<p class="fine">No country matches.</p>';
+  const hidden = total - keys.length;
+  $('more').textContent = !q && hidden > 0 ? (!op && isSat(planById(plan)) ? `${hidden} more countries. Search above or click the map.` : `${hidden} more countries use estimates from cell towers. Search above or click the map.`) : '';
+}
+function renderOps() {
+  const C = meta.countries, ops = meta.operators, byCc = {};
+  for (const [k, o] of Object.entries(ops)) if (meta.op_stats[k]) (byCc[o.cc] ||= []).push(k);
+  const ccs = cc && byCc[cc] ? [cc] : Object.keys(byCc).filter(k => C[k] && tierOf(C[k]) !== 'towers');
+  if (op && !ccs.includes(ops[op].cc)) ccs.unshift(ops[op].cc);
+  $('opsel').innerHTML = '<option value="">Off: show the plan</option>' + ccs.map(k =>
+    `<optgroup label="${esc(C[k].name)}">${byCc[k].sort((a, b) => meta.op_stats[b].km2_any - meta.op_stats[a].km2_any)
+      .map(o => `<option value="${esc(o)}">${esc(ops[o].name)}</option>`).join('')}</optgroup>`).join('');
+  $('opsel').value = op;
+}
+$('plans').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; plan = b.dataset.id; op = ''; renderExplore(); paint(); writeHash(); });
+$('opsel').addEventListener('change', e => { op = e.target.value; renderExplore(); paint(); writeHash(); });
+$('countries').addEventListener('click', e => {
+  if (e.target.closest('a')) return;
+  const b = e.target.closest('.cc'); if (!b) return;
+  cc = b.dataset.cc; map.fitBounds(meta.countries[cc].bounds, {padding: 30}); renderOps(); renderCountries();
+});
+$('q').addEventListener('input', renderCountries);
+
+// ---------- COMPARE ----------
+function renderCompare() {
+  const opts = meta.plans.filter(p => !isSat(p)).map(p => `<option value="${esc(p.id)}">${esc(p.name)}</option>`).join('');
+  $('cmpa').innerHTML = opts; $('cmpb').innerHTML = opts;
+  $('cmpa').value = cmpA; $('cmpb').value = cmpB; $('cmp5').checked = cmp5;
+  const A = planById(cmpA), B = planById(cmpB);
+  $('cmplegend').innerHTML = `<span><i style="background:${CA}"></i>Only ${esc(shortName(A))}</span><span><i style="background:${BOTH}"></i>Both</span><span><i style="background:${CB}"></i>Only ${esc(shortName(B))}</span>`;
+  const keys = [...new Set([...planCountries(A), ...planCountries(B)])].filter(k => tierOf(meta.countries[k]) !== 'towers' || k === cc)
+    .sort((a, b) => meta.countries[a].name.localeCompare(meta.countries[b].name));
+  const has = t => cmp5 ? t === '5G' : t === '4G' || t === '5G';
+  $('cmpcards').innerHTML = keys.map(k => {
+    let oa = 0, ob = 0, both = 0;
+    for (const [a, f, o, n] of meta.combos[k] || []) {
+      const ha = has(techOf(a, f, {id: cmpA}, k, o)), hb = has(techOf(a, f, {id: cmpB}, k, o));
+      if (ha && hb) both += n; else if (ha) oa += n; else if (hb) ob += n;
+    }
+    const all = cellsOf(k) || 1, w = n => 100 * n / all, a2 = n => fmt(n * ckm(k));
+    const miss = p => p.id !== 'all' && !p.countries[k] ? `<p class="fine">${esc(shortName(p))} names no partner network here.</p>` : '';
+    const nets = p => p.id === 'all' ? 'every network' : (p.countries[k]?.networks || []).map(n => opName(n.op) + (n.status === 'assumed' ? ' (assumed)' : '')).join(', ') || 'none listed';
+    let verdict = oa > ob * 1.2 + all * .005 ? `${esc(shortName(A))} reaches more` : ob > oa * 1.2 + all * .005 ? `${esc(shortName(B))} reaches more` : 'About the same';
+    return `<button type="button" class="cc" data-cc="${esc(k)}" aria-current="${cc === k}">
+      <h3><span style="font-size:17px;color:var(--ink);font-weight:800">${esc(cname(k))}${tierBadge(meta.countries[k])}</span><span>${verdict}</span></h3>
+      <div class="bar" aria-hidden="true"><b style="width:${w(oa)}%;background:${CA}"></b><b style="width:${w(both)}%;background:${BOTH}"></b><b style="width:${w(ob)}%;background:${CB}"></b></div>
+      <div style="font-size:14px">Only ${esc(shortName(A))} ${a2(oa)} km² · both ${a2(both)} km² · only ${esc(shortName(B))} ${a2(ob)} km²</div>
+      <p class="fine">${esc(shortName(A))}: ${esc(nets(A))}. ${esc(shortName(B))}: ${esc(nets(B))}.</p>${miss(A)}${miss(B)}
+    </button>`;
+  }).join('');
+}
+$('cmpa').addEventListener('change', e => { cmpA = e.target.value; renderCompare(); paint(); writeHash(); });
+$('cmpb').addEventListener('change', e => { cmpB = e.target.value; renderCompare(); paint(); writeHash(); });
+$('swap').addEventListener('click', () => { [cmpA, cmpB] = [cmpB, cmpA]; renderCompare(); paint(); writeHash(); });
+$('cmp5').addEventListener('change', e => { cmp5 = e.target.checked; renderCompare(); paint(); writeHash(); });
+$('cmpcards').addEventListener('click', e => { const b = e.target.closest('.cc'); if (!b) return; cc = b.dataset.cc; map.fitBounds(meta.countries[cc].bounds, {padding: 30}); renderCompare(); });
+
+// ---------- vector tile lookup (reads the same PMTiles file in the browser) ----------
+const Z = 10, tiles = new Map();
+let TILE_URL = '';
+function decodeMVT(buf) {
+  const dv = new DataView(buf.buffer, buf.byteOffset, buf.byteLength), td = new TextDecoder();
+  let i = 0;
+  const vint = () => { let r = 0, m = 1, b; do { b = buf[i++]; r += (b & 127) * m; m *= 128; } while (b & 128); return r; };
+  const skip = wt => { if (wt === 0) vint(); else if (wt === 1) i += 8; else if (wt === 2) i += vint(); else if (wt === 5) i += 4; else throw Error('bad tile'); };
+  const str = () => { const l = vint(), s = td.decode(buf.subarray(i, i + l)); i += l; return s; };
+  const out = {};
+  while (i < buf.length) {
+    const tag = vint(), fld = Math.floor(tag / 8), wt = tag & 7;
+    if (fld === 3 && wt === 2) { const l = vint(), end = i + l, L = layer(end); if (L.features) out[L.name] = L; i = end; } else skip(wt);
+  }
+  return out;
+  function layer(end) {
+    const L = {name: '', extent: 4096, keys: [], vals: [], fr: []};
+    while (i < end) {
+      const tag = vint(), fld = Math.floor(tag / 8), wt = tag & 7;
+      if (fld === 1) L.name = str();
+      else if (fld === 2) { const l = vint(); L.fr.push([i, i + l]); i += l; }
+      else if (fld === 3) L.keys.push(str());
+      else if (fld === 4) { const l = vint(), e = i + l; L.vals.push(value(e)); i = e; }
+      else if (fld === 5) L.extent = vint();
+      else skip(wt);
+    }
+    if (L.name === 'cov' || L.name === 'ctry') L.features = L.fr.map(([s, e]) => { i = s; return feature(e, L); });
+    return L;
+  }
+  function value(end) {
+    let v = null;
+    while (i < end) {
+      const tag = vint(), fld = Math.floor(tag / 8), wt = tag & 7;
+      if (fld === 1) v = str(); else if (fld === 2) { v = dv.getFloat32(i, true); i += 4; } else if (fld === 3) { v = dv.getFloat64(i, true); i += 8; }
+      else if (fld === 4 || fld === 5) v = vint(); else if (fld === 6) { const n = vint(); v = n % 2 ? -(n + 1) / 2 : n / 2; } else if (fld === 7) v = !!vint(); else skip(wt);
+    }
+    return v;
+  }
+  function feature(end, L) {
+    const props = {}; let g = null;
+    while (i < end) {
+      const tag = vint(), fld = Math.floor(tag / 8), wt = tag & 7;
+      if (fld === 2) { const e = i + vint(); while (i < e) { const k = vint(), v = vint(); props[L.keys[k]] = L.vals[v]; } }
+      else if (fld === 4) { const l = vint(); g = [i, i + l]; i += l; }
+      else skip(wt);
+    }
+    const rings = [], bb = [Infinity, Infinity, -Infinity, -Infinity];
+    if (g) {
+      i = g[0]; let x = 0, y = 0, ring = null;
+      while (i < g[1]) {
+        const c = vint(), id = c & 7, n = c >> 3;
+        if (id === 1 || id === 2) for (let k = 0; k < n; k++) {
+          const dx = vint(), dy = vint();
+          x += (dx >>> 1) ^ -(dx & 1); y += (dy >>> 1) ^ -(dy & 1);
+          if (id === 1) { ring = []; rings.push(ring); }
+          ring.push(x, y);
+          if (x < bb[0]) bb[0] = x; if (y < bb[1]) bb[1] = y; if (x > bb[2]) bb[2] = x; if (y > bb[3]) bb[3] = y;
+        }
+      }
+    }
+    return {props, rings, bb};
+  }
+}
+function pip(x, y, rings) {
+  let inside = false;
+  for (const r of rings) for (let a = 0, b = r.length - 2; a < r.length; b = a, a += 2) {
+    const xa = r[a], ya = r[a + 1], xb = r[b], yb = r[b + 1];
+    if ((ya > y) !== (yb > y) && x < (xb - xa) * (y - ya) / (yb - ya) + xa) inside = !inside;
+  }
+  return inside;
+}
+function getTile(x, y) {
+  const k = x + '/' + y;
+  if (!tiles.has(k)) tiles.set(k, PM.getZxy(Z, x, y).then(r => r && r.data ? decodeMVT(new Uint8Array(r.data)) : {}).catch(() => ({})));
+  return tiles.get(k);
+}
+async function lookup([lng, lat]) {
+  lat = Math.max(-85, Math.min(85, lat));
+  const n = 2 ** Z, s = Math.sin(lat * Math.PI / 180);
+  const fx = (lng + 180) / 360 * n, fy = (0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI)) * n;
+  const tx = Math.floor(fx), ty = Math.floor(fy), t = await getTile(tx, ty);
+  const hit = name => {
+    const L = t[name]; if (!L) return null;
+    const px = (fx - tx) * L.extent, py = (fy - ty) * L.extent;
+    for (const f of L.features) { const b = f.bb; if (px >= b[0] && px <= b[2] && py >= b[1] && py <= b[3] && pip(px, py, f.rings)) return f.props; }
+    return null;
+  };
+  const p = hit('cov');
+  return {p, cc: p?.cc || hit('ctry')?.cc || null};
+}
+// category of one looked-up point for a plan
+function catOf(look, id) {
+  const P = planById(id);
+  if (isSat(P)) return look.cc ? (P.countries[look.cc] ? 'SAT' : 'none') : 'nodata';
+  if (look.p) { const t = techOf(look.p.a, look.p.f, {id}, look.p.cc, look.p.o); return t === null ? 'unlisted' : t || 'none'; }
+  if (!look.cc || meta.countries[look.cc]?.partial) return 'nodata';
+  const p = planById(id);
+  return p.id !== 'all' && !p.countries[look.cc] ? 'unlisted' : 'none';
+}
+
+// ---------- geometry helpers ----------
+const R = 6371;
+function hav([lo1, la1], [lo2, la2]) {
+  const r = Math.PI / 180, dLa = (la2 - la1) * r, dLo = (lo2 - lo1) * r;
+  const h = Math.sin(dLa / 2) ** 2 + Math.cos(la1 * r) * Math.cos(la2 * r) * Math.sin(dLo / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+function resample(coords, step) {
+  const out = [coords[0]]; let need = step;
+  for (let k = 1; k < coords.length; k++) {
+    const a = coords[k - 1], b = coords[k], L = hav(a, b);
+    let t = need;
+    while (t <= L) { const u = t / L; out.push([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u]); t += step; }
+    need = t - L;
+  }
+  const last = coords[coords.length - 1];
+  if (out[out.length - 1] !== last) out.push(last);
+  return out;
+}
+function greatCircle(a, b, n = 64) {
+  const r = Math.PI / 180, [l1, p1] = [a[0] * r, a[1] * r], [l2, p2] = [b[0] * r, b[1] * r];
+  const d = 2 * Math.asin(Math.sqrt(Math.sin((p2 - p1) / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin((l2 - l1) / 2) ** 2));
+  if (!d) return [a, b];
+  const pts = [];
+  for (let k = 0; k <= n; k++) {
+    const f = k / n, A = Math.sin((1 - f) * d) / Math.sin(d), B = Math.sin(f * d) / Math.sin(d);
+    const x = A * Math.cos(p1) * Math.cos(l1) + B * Math.cos(p2) * Math.cos(l2), y = A * Math.cos(p1) * Math.sin(l1) + B * Math.cos(p2) * Math.sin(l2), z = A * Math.sin(p1) + B * Math.sin(p2);
+    let lng = Math.atan2(y, x) / r;
+    if (pts.length) { const prev = pts[pts.length - 1][0]; while (lng - prev > 180) lng -= 360; while (prev - lng > 180) lng += 360; }
+    pts.push([lng, Math.atan2(z, Math.sqrt(x * x + y * y)) / r]);
+  }
+  return pts;
+}
+
+// ---------- cities ----------
+let cities = null, citiesP = null;
+const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+function loadCities() {
+  return citiesP ||= fetch('data/cities.json').then(r => r.json()).then(d => {
+    cities = d.map(c => ({name: c[0], cc: c[2], region: c[3], lat: c[4], lng: c[5], pop: c[6], k: norm(c[0]), k2: c[1] ? norm(c[1]) : ''}));
+    return cities;
+  });
+}
+function searchCities(q) {
+  const [a, b = ''] = norm(q).split(',').map(s => s.trim());
+  if (!a) return [];
+  const pre = [], word = [];
+  for (const c of cities) {
+    const m = c.k.startsWith(a) || c.k2.startsWith(a) ? 1 : (c.k.includes(' ' + a) || c.k.includes('-' + a)) ? 2 : 0;
+    if (!m) continue;
+    if (b && !(norm(c.region).startsWith(b) || norm(cname(c.cc)).startsWith(b) || c.cc.toLowerCase() === b)) continue;
+    (m === 1 ? pre : word).push(c);
+    if (pre.length >= 8) break;
+  }
+  return [...pre, ...word].slice(0, 8);
+}
+function nearestCity([lng, lat], maxKm = 60) {
+  if (!cities) return null;
+  let best = null, bd = maxKm;
+  for (const c of cities) {
+    if (Math.abs(c.lat - lat) > 1 || Math.abs(c.lng - lng) > 1.5) continue;
+    const d = hav([lng, lat], [c.lng, c.lat]); if (d < bd) { bd = d; best = c; }
+  }
+  return best;
+}
+
+// ---------- TRIP ----------
+let hits = [], hi = -1;
+const cityq = $('cityq'), list = $('citylist');
+function showList() {
+  list.innerHTML = hits.map((c, k) => `<li role="option" id="city-${k}" aria-selected="${k === hi}" data-k="${k}">${esc(c.name)} <small>${esc([c.region, cname(c.cc)].filter(Boolean).join(', '))}</small></li>`).join('');
+  list.hidden = !hits.length; cityq.setAttribute('aria-expanded', String(!!hits.length));
+  cityq.setAttribute('aria-activedescendant', hi >= 0 ? 'city-' + hi : '');
+}
+cityq.addEventListener('focus', loadCities);
+cityq.addEventListener('input', async () => { await loadCities(); hits = searchCities(cityq.value); hi = hits.length ? 0 : -1; showList(); });
+cityq.addEventListener('keydown', e => {
+  if (e.key === 'ArrowDown' && hits.length) { hi = (hi + 1) % hits.length; showList(); e.preventDefault(); }
+  else if (e.key === 'ArrowUp' && hits.length) { hi = (hi - 1 + hits.length) % hits.length; showList(); e.preventDefault(); }
+  else if (e.key === 'Enter' && hi >= 0) { pick(hits[hi]); e.preventDefault(); }
+  else if (e.key === 'Escape') { hits = []; showList(); }
+});
+cityq.addEventListener('blur', () => setTimeout(() => { hits = []; showList(); }, 150));
+list.addEventListener('mousedown', e => { const li = e.target.closest('li'); if (li) { e.preventDefault(); pick(hits[+li.dataset.k]); } });
+function pick(c) {
+  addStop({name: c.name, lat: c.lat, lng: c.lng, cc: c.cc, region: c.region});
+  cityq.value = ''; hits = []; showList(); cityq.focus();
+}
+function addStop(s) { if (trip.stops.length >= 12) return; trip.stops.push(s); trip.fit = true; tripChanged(); }
+
+function renderStops() {
+  const n = trip.stops.length;
+  $('stops').innerHTML = trip.stops.map((s, k) => `<li><span class="n">${k + 1}</span><span class="nm">${esc(s.name)}<small>${esc([s.region, s.cc && cname(s.cc)].filter(Boolean).join(', '))}</small></span>
+    <button type="button" data-a="up" data-k="${k}" aria-label="Move ${esc(s.name)} up" ${k ? '' : 'disabled'}>↑</button>
+    <button type="button" data-a="down" data-k="${k}" aria-label="Move ${esc(s.name)} down" ${k < n - 1 ? '' : 'disabled'}>↓</button>
+    <button type="button" data-a="del" data-k="${k}" aria-label="Remove ${esc(s.name)}">✕</button></li>`).join('');
+}
+$('stops').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const k = +b.dataset.k, s = trip.stops;
+  if (b.dataset.a === 'del') s.splice(k, 1);
+  if (b.dataset.a === 'up') [s[k - 1], s[k]] = [s[k], s[k - 1]];
+  if (b.dataset.a === 'down') [s[k + 1], s[k]] = [s[k], s[k + 1]];
+  trip.fit = true; tripChanged();
+});
+function renderTripPlans() {
+  $('tripplans').innerHTML = meta.plans.map(p => `<button type="button" data-id="${esc(p.id)}" aria-pressed="${trip.plans.includes(p.id)}">${esc(p.name)}</button>`).join('');
+  $('roads').checked = trip.roads;
+}
+$('tripplans').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const id = b.dataset.id, P = trip.plans;
+  if (P.includes(id)) { if (P.length > 1) P.splice(P.indexOf(id), 1); } else P.push(id);
+  trip.plans = meta.plans.map(p => p.id).filter(x => P.includes(x));
+  tripChanged();
+});
+$('roads').addEventListener('change', e => { trip.roads = e.target.checked; tripChanged(); });
+
+function renderTrip() { renderStops(); renderTripPlans(); renderResults(); drawTrip(); }
+let timer;
+function tripChanged() { if (meta) renderOffline(); renderStops(); renderTripPlans(); renderResults(); drawTrip(); writeHash(); clearTimeout(timer); timer = setTimeout(runTrip, 250); }
+
+const routeCache = new Map();
+async function legGeom(a, b) {
+  const A = [a.lng, a.lat], B = [b.lng, b.lat], d = hav(A, B);
+  if (d > 1000) return {kind: 'flight', coords: greatCircle(A, B), km: d};
+  if (trip.roads && d > 0.5) {
+    const key = A.join() + ';' + B.join();
+    try {
+      if (!routeCache.has(key)) routeCache.set(key, fetch(`https://router.project-osrm.org/route/v1/driving/${A.join(',')};${B.join(',')}?overview=full&geometries=geojson`).then(r => r.json()));
+      const j = await routeCache.get(key);
+      if (j.code === 'Ok' && j.routes?.[0]) return {kind: 'road', coords: j.routes[0].geometry.coordinates, km: j.routes[0].distance / 1000};
+    } catch { routeCache.delete(key); }
+  }
+  return {kind: 'line', coords: [A, B], km: d};
+}
+
+async function runTrip() {
+  const id = ++trip.run, stops = trip.stops.slice();
+  if (!stops.length) { trip.res = null; renderResults(); drawTrip(); return; }
+  $('status').textContent = 'Checking your trip…';
+  await loadCities();
+  // stops: centre plus 8 points 2.5 km around it
+  const stopRes = [];
+  for (const s of stops) {
+    const c = [s.lng, s.lat], dla = 2.5 / 111, dln = 2.5 / (111 * Math.cos(s.lat * Math.PI / 180));
+    const ring = [0, 45, 90, 135, 180, 225, 270, 315].map(a => [s.lng + dln * Math.sin(a * Math.PI / 180), s.lat + dla * Math.cos(a * Math.PI / 180)]);
+    const looks = await Promise.all([c, ...ring].map(lookup));
+    if (!s.region) { const n = nearestCity(c, 10); if (n) { s.region = n.region; s.cc = n.cc; } }
+    if (!s.cc) s.cc = looks[0].cc;
+    stopRes.push(looks);
+  }
+  // legs
+  const legs = [];
+  for (let k = 1; k < stops.length; k++) {
+    if (id !== trip.run) return;
+    $('status').textContent = `Checking leg ${k} of ${stops.length - 1}…`;
+    const g = await legGeom(stops[k - 1], stops[k]);
+    if (g.kind !== 'flight') {
+      g.pts = resample(g.coords, 1);
+      g.looks = await Promise.all(g.pts.map(lookup));
+      g.w = g.km / Math.max(1, g.pts.length - 1);
+    }
+    legs.push(g);
+  }
+  if (id !== trip.run) return;
+  // per plan summary
+  const plans = trip.plans.map(pid => {
+    const r = {id: pid, cat: {'5G': 0, '4G': 0, '3G': 0, SAT: 0, none: 0, unlisted: 0, nodata: 0}, gaps: [], unlisted: new Set(), stops: []};
+    legs.forEach((g, li) => {
+      if (!g.looks) return;
+      let run = 0;
+      const close = end => { if (run * g.w >= 3) { const mid = g.pts[end - Math.floor(run / 2)]; r.gaps.push({leg: li, km: run * g.w, from: (end - run + 1) * g.w, at: mid, near: nearestCity(mid, 50)}); } run = 0; };
+      g.looks.forEach((L, k) => {
+        const c = catOf(L, pid); r.cat[c] += g.w;
+        if (c === 'unlisted') r.unlisted.add(L.cc || L.p?.cc);
+        if (c === 'none') run++; else close(k - 1);
+      });
+      close(g.looks.length - 1);
+    });
+    r.stops = stopRes.map(looks => {
+      const cats = looks.map(L => catOf(L, pid));
+      if (cats[0] === 'unlisted') r.unlisted.add(looks[0].cc);
+      return {c: cats[0], area: pct(cats.filter(c => FAST(c) || c === '3G').length, cats.length)};
+    });
+    // score = share with 4G or better; 2G/3G is signal (not a gap) but doesn't count towards the score
+    const cov = r.cat['5G'] + r.cat['4G'] + r.cat.SAT, checked = cov + r.cat['3G'] + r.cat.none + r.cat.unlisted;
+    r.g3 = checked ? r.cat['3G'] / checked : 0;
+    const stopOk = r.stops.filter(s => FAST(s.c) || s.c === '3G').length, stopChecked = r.stops.filter(s => s.c !== 'nodata').length;
+    r.checked = checked;
+    r.score = checked ? cov / checked : stopChecked ? stopOk / stopChecked : 0;
+    r.g5 = checked ? r.cat['5G'] / checked : r.stops.filter(s => s.c === '5G').length / (stopChecked || 1);
+    r.stopOk = stopOk; r.stopChecked = stopChecked;
+    return r;
+  });
+  const ranked = plans.slice().sort((a, b) => (a.id === 'all') - (b.id === 'all') || b.score - a.score || b.g5 - a.g5 || b.g3 - a.g3);
+  trip.res = {stops, legs, plans, ranked};
+  renderStops();
+  const best = ranked.find(r => r.id !== 'all') || ranked[0];
+  if (!trip.show || !trip.plans.includes(trip.show)) trip.show = best.id;
+  renderResults(); drawTrip(); paint();
+  $('status').textContent = 'Trip checked. Click a plan to colour the route with it.';
+}
+
+const badge = c => ({'5G': '<span class="b b5">5G</span>', '4G': '<span class="b b4">4G</span>', '3G': '<span class="b b3" title="2G or 3G only: calls and texts, slow data">2G/3G</span>', SAT: '<span class="b bs" title="Starlink satellite">Sat</span>', none: '<span class="b bn">None</span>', nodata: '<span class="b bx">No data</span>', unlisted: '<span class="b bl">No info</span>'}[c]);
+function renderResults() {
+  const out = $('tripout'), r = trip.res;
+  if (!trip.stops.length) {
+    out.innerHTML = `<div class="empty">Add the places you're going, in order. You'll see which plans have signal at each stop and along the way, with any gaps. Try <button type="button" class="btn" id="demo" style="min-height:32px;padding:2px 10px;margin-left:4px">Toronto to Montreal</button></div>`;
+    $('demo').onclick = async () => {
+      await loadCities();
+      const f = (n, c) => cities.find(x => x.name === n && x.cc === c);
+      for (const [n, c] of [['Toronto', 'CA'], ['Ottawa', 'CA'], ['Montréal', 'CA']]) { const x = f(n, c); if (x) trip.stops.push({name: x.name, lat: x.lat, lng: x.lng, cc: x.cc, region: x.region}); }
+      trip.fit = true; tripChanged();
+    };
+    return;
+  }
+  if (!r || r.stops.length !== trip.stops.length) { out.innerHTML = '<p class="fine">Checking…</p>'; return; }
+  const roadKm = r.legs.filter(g => g.kind !== 'flight').reduce((s, g) => s + g.km, 0), flights = r.legs.filter(g => g.kind === 'flight').length;
+  const lines = r.legs.filter(g => g.kind === 'line').length;
+  const top = (r.ranked.find(x => x.id !== 'all') || r.ranked[0]);
+  const isBest = p => p.id !== 'all' && p.score >= top.score - 0.005 && p.g5 >= top.g5 - 0.005;
+  let h = `<h2>Results</h2><p class="fine" style="margin-top:-4px">${r.stops.length} stop${r.stops.length > 1 ? 's' : ''}${roadKm ? ` · ${km(roadKm)} km checked` : ''}${flights ? ` · ${flights} flight${flights > 1 ? 's' : ''} not checked` : ''}${lines ? ` · ${lines} leg${lines > 1 ? 's' : ''} as a straight line (no road route found)` : ''}</p><ol class="rank">`;
+  for (const p of r.ranked) {
+    const P = planById(p.id), w = n => p.checked ? 100 * n / p.checked : 0;
+    const gapKm = p.gaps.reduce((s, g) => s + g.km, 0);
+    const motion = isSat(P) ? [...new Set(r.stops.map(s => s.cc).filter(k => P.no_motion?.includes(k)))] : [];
+    const parts = [p.checked && !isSat(P) ? `${Math.round(100 * p.g5)}% 5G` : '', p.g3 >= .005 ? `${Math.round(100 * p.g3)}% only 2G/3G` : '', p.cat.nodata >= 1 ? `no data for ${km(p.cat.nodata)} km` : '', p.stopChecked ? `signal at ${p.stopOk} of ${p.stopChecked} stops` : '', p.gaps.length ? `${p.gaps.length} gap${p.gaps.length > 1 ? 's' : ''} (${km(gapKm)} km)` : p.checked ? 'no gaps' : ''].filter(Boolean);
+    h += `<li><button type="button" data-id="${esc(p.id)}" aria-pressed="${trip.show === p.id}">
+      <span class="score">${Math.round(100 * p.score)}%<small> ${p.checked ? (p.cat.nodata >= 1 ? 'of km with data' : 'of route') + (p.cat['3G'] ? ' on 4G+' : '') : 'of stops'}</small></span>
+      <b class="nm">${esc(P.name)}</b>${isBest(p) && r.ranked.length > 1 ? '<span class="best">Best</span>' : ''}${p.id === 'all' ? ' <small class="fine">(best possible, for reference)</small>' : ''}
+      ${p.checked ? `<div class="bar" aria-hidden="true"><b style="width:${w(p.cat['5G'])}%;background:var(--g5)"></b><b style="width:${w(p.cat['4G'])}%;background:var(--g4)"></b><b style="width:${w(p.cat['3G'])}%;background:var(--g3)"></b><b style="width:${w(p.cat.SAT)}%;background:var(--sat)"></b><b style="width:${w(p.cat.none)}%;background:var(--none)"></b></div>` : ''}
+      <div class="fine" style="margin:0">${parts.join(' · ')}</div>
+      ${motion.length ? `<div class="fine" style="color:var(--warn);margin:2px 0 0">Can't be used while driving in ${esc(motion.map(cname).join(', '))}: stop to connect.</div>` : ''}
+      ${p.unlisted.size ? `<div class="fine" style="color:var(--warn);margin:2px 0 0">No partner info for ${esc([...p.unlisted].filter(Boolean).map(cname).join(', '))}</div>` : ''}
+    </button></li>`;
+  }
+  h += `</ol><h2>At each stop</h2><div style="overflow-x:auto"><table class="st"><thead><tr><th>Stop</th>${r.plans.map(p => `<th>${esc(shortName(planById(p.id)))}</th>`).join('')}</tr></thead><tbody>`;
+  r.stops.forEach((s, k) => {
+    h += `<tr><td>${k + 1}. ${esc(s.name)}</td>${r.plans.map(p => `<td title="${p.stops[k].area}% of the area within 2.5 km has signal">${badge(p.stops[k].c)}</td>`).join('')}</tr>`;
+  });
+  h += `</tbody></table></div>`;
+  if (r.legs.length) {
+    const S = r.plans.find(p => p.id === trip.show) || r.plans[0];
+    h += `<h2>Along the way, on ${esc(planById(S.id).name)}</h2>`;
+    r.legs.forEach((g, li) => {
+      const a = r.stops[li].name, b = r.stops[li + 1].name;
+      if (g.kind === 'flight') { h += `<div class="leg"><h3>${li + 1} → ${li + 2}: ${esc(a)} to ${esc(b)}</h3>Flight, about ${km(g.km)} km. Not checked.</div>`; return; }
+      const cats = {'5G': 0, '4G': 0, '3G': 0, SAT: 0, none: 0, unlisted: 0, nodata: 0}; g.looks.forEach(L => cats[catOf(L, S.id)] += g.w);
+      const chk = cats['5G'] + cats['4G'] + cats['3G'] + cats.SAT + cats.none + cats.unlisted;
+      const gaps = S.gaps.filter(x => x.leg === li).sort((x, y) => y.km - x.km);
+      h += `<div class="leg"><h3>${li + 1} → ${li + 2}: ${esc(a)} to ${esc(b)}</h3>${km(g.km)} km ${g.kind === 'road' ? 'by road' : 'straight line'}.
+        ${chk ? `Signal on ${pct(cats['5G'] + cats['4G'] + cats['3G'] + cats.SAT, chk)}%${cats.nodata >= 1 ? ' of the part with data' : ''}${cats['3G'] ? ` (4G or better on ${pct(cats['5G'] + cats['4G'], chk)}%)` : ''}, 5G on ${pct(cats['5G'], chk)}%.` : 'No coverage data along this leg.'}
+        ${cats.unlisted ? ` No partner info for ${km(cats.unlisted)} km.` : ''}${cats.nodata >= 1 ? ` No coverage data for ${km(cats.nodata)} km${r.stops.some(s => meta.countries[s.cc]?.partial) ? ' (this country only reports coverage inside towns)' : ''}.` : ''}
+        ${gaps.length ? `<ul>${gaps.slice(0, 5).map(x => `<li>No signal for ${km(x.km)} km, starting ${km(x.from)} km after ${esc(a)}${x.near ? ', near ' + esc(x.near.name) : ''}</li>`).join('')}${gaps.length > 5 ? `<li>and ${gaps.length - 5} shorter gaps</li>` : ''}</ul>` : chk ? ' No gaps of 3 km or more.' : ''}</div>`;
+    });
+  }
+  h += `<div class="actions"><button type="button" class="btn primary" id="share">Copy link to this trip</button><button type="button" class="btn" id="shareimg">Share image</button><button type="button" class="btn" id="clear">Clear trip</button></div>`;
+  out.innerHTML = h;
+  $('share').onclick = async e => { try { await navigator.clipboard.writeText(location.href); e.target.textContent = 'Link copied'; } catch { prompt('Copy this link', location.href); } };
+  $('shareimg').onclick = shareImage;
+  $('clear').onclick = () => { trip.stops = []; trip.res = null; tripChanged(); };
+}
+$('tripout').addEventListener('click', e => {
+  const b = e.target.closest('.rank button'); if (!b) return;
+  trip.show = b.dataset.id; renderResults(); drawTrip(); paint();
+});
+
+// route drawing
+let markers = [];
+function drawTrip() {
+  if (!mapReady) return;
+  markers.forEach(m => m.remove());
+  markers = trip.stops.map((s, k) => { const el = document.createElement('div'); el.className = 'pin'; el.textContent = k + 1; el.title = s.name; el.hidden = mode !== 'trip'; return new maplibregl.Marker({element: el}).setLngLat([s.lng, s.lat]).addTo(map); });
+  const feats = [], r = trip.res;
+  if (r && r.stops.length === trip.stops.length) {
+    for (const g of r.legs) {
+      if (g.kind === 'flight') { feats.push({type: 'Feature', properties: {c: 'flight'}, geometry: {type: 'LineString', coordinates: g.coords}}); continue; }
+      let cur = null, seg = [];
+      g.looks.forEach((L, k) => {
+        const c = catOf(L, trip.show || 'all');
+        if (c !== cur && seg.length) { seg.push(g.pts[k]); feats.push({type: 'Feature', properties: {c: cur}, geometry: {type: 'LineString', coordinates: seg}}); seg = []; }
+        cur = c; seg.push(g.pts[k]);
+      });
+      if (seg.length > 1) feats.push({type: 'Feature', properties: {c: cur}, geometry: {type: 'LineString', coordinates: seg}});
+    }
+  } else if (trip.stops.length > 1) {
+    for (let k = 1; k < trip.stops.length; k++) feats.push({type: 'Feature', properties: {c: 'nodata'}, geometry: {type: 'LineString', coordinates: [[trip.stops[k - 1].lng, trip.stops[k - 1].lat], [trip.stops[k].lng, trip.stops[k].lat]]}});
+  }
+  map.getSource('trip').setData({type: 'FeatureCollection', features: feats});
+  if (trip.fit && trip.stops.length && mode === 'trip') {
+    trip.fit = false;
+    const b = new maplibregl.LngLatBounds();
+    trip.stops.forEach(s => b.extend([s.lng, s.lat]));
+    if (trip.stops.length === 1) map.flyTo({center: [trip.stops[0].lng, trip.stops[0].lat], zoom: 10}); else map.fitBounds(b, {padding: 60, maxZoom: 10});
+  }
+}
+
+// ---------- click on map ----------
+map.on('click', async e => {
+  if (mode === 'trip') {
+    await loadCities();
+    const p = [e.lngLat.lng, e.lngLat.lat], near = nearestCity(p, 40), d = near ? hav(p, [near.lng, near.lat]) : 0;
+    addStop({name: near ? (d < 4 ? near.name : `Near ${near.name}`) : 'Dropped pin', lat: +p[1].toFixed(4), lng: +p[0].toFixed(4), cc: near?.cc, region: near?.region});
+    return;
+  }
+  const f = map.queryRenderedFeatures(e.point, {layers: ['cov-fill']})[0];
+  if (!f) return;
+  new maplibregl.Popup({maxWidth: '280px'}).setLngLat(e.lngLat).setHTML(spotInfo({p: f.properties, cc: f.properties.cc})).addTo(map);
+});
+map.on('mousemove', e => {
+  if (!mapReady) return;
+  map.getCanvas().style.cursor = mode === 'trip' ? 'crosshair' : map.queryRenderedFeatures(e.point, {layers: ['cov-fill']}).length ? 'pointer' : '';
+});
+
+// ---------- what works at one spot (popup and "Am I covered here?") ----------
+function spotInfo(look) {
+  const k = look.cc, c = meta.countries[k];
+  if (!c) return `<b>No coverage data for this place</b><p class="fine">This country isn't in the map yet.</p>`;
+  const pr = look.p, f = pr?.f || '', o = pr?.o || '';
+  const lvl = x => f.includes(`|${x}|`) ? '5G' : o.includes(`|${x}|`) ? '2G/3G' : '4G';
+  const ops = pr ? [...(pr.a || '').split('|'), ...o.split('|')].filter(Boolean).sort((x, y) => ['5G', '4G', '2G/3G'].indexOf(lvl(x)) - ['5G', '4G', '2G/3G'].indexOf(lvl(y))) : [];
+  const plans = meta.plans.filter(p => p.id !== 'all').map(p => {
+    const t = pr ? techOf(pr.a, f, {id: p.id}, k, o) : (p.countries[k] ? (c.partial ? 'nodata' : '') : null);
+    return `<div class="pl"><span>${esc(p.name)}</span>${t === null ? '<span class="b bl">No info</span>' : t === 'nodata' ? '<span class="b bx">No data</span>' : badge(t || 'none')}</div>`;
+  }).join('');
+  return `<b>${esc(c.name)}</b> <small>(${esc(TIER[tierOf(c)][0].toLowerCase())})</small>
+    ${ops.length ? `<ul>${ops.map(x => `<li>${esc(opName(x))}: ${lvl(x)}</li>`).join('')}</ul>` : `<p class="fine">${c.partial ? 'No data here: this country only reports coverage inside towns.' : 'No network covers this spot.'}</p>`}
+    ${plans}<p class="fine">${esc(c.source)}</p>`;
+}
+let meMarker = null;
+$('locate').addEventListener('click', () => {
+  const box = $('spot');
+  const show = html => { box.innerHTML = `<h3><span>Here</span><button type="button" aria-label="Close" id="spotx">✕</button></h3>${html}`; box.hidden = false; $('spotx').onclick = () => { box.hidden = true; meMarker?.remove(); }; };
+  if (!window.isSecureContext || !navigator.geolocation) {
+    show(`<p>Your browser only shares your location with secure (https) pages, and this site's secure address isn't ready yet.</p><p class="fine">Meanwhile, open Explore and tap the map where you are.</p>`);
+    return;
+  }
+  show('<p>Finding you…</p>');
+  navigator.geolocation.getCurrentPosition(async pos => {
+    const ll = [pos.coords.longitude, pos.coords.latitude];
+    meMarker?.remove();
+    const el = document.createElement('div'); el.className = 'me';
+    meMarker = new maplibregl.Marker({element: el}).setLngLat(ll).addTo(map);
+    map.flyTo({center: ll, zoom: 12});
+    const look = await lookup(ll);
+    show(`<p class="fine" style="margin-top:0">Within about ${Math.round(pos.coords.accuracy)} m</p>${spotInfo(look)}`);
+  }, err => show(`<p>Couldn't get your location (${esc(err.message)}).</p><p class="fine">Check that location is allowed for this site, or tap the map in Explore.</p>`),
+  {enableHighAccuracy: true, timeout: 15000, maximumAge: 60000});
+});
+
+// ---------- offline ----------
+const OFF_KEY = 'coverage-offline';
+const offSaved = () => { try { return JSON.parse(localStorage.getItem(OFF_KEY) || '{}'); } catch { return {}; } };
+function renderOffline() {
+  const ok = window.isSecureContext && 'serviceWorker' in navigator && 'caches' in window;
+  $('offsave').disabled = !ok; $('offcc').disabled = !ok;
+  if (!ok) { $('offnote').textContent = 'Offline saving needs the secure (https) version of this site, which isn\u2019t ready yet.'; return; }
+  const C = meta.countries, saved = offSaved();
+  const pre = [...new Set([...(trip.stops.map(s => s.cc).filter(Boolean)), cc].filter(k => k && C[k]))];
+  const keys = Object.keys(C).sort((a, b) => C[a].name.localeCompare(C[b].name));
+  $('offcc').innerHTML = (pre.length ? `<optgroup label="Suggested">${pre.map(k => `<option value="${k}">${esc(C[k].name)}</option>`).join('')}</optgroup>` : '') +
+    `<optgroup label="All countries">${keys.map(k => `<option value="${k}">${esc(C[k].name)}</option>`).join('')}</optgroup>`;
+  $('offlist').innerHTML = Object.entries(saved).map(([k, v]) => `<li>${esc(cname(k))}: saved ${esc(v.date)}, ${esc(v.mb)} MB</li>`).join('');
+  $('offclear').hidden = !Object.keys(saved).length;
+}
+function tilesFor(k) {
+  const [[w, s], [e, n]] = meta.countries[k].bounds, out = [];
+  const X = (lng, z) => Math.floor((lng + 180) / 360 * 2 ** z);
+  const Y = (lat, z) => { const r = Math.max(-85, Math.min(85, lat)) * Math.PI / 180; return Math.floor((1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * 2 ** z); };
+  for (let z = 0; z <= Z; z++) {
+    const x0 = X(w, z), x1 = X(e, z), y0 = Y(n, z), y1 = Y(s, z), cnt = (x1 - x0 + 1) * (y1 - y0 + 1);
+    if (out.length + cnt > 6000) break;   // very large countries stop a zoom level or two early
+    for (let x = x0; x <= x1; x++) for (let y = y0; y <= y1; y++) out.push([z, x, y]);
+  }
+  return out;
+}
+$('offsave').addEventListener('click', async () => {
+  const k = $('offcc').value; if (!k) return;
+  const btn = $('offsave'); btn.disabled = true;
+  try {
+    await navigator.serviceWorker.ready;
+    await Promise.all(['./', 'data/meta.json', 'data/cities.json', STYLE].map(u => fetch(u).catch(() => null)));
+    await Promise.all([...document.querySelectorAll('script[src^="http"], link[rel=stylesheet][href^="http"]')].map(el => fetch(el.src || el.href, {mode: 'no-cors'}).catch(() => null)));
+    const P2 = new pmtiles.PMTiles(TILE_URL);  // fresh reader: its index is fetched again and stored
+    const list = tilesFor(k); let done = 0, bytes = 0, i = 0, fails = 0;
+    const work = async () => { while (i < list.length) { const [z, x, y] = list[i++]; try { const r = await P2.getZxy(z, x, y); if (r?.data) bytes += r.data.byteLength; } catch { fails++; } done++; if (done % 50 === 0 || done === list.length) $('offprog').textContent = `Saving ${cname(k)}: ${done} of ${list.length} map pieces (${(bytes / 1e6).toFixed(1)} MB)`; } };
+    await Promise.all(Array.from({length: 8}, work));
+    if (fails > list.length / 10) throw new Error(`${fails} of ${list.length} map pieces didn't download. Check your connection and try again.`);
+    const saved = offSaved(); saved[k] = {date: new Date().toISOString().slice(0, 10), mb: (bytes / 1e6).toFixed(1)};
+    localStorage.setItem(OFF_KEY, JSON.stringify(saved));
+    $('offprog').textContent = `${cname(k)} saved. The map and trip checks there now work offline (road routes need data; without it, legs are checked as straight lines).`;
+  } catch (e) { $('offprog').textContent = 'Saving failed: ' + e.message; }
+  btn.disabled = false; renderOffline();
+});
+$('offclear').addEventListener('click', async () => {
+  for (const key of await caches.keys()) if (key.startsWith('tiles-')) await caches.delete(key);
+  localStorage.removeItem(OFF_KEY); $('offprog').textContent = 'Offline data cleared.'; renderOffline();
+});
+if (window.isSecureContext && 'serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+// saved map pieces from older versions of the map file are dead weight: drop them
+async function pruneTiles() {
+  if (!('caches' in window) || !TILE_URL) return;
+  const c = await caches.open('tiles-v1'), cur = new URL(TILE_URL).pathname;
+  for (const k of await c.keys()) if (new URL(k.url).pathname !== cur) c.delete(k);
+}
+
+// ---------- share image ----------
+async function shareImage() {
+  const r = trip.res; if (!r) return;
+  const all = [...r.stops.map(s => [s.lng, s.lat]), ...r.legs.flatMap(l => l.pts || [])];
+  const bb = all.reduce((b, [x, y]) => [Math.min(b[0], x), Math.min(b[1], y), Math.max(b[2], x), Math.max(b[3], y)], [180, 90, -180, -90]);
+  map.fitBounds([[bb[0], bb[1]], [bb[2], bb[3]]], {padding: 60, maxZoom: 10, animate: false});
+  await new Promise(res => { map.once('idle', res); setTimeout(res, 8000); });
+  map.triggerRepaint();
+  const mapUrl = await new Promise(res => map.once('render', () => { try { res(map.getCanvas().toDataURL('image/png')); } catch { res(null); } }));
+  const W = 1200, H = 630, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+  const g = cv.getContext('2d'), mw = 640;
+  g.fillStyle = '#fbfbf2'; g.fillRect(0, 0, W, H);
+  if (mapUrl) {
+    const img = await new Promise(res => { const im = new Image(); im.onload = () => res(im); im.src = mapUrl; });
+    const cvs = map.getCanvas(), k = img.width / cvs.clientWidth;          // device pixels per CSS pixel
+    // Frame the trip: bounding box of the stops and route on screen, padded, widened to the image's shape.
+    const pts = [...r.stops.map(s => [s.lng, s.lat]), ...r.legs.flatMap(l => (l.pts || []).filter((_, i) => i % 10 === 0))].map(q => map.project(q));
+    let x0 = Math.min(...pts.map(q => q.x)) - 50, x1 = Math.max(...pts.map(q => q.x)) + 50, y0 = Math.min(...pts.map(q => q.y)) - 50, y1 = Math.max(...pts.map(q => q.y)) + 50;
+    const want = mw / H;
+    if ((x1 - x0) / (y1 - y0) < want) { const w = (y1 - y0) * want, cx = (x0 + x1) / 2; x0 = cx - w / 2; x1 = cx + w / 2; }
+    else { const h = (x1 - x0) / want, cy = (y0 + y1) / 2; y0 = cy - h / 2; y1 = cy + h / 2; }
+    const sc = mw / (x1 - x0);
+    g.save(); g.beginPath(); g.rect(0, 0, mw, H); g.clip();
+    g.drawImage(img, x0 * k, y0 * k, (x1 - x0) * k, (y1 - y0) * k, 0, 0, mw, H);
+    r.stops.forEach((s, i) => { const q = map.project([s.lng, s.lat]); const x = (q.x - x0) * sc, y = (q.y - y0) * sc;
+      g.beginPath(); g.arc(x, y, 15, 0, 7); g.fillStyle = '#13242e'; g.fill(); g.lineWidth = 3; g.strokeStyle = '#fff'; g.stroke();
+      g.fillStyle = '#fff'; g.font = '800 15px Overpass, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(i + 1), x, y + 1); });
+    g.restore();
+    g.fillStyle = '#d9d6c4'; g.fillRect(mw, 0, 2, H);
+  }
+  g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+  const x0 = mw + 40, fit = (t, w) => { while (g.measureText(t).width > w && t.length > 4) t = t.slice(0, -2) + '…'; return t; };
+  g.fillStyle = '#4a5d68'; g.font = '800 18px Overpass, sans-serif'; g.fillText('WHERE DOES MY PLAN WORK?', x0, 64);
+  const title = r.stops.map(s => s.name).join(' → ');
+  let fs = 34; do { g.font = `800 ${fs}px Overpass, sans-serif`; } while (g.measureText(title).width > W - x0 - 40 && --fs > 22);
+  g.fillStyle = '#13242e'; g.fillText(fit(title, W - x0 - 40), x0, 110);
+  const roadKm = r.legs.filter(l => l.kind !== 'flight').reduce((a, l) => a + l.km, 0);
+  g.fillStyle = '#4a5d68'; g.font = '18px Overpass, sans-serif';
+  g.fillText(`${r.stops.length} stops${roadKm ? ' · ' + km(roadKm) + ' km checked' : ''}`, x0, 140);
+  let y = 190;
+  for (const p of r.ranked.filter(p => p.id !== 'all').slice(0, 5)) {
+    const P = planById(p.id), bw = W - x0 - 140;
+    g.fillStyle = '#13242e'; g.font = '800 21px Overpass, sans-serif'; g.fillText(fit(P.name, bw - 10), x0, y);
+    g.textAlign = 'right'; g.fillText(Math.round(100 * p.score) + '%', W - 40, y); g.textAlign = 'left';
+    const tot = p.checked || 1, seg = [[p.cat['5G'], '#d6127e'], [p.cat['4G'], '#1b6e9b'], [p.cat['3G'], '#e3a008'], [p.cat.SAT, '#6d4bc4'], [p.cat.none, '#c0392b']];
+    g.fillStyle = '#e9e7db'; g.fillRect(x0, y + 10, W - x0 - 40, 10); let bx = x0;
+    for (const [v, col] of seg) { const w = (W - x0 - 40) * v / tot; g.fillStyle = col; g.fillRect(bx, y + 10, w, 10); bx += w; }
+    y += 78;
+  }
+  g.fillStyle = '#4a5d68'; g.font = '16px Overpass, sans-serif';
+  g.fillText('% of the route with 4G or 5G · pink 5G, blue 4G, amber 2G/3G, red none', x0, H - 52);
+  g.fillStyle = '#13242e'; g.font = '800 18px Overpass, sans-serif'; g.fillText('coverage.689505.com', x0, H - 24);
+  const blob = await new Promise(res => cv.toBlob(res, 'image/png'));
+  const file = new File([blob], 'my-trip-coverage.png', {type: 'image/png'});
+  if (navigator.canShare?.({files: [file]})) { try { await navigator.share({files: [file], title: 'Where does my plan work?', url: location.href}); return; } catch {} }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = file.name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+}
+
+// ---------- start ----------
+async function start() {
+  const r = await fetch('data/meta.json', {cache: 'no-cache'}); meta = await r.json();
+  $('built').textContent = meta.built;
+  const cs = Object.values(meta.countries), by = t => cs.filter(c => tierOf(c) === t).map(c => c.name);
+  const list = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : a[0];
+  const parts = [`Official coverage maps for ${list(by('official'))}`];
+  if (by('checked').length) parts.push(`official coverage with an estimated network split for ${list(by('checked'))}`);
+  const towns = [...by('towns'), ...by('mixed')];
+  if (towns.length) parts.push(`town-by-town data for ${list(towns)}`);
+  if (by('sites').length) parts.push(`estimates from licensed sites for ${list(by('sites'))}`);
+  if (by('towers').length) parts.push(`estimates from cell towers for ${by('towers').length} more countries`);
+  $('cclist').textContent = parts.join('; ') + '.';
+  const others = meta.plans.filter(p => p.id !== 'all');
+  cmpA = others[0]?.id || 'all'; cmpB = others[1]?.id || 'all';
+  trip.plans = meta.plans.map(p => p.id);
+  readHash();
+  TILE_URL = new URL('data/' + (meta.tiles || 'coverage.pmtiles'), location.href).href;
+  PM = new pmtiles.PMTiles(TILE_URL); protocol.add(PM); pruneTiles().catch(() => {});
+  setMode(mode); renderOffline();
+  const add = () => {
+    map.addSource('cov', {type: 'vector', url: 'pmtiles://' + TILE_URL});
+    const before = map.getStyle().layers.find(l => l.type === 'symbol' || /road|water_name|boundary/.test(l.id))?.id;
+    map.addLayer({id: 'cov-fill', type: 'fill', source: 'cov', 'source-layer': 'cov', paint: {'fill-color': CLEAR, 'fill-opacity': .74, 'fill-antialias': false}}, before);
+    map.addLayer({id: 'sat-fill', type: 'fill', source: 'cov', 'source-layer': 'ctry', layout: {visibility: 'none'}, filter: ['==', ['get', 'cc'], '-'], paint: {'fill-color': SAT, 'fill-opacity': .5}}, before);
+    if (!navigator.onLine) map.addLayer({id: 'ctry-line', type: 'line', source: 'cov', 'source-layer': 'ctry', paint: {'line-color': '#13242e', 'line-opacity': .5, 'line-width': .8}});
+    map.addSource('trip', {type: 'geojson', data: {type: 'FeatureCollection', features: []}});
+    map.addLayer({id: 'trip-case', type: 'line', source: 'trip', filter: ['!=', ['get', 'c'], 'flight'], layout: {'line-cap': 'round', 'line-join': 'round'}, paint: {'line-color': '#fff', 'line-width': 8}});
+    map.addLayer({id: 'trip-solid', type: 'line', source: 'trip', filter: ['in', ['get', 'c'], ['literal', ['5G', '4G', '3G', 'SAT', 'none']]], layout: {'line-cap': 'round', 'line-join': 'round'},
+      paint: {'line-color': ['match', ['get', 'c'], '5G', G5, '4G', G4, '3G', G3, 'SAT', SAT, NONE], 'line-width': 5}});
+    map.addLayer({id: 'trip-dash', type: 'line', source: 'trip', filter: ['in', ['get', 'c'], ['literal', ['nodata', 'unlisted', 'flight']]],
+      paint: {'line-color': ['match', ['get', 'c'], 'unlisted', '#a8551b', 'flight', '#13242e', '#8a8a8a'], 'line-width': ['match', ['get', 'c'], 'flight', 2, 4], 'line-dasharray': [2, 2]}});
+    mapReady = true;
+    paint(); drawTrip();
+    if (!trip.res) $('status').textContent = mode === 'trip' ? 'Add stops in the panel, or click the map.' : `Coverage tiles: ${meta.pmtiles_mb} MB, H3 resolution ${meta.res} (${meta.cell_km2} km² cells)`;
+  };
+  map.loaded() ? add() : map.on('load', add);
+  if (mode === 'trip' && trip.stops.length) { trip.fit = true; runTrip(); }
+}
+window.addEventListener('hashchange', () => {
+  if (!meta) return;
+  trip.stops = []; readHash(); trip.fit = true; trip.res = null; setMode(mode);
+  if (mode === 'trip') { drawTrip(); runTrip(); }
+});
+start().catch(err => { console.error(err); $('status').textContent = 'Could not load data: ' + err.message; });
+}
+</script>
+</body>
+</html>
