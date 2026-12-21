@@ -1,0 +1,2350 @@
+{
+  "id": "ubigi",
+  "name": "Ubigi",
+  "short": "Ubigi",
+  "home": null,
+  "verified": "2026-12-21",
+  "source": "https://cellulardata.ubigi.com/rates-and-coverage/france-data-plans/france-10gb-30-days/",
+  "note": "Networks and 3G/4G/5G ticks come from the networks and coverage table on Ubigi's official plan pages (the 10 GB / 30 days plan for each country). Ubigi often uses fewer networks than rivals, for example only O2 in Germany, only Orange in Spain and only T-Mobile in the US.",
+  "price": {
+    "text": "$10 USD for France, 10 GB, 30 days (data only)",
+    "url": "https://cellulardata.ubigi.com/rates-and-coverage/france-data-plans/france-10gb-30-days/",
+    "checked": "2026-12-19"
+  },
+  "countries": {
+    "US": {
+      "networks": [
+        {
+          "op": "tmobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page usa-10gb-30-days lists network \"T-Mobile\" for USA with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "CA": {
+      "networks": [
+        {
+          "op": "bell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page canada-10gb-30-days lists network \"Bell\" for Canada with ticks for 4G and 5G"
+        },
+        {
+          "op": "freedom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page canada-10gb-30-days lists network \"Freedom\" for Canada with ticks for 4G"
+        },
+        {
+          "op": "sasktel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page canada-10gb-30-days lists network \"Sasktel\" for Canada with ticks for 4G"
+        },
+        {
+          "op": "telus",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page canada-10gb-30-days lists network \"Telus\" for Canada with ticks for 4G and 5G"
+        },
+        {
+          "op": "videotron",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page canada-10gb-30-days lists network \"Videotron\" for Canada with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "FR": {
+      "networks": [
+        {
+          "op": "bouygues",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page france-10gb-30-days lists network \"Bouygues Telecom\" for France with ticks for 4G and 5G"
+        },
+        {
+          "op": "free",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page france-10gb-30-days lists network \"Free Mobile\" for France with ticks for 4G and 5G"
+        },
+        {
+          "op": "orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page france-10gb-30-days lists network \"Orange\" for France with ticks for 4G and 5G"
+        },
+        {
+          "op": "sfr",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page france-10gb-30-days lists network \"SFR\" for France with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "AT": {
+      "networks": [
+        {
+          "op": "a1",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page austria-10gb-30-days lists network \"A1 Telekom\" for Austria with ticks for 4G and 5G"
+        },
+        {
+          "op": "drei",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page austria-10gb-30-days lists network \"H3G\" for Austria with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "AU": {
+      "networks": [
+        {
+          "op": "optus",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page australia-10gb-30-days lists network \"Optus\" for Australia with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "BR": {
+      "networks": [
+        {
+          "op": "tim",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page brazil-10gb-30-days lists network \"TIM Brasil\" for Brazil with ticks for 4G and 5G"
+        },
+        {
+          "op": "vivo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page brazil-10gb-30-days lists network \"Vivo\" for Brazil with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "MX": {
+      "networks": [
+        {
+          "op": "mx-altan",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page mexico-10gb-30-days lists network \"Altan Redes\" for Mexico with ticks for 4G"
+        },
+        {
+          "op": "mx-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page mexico-10gb-30-days lists network \"Movistar\" for Mexico with ticks for 4G and 5G"
+        },
+        {
+          "op": "mx-telcel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page mexico-10gb-30-days lists network \"Telcel Mexico\" for Mexico with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "DE": {
+      "networks": [
+        {
+          "op": "de-o2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page germany-10gb-30-days lists network \"O2\" for Germany with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "GB": {
+      "networks": [
+        {
+          "op": "gb-ee",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page uk-10gb-30-days lists network \"EE\" for United Kingdom with ticks for 4G and 5G"
+        },
+        {
+          "op": "gb-three",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page uk-10gb-30-days lists network \"Three\" for United Kingdom with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "ES": {
+      "networks": [
+        {
+          "op": "es-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page spain-10gb-30-days lists network \"Orange Spain\" for Spain with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "IT": {
+      "networks": [
+        {
+          "op": "it-iliad",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page italy-10gb-30-days lists network \"Iliad\" for Italy with ticks for 4G and 5G"
+        },
+        {
+          "op": "it-windtre",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page italy-10gb-30-days lists network \"WindTre\" for Italy with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "JP": {
+      "networks": [
+        {
+          "op": "jp-kddi",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page japan-10gb-30-days lists network \"KDDI\" for Japan with ticks for 4G and 5G"
+        },
+        {
+          "op": "jp-docomo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page japan-10gb-30-days lists network \"NTT Docomo\" for Japan with ticks for 4G and 5G"
+        },
+        {
+          "op": "jp-softbank",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page japan-10gb-30-days lists network \"Softbank\" for Japan with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "NL": {
+      "networks": [
+        {
+          "op": "nl-kpn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page netherlands-10gb-30-days lists network \"KPN\" for Netherlands with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "CH": {
+      "networks": [
+        {
+          "op": "ch-salt",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page switzerland-10gb-30-days lists network \"Salt\" for Switzerland with ticks for 4G and 5G"
+        },
+        {
+          "op": "ch-sunrise",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page switzerland-10gb-30-days lists network \"Sunrise\" for Switzerland with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "PT": {
+      "networks": [
+        {
+          "op": "pt-meo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page portugal-10gb-30-days lists network \"Meo (TMN)\" for Portugal with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "GR": {
+      "networks": [
+        {
+          "op": "gr-nova",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page greece-10gb-30-days lists network \"Nova\" for Greece with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "NZ": {
+      "networks": [
+        {
+          "op": "nz-2degrees",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page new-zealand-10gb-30-days lists network \"2 Degrees\" for New Zealand with ticks for 4G and 5G"
+        },
+        {
+          "op": "nz-spark",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page new-zealand-10gb-30-days lists network \"Spark\" for New Zealand with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "CO": {
+      "networks": [
+        {
+          "op": "co-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page colombia-10gb-30-days lists network \"Movistar\" for Colombia with ticks for 4G and 5G"
+        },
+        {
+          "op": "co-tigo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page colombia-10gb-30-days lists network \"Tigo\" for Colombia with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "PE": {
+      "networks": [
+        {
+          "op": "pe-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page peru-10gb-30-days lists network \"Movistar\" for Peru with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "PL": {
+      "networks": [
+        {
+          "op": "pl-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page poland-10gb-30-days lists network \"Orange\" for Poland with ticks for 4G and 5G"
+        },
+        {
+          "op": "pl-play",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Ubigi plan page poland-10gb-30-days lists network \"Play\" for Poland with ticks for 4G and 5G"
+        }
+      ]
+    },
+    "AD": {
+      "networks": [
+        {
+          "op": "ad-som-mobiland",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Andorra Telecom\" on https://cellulardata.ubigi.com/rates-and-coverage/andorra-data-plans/andorra-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "AE": {
+      "networks": [
+        {
+          "op": "ae-du",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"DU\" on https://cellulardata.ubigi.com/rates-and-coverage/uae-data-plans/uae-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "AL": {
+      "networks": [
+        {
+          "op": "al-one",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"One Albania\" on https://cellulardata.ubigi.com/rates-and-coverage/albania-data-plans/albania-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "AM": {
+      "networks": [
+        {
+          "op": "am-team",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Armenia Telecom\" on https://cellulardata.ubigi.com/rates-and-coverage/armenia-data-plans/armenia-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "AO": {
+      "networks": [
+        {
+          "op": "ao-africell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Africell\" on https://cellulardata.ubigi.com/rates-and-coverage/angola-data-plans/angola-3gb-15-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "AR": {
+      "networks": [
+        {
+          "op": "ar-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://cellulardata.ubigi.com/rates-and-coverage/argentina-data-plans/argentina-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "AW": {
+      "networks": [
+        {
+          "op": "aw-digicel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel Group\" on https://cellulardata.ubigi.com/rates-and-coverage/aruba-data-plans/aruba-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "AZ": {
+      "networks": [
+        {
+          "op": "az-azercell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Azercell\" on https://cellulardata.ubigi.com/rates-and-coverage/azerbaijan-data-plans/azerbaijan-3gb-15-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BA": {
+      "networks": [
+        {
+          "op": "ba-bh-mobile",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"BH Telecom\" on https://cellulardata.ubigi.com/rates-and-coverage/bosnia-herzegovina-data-plans/bosnia-herzegovina-10gb-30-days/ (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ba-ht-eronet",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"HT Eronet\" on https://cellulardata.ubigi.com/rates-and-coverage/bosnia-herzegovina-data-plans/bosnia-herzegovina-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BD": {
+      "networks": [
+        {
+          "op": "bd-banglalink",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Banglalink\" on https://cellulardata.ubigi.com/rates-and-coverage/bangladesh-data-plans/bangladesh-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BE": {
+      "networks": [
+        {
+          "op": "be-orange-belgium",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange (Mobistar)\" on https://cellulardata.ubigi.com/rates-and-coverage/belgium-data-plans/belgium-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "be-base",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telenet\" on https://cellulardata.ubigi.com/rates-and-coverage/belgium-data-plans/belgium-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BF": {
+      "networks": [
+        {
+          "op": "bf-moov",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Moov Africa\" on https://cellulardata.ubigi.com/rates-and-coverage/burkina-faso-data-plans/burkina-faso-3gb-15-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BG": {
+      "networks": [
+        {
+          "op": "bg-a1-bg",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1 Telekom\" on https://cellulardata.ubigi.com/rates-and-coverage/bulgaria-data-plans/bulgaria-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "bg-vivacom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vivacom\" on https://cellulardata.ubigi.com/rates-and-coverage/bulgaria-data-plans/bulgaria-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BH": {
+      "networks": [
+        {
+          "op": "bh-batelco",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Batelco\" on https://cellulardata.ubigi.com/rates-and-coverage/bahrain-data-plans/bahrain-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "bh-stc",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"STC Bahreïn\" on https://cellulardata.ubigi.com/rates-and-coverage/bahrain-data-plans/bahrain-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "bh-zain-bh",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain\" on https://cellulardata.ubigi.com/rates-and-coverage/bahrain-data-plans/bahrain-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BI": {
+      "networks": [
+        {
+          "op": "bi-lumitel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Lumitel\" on https://cellulardata.ubigi.com/rates-and-coverage/burundi-data-plans/burundi-3gb-15-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BJ": {
+      "networks": [
+        {
+          "op": "bj-mtn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://cellulardata.ubigi.com/rates-and-coverage/benin-data-plans/benin-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BO": {
+      "networks": [
+        {
+          "op": "bo-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://cellulardata.ubigi.com/rates-and-coverage/bolivia-data-plans/bolivia-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BS": {
+      "networks": [
+        {
+          "op": "bs-aliv",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Aliv\" on https://cellulardata.ubigi.com/rates-and-coverage/bahamas-data-plans/bahamas-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BW": {
+      "networks": [
+        {
+          "op": "bw-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://cellulardata.ubigi.com/rates-and-coverage/botswana-data-plans/botswana-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BY": {
+      "networks": [
+        {
+          "op": "by-life",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Life\" on https://cellulardata.ubigi.com/rates-and-coverage/belarus-data-plans/belarus-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CD": {
+      "networks": [
+        {
+          "op": "cd-africell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Africell\" on https://cellulardata.ubigi.com/rates-and-coverage/democratic-republic-of-the-congo-data-plans/democratic-republic-of-the-congo-1gb-7-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CF": {
+      "networks": [
+        {
+          "op": "cf-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://cellulardata.ubigi.com/rates-and-coverage/central-african-republic-data-plans/central-african-republic-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CI": {
+      "networks": [
+        {
+          "op": "ci-mtn",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://cellulardata.ubigi.com/rates-and-coverage/cote-divoire-data-plans/cote-divoire-10gb-30-days/ (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ci-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://cellulardata.ubigi.com/rates-and-coverage/cote-divoire-data-plans/cote-divoire-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CL": {
+      "networks": [
+        {
+          "op": "cl-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://cellulardata.ubigi.com/rates-and-coverage/chile-data-plans/chile-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CM": {
+      "networks": [
+        {
+          "op": "cm-mtn-cameroon",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://cellulardata.ubigi.com/rates-and-coverage/cameroon-data-plans/cameroon-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CN": {
+      "networks": [
+        {
+          "op": "cn-china-telecom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"China Telecom\" on https://cellulardata.ubigi.com/rates-and-coverage/china-data-plans/china-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CR": {
+      "networks": [
+        {
+          "op": "cr-liberty",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Liberty\" on https://cellulardata.ubigi.com/rates-and-coverage/costa-rica-data-plans/costa-rica-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CV": {
+      "networks": [
+        {
+          "op": "cv-cvmovel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"CV Movel\" on https://cellulardata.ubigi.com/rates-and-coverage/cape-verde-data-plans/cape-verde-3gb-15-days/ (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "cv-t",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Unitel\" on https://cellulardata.ubigi.com/rates-and-coverage/cape-verde-data-plans/cape-verde-3gb-15-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CY": {
+      "networks": [
+        {
+          "op": "cy-epic",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Epic\" on https://cellulardata.ubigi.com/rates-and-coverage/cyprus-data-plans/cyprus-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "cy-primetel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Primetel\" on https://cellulardata.ubigi.com/rates-and-coverage/cyprus-data-plans/cyprus-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CZ": {
+      "networks": [
+        {
+          "op": "cz-o2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"O2 Czech Republic\" on https://cellulardata.ubigi.com/rates-and-coverage/czech-republic-data-plans/czech-republic-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "DK": {
+      "networks": [
+        {
+          "op": "dk-tdc",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Nuuday\" on https://cellulardata.ubigi.com/rates-and-coverage/denmark-data-plans/denmark-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "dk-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia\" on https://cellulardata.ubigi.com/rates-and-coverage/denmark-data-plans/denmark-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "DO": {
+      "networks": [
+        {
+          "op": "do-altice",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Altice\" on https://cellulardata.ubigi.com/rates-and-coverage/dominican-republic-data-plans/dominican-republic-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "DZ": {
+      "networks": [
+        {
+          "op": "dz-mobilis",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"ATM Mobilis\" on https://cellulardata.ubigi.com/rates-and-coverage/algeria-data-plans/algeria-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "EC": {
+      "networks": [
+        {
+          "op": "ec-movistar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://cellulardata.ubigi.com/rates-and-coverage/ecuador-data-plans/ecuador-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "EE": {
+      "networks": [
+        {
+          "op": "ee-tele2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele 2 Estonie\" on https://cellulardata.ubigi.com/rates-and-coverage/estonia-data-plans/estonia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ee-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia\" on https://cellulardata.ubigi.com/rates-and-coverage/estonia-data-plans/estonia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "EG": {
+      "networks": [
+        {
+          "op": "eg-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Egypt\" on https://cellulardata.ubigi.com/rates-and-coverage/egypt-data-plans/egypt-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "eg-e",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"e& (Etisalat)\" on https://cellulardata.ubigi.com/rates-and-coverage/egypt-data-plans/egypt-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "ET": {
+      "networks": [
+        {
+          "op": "et-safari",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Safaricom\" on https://cellulardata.ubigi.com/rates-and-coverage/ethiopia-data-plans/ethiopia-3gb-15-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "FI": {
+      "networks": [
+        {
+          "op": "fi-dna",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"DNA\" on https://cellulardata.ubigi.com/rates-and-coverage/finland-data-plans/finland-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "fi-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia (Sonera)\" on https://cellulardata.ubigi.com/rates-and-coverage/finland-data-plans/finland-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "FJ": {
+      "networks": [
+        {
+          "op": "fj-digicel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel Pacific\" on https://cellulardata.ubigi.com/rates-and-coverage/fiji-data-plans/fiji-3gb-15-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "FO": {
+      "networks": [
+        {
+          "op": "fo-nema",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Nema\" on https://cellulardata.ubigi.com/rates-and-coverage/faroe-islands-data-plans/faroe-islands-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "GA": {
+      "networks": [
+        {
+          "op": "ga-libertis",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MOOV Africa\" on https://cellulardata.ubigi.com/rates-and-coverage/gabon-data-plans/gabon-3gb-15-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "GE": {
+      "networks": [
+        {
+          "op": "ge-cellfie",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cellfie Mobile\" on https://cellulardata.ubigi.com/rates-and-coverage/georgia-data-plans/georgia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "GH": {
+      "networks": [
+        {
+          "op": "gh-mtn",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://cellulardata.ubigi.com/rates-and-coverage/ghana-data-plans/ghana-3gb-15-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "GI": {
+      "networks": [
+        {
+          "op": "gi-gibtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Gibtelecom\" on https://cellulardata.ubigi.com/rates-and-coverage/gibraltar-data-plans/gibraltar-3gb-15-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "GL": {
+      "networks": [
+        {
+          "op": "gl-tusass",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tusass\" on https://cellulardata.ubigi.com/rates-and-coverage/greenland-data-plans/greenland-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "GN": {
+      "networks": [
+        {
+          "op": "gn-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://cellulardata.ubigi.com/rates-and-coverage/guinea-data-plans/guinea-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "GT": {
+      "networks": [
+        {
+          "op": "gt-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://cellulardata.ubigi.com/rates-and-coverage/guatemala-data-plans/guatemala-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "HK": {
+      "networks": [
+        {
+          "op": "hk-smartone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Smartone\" on https://cellulardata.ubigi.com/rates-and-coverage/hong-kong-data-plans/hong-kong-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "HN": {
+      "networks": [
+        {
+          "op": "hn-claro",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://cellulardata.ubigi.com/rates-and-coverage/honduras-data-plans/honduras-10gb-30-days/ (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "hn-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://cellulardata.ubigi.com/rates-and-coverage/honduras-data-plans/honduras-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "HR": {
+      "networks": [
+        {
+          "op": "hr-a1-hr",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1 Croatia\" on https://cellulardata.ubigi.com/rates-and-coverage/croatia-data-plans/croatia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "HU": {
+      "networks": [
+        {
+          "op": "hu-yettel-hungary",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Yettel\" on https://cellulardata.ubigi.com/rates-and-coverage/hungary-data-plans/hungary-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "ID": {
+      "networks": [
+        {
+          "op": "id-indosat",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Indosat Ooredoo Hutchison (IOH)\" on https://cellulardata.ubigi.com/rates-and-coverage/indonesia-data-plans/indonesia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "IE": {
+      "networks": [
+        {
+          "op": "ie-eir",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"EIR\" on https://cellulardata.ubigi.com/rates-and-coverage/ireland-data-plans/ireland-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ie-3",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Three\" on https://cellulardata.ubigi.com/rates-and-coverage/ireland-data-plans/ireland-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "IL": {
+      "networks": [
+        {
+          "op": "il-hot-mobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Hot Mobile\" on https://cellulardata.ubigi.com/rates-and-coverage/israel-data-plans/israel-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "il-pelephone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Pelephone\" on https://cellulardata.ubigi.com/rates-and-coverage/israel-data-plans/israel-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "IQ": {
+      "networks": [
+        {
+          "op": "iq-asia-cell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Asiacell\" on https://cellulardata.ubigi.com/rates-and-coverage/iraq-data-plans/iraq-10gb-30-days/ (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "iq-zain",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain\" on https://cellulardata.ubigi.com/rates-and-coverage/iraq-data-plans/iraq-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "IS": {
+      "networks": [
+        {
+          "op": "is-syn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://cellulardata.ubigi.com/rates-and-coverage/iceland-data-plans/iceland-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "JO": {
+      "networks": [
+        {
+          "op": "jo-umniah",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Umniah\" on https://cellulardata.ubigi.com/rates-and-coverage/jordan-data-plans/jordan-10gb-30-days/ (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "jo-zain-jo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain Jordan\" on https://cellulardata.ubigi.com/rates-and-coverage/jordan-data-plans/jordan-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "KE": {
+      "networks": [
+        {
+          "op": "ke-safaricom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Safaricom\" on https://cellulardata.ubigi.com/rates-and-coverage/kenya-data-plans/kenya-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "KG": {
+      "networks": [
+        {
+          "op": "kg-beeline",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Beeline\" on https://cellulardata.ubigi.com/rates-and-coverage/kyrgyzstan-data-plans/kyrgyzstan-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "KH": {
+      "networks": [
+        {
+          "op": "kh-metfone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Metfone\" on https://cellulardata.ubigi.com/rates-and-coverage/cambodia-data-plans/cambodia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "KR": {
+      "networks": [
+        {
+          "op": "kr-lg-u",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"LGU+\" on https://cellulardata.ubigi.com/rates-and-coverage/south-korea-data-plans/south-korea-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "kr-sktelecom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"SK Telecom\" on https://cellulardata.ubigi.com/rates-and-coverage/south-korea-data-plans/south-korea-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "KW": {
+      "networks": [
+        {
+          "op": "kw-stc",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"STC Kuwait\" on https://cellulardata.ubigi.com/rates-and-coverage/kuwait-data-plans/kuwait-10gb-30-days/ (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "kw-zain-kw",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain Kuwait\" on https://cellulardata.ubigi.com/rates-and-coverage/kuwait-data-plans/kuwait-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "KZ": {
+      "networks": [
+        {
+          "op": "kz-beeline",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Beeline\" on https://cellulardata.ubigi.com/rates-and-coverage/kazakhstan-data-plans/kazakhstan-10gb-30-days/ (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "kz-tele2-kz",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele2\" on https://cellulardata.ubigi.com/rates-and-coverage/kazakhstan-data-plans/kazakhstan-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "LK": {
+      "networks": [
+        {
+          "op": "lk-hutch",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Hutch\" on https://cellulardata.ubigi.com/rates-and-coverage/sri-lanka-data-plans/sri-lanka-10gb-30-days/ (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "lk-sltmobitel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mobitel\" on https://cellulardata.ubigi.com/rates-and-coverage/sri-lanka-data-plans/sri-lanka-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "LT": {
+      "networks": [
+        {
+          "op": "lt-tele2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele 2 Lituanie\" on https://cellulardata.ubigi.com/rates-and-coverage/lithuania-data-plans/lithuania-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "lt-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia\" on https://cellulardata.ubigi.com/rates-and-coverage/lithuania-data-plans/lithuania-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "LU": {
+      "networks": [
+        {
+          "op": "lu-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://cellulardata.ubigi.com/rates-and-coverage/luxembourg-data-plans/luxembourg-10gb-7-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "LV": {
+      "networks": [
+        {
+          "op": "lv-lmt",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"LMT\" on https://cellulardata.ubigi.com/rates-and-coverage/latvia-data-plans/latvia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "lv-tele2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele 2 Lettonie\" on https://cellulardata.ubigi.com/rates-and-coverage/latvia-data-plans/latvia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MA": {
+      "networks": [
+        {
+          "op": "ma-iam",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Maroc Telecom\" on https://cellulardata.ubigi.com/rates-and-coverage/morocco-data-plans/morocco-10gb-30-days/ (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ma-orange-morocco",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://cellulardata.ubigi.com/rates-and-coverage/morocco-data-plans/morocco-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MD": {
+      "networks": [
+        {
+          "op": "md-moldcell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Moldcell\" on https://cellulardata.ubigi.com/rates-and-coverage/moldova-data-plans/moldova-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "ME": {
+      "networks": [
+        {
+          "op": "me-m-tel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"M-Tel\" on https://cellulardata.ubigi.com/rates-and-coverage/montenegro-data-plans/montenegro-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "me-one",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"One Montenegro\" on https://cellulardata.ubigi.com/rates-and-coverage/montenegro-data-plans/montenegro-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MG": {
+      "networks": [
+        {
+          "op": "mg-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Madagascar\" on https://cellulardata.ubigi.com/rates-and-coverage/madagascar-data-plans/madagascar-10gb-30-days/ (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "mg-telma",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Yas\" on https://cellulardata.ubigi.com/rates-and-coverage/madagascar-data-plans/madagascar-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MK": {
+      "networks": [
+        {
+          "op": "mk-a1-mk",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1 Telekom\" on https://cellulardata.ubigi.com/rates-and-coverage/macedonia-data-plans/macedonia-3gb-15-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "ML": {
+      "networks": [
+        {
+          "op": "ml-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://cellulardata.ubigi.com/rates-and-coverage/mali-data-plans/mali-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MO": {
+      "networks": [
+        {
+          "op": "mo-china-telecom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"China Telecom\" on https://cellulardata.ubigi.com/rates-and-coverage/macau-data-plans/macau-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MT": {
+      "networks": [
+        {
+          "op": "mt-epic",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Epic\" on https://cellulardata.ubigi.com/rates-and-coverage/malta-data-plans/malta-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "mt-go",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"GoMobile\" on https://cellulardata.ubigi.com/rates-and-coverage/malta-data-plans/malta-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "mt-melita",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Melita Malte\" on https://cellulardata.ubigi.com/rates-and-coverage/malta-data-plans/malta-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MU": {
+      "networks": [
+        {
+          "op": "mu-my-t",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cellplus\" on https://cellulardata.ubigi.com/rates-and-coverage/mauritius-data-plans/mauritius-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "mu-emtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Emtel\" on https://cellulardata.ubigi.com/rates-and-coverage/mauritius-data-plans/mauritius-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MV": {
+      "networks": [
+        {
+          "op": "mv-dhiraagu",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Dhiraagu\" on https://cellulardata.ubigi.com/rates-and-coverage/maldives-data-plans/maldives-3gb-15-days/ (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "mv-ooredoo",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo Maldives\" on https://cellulardata.ubigi.com/rates-and-coverage/maldives-data-plans/maldives-3gb-15-days/ (2G/3G only; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MY": {
+      "networks": [
+        {
+          "op": "my-maxis",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Maxis\" on https://cellulardata.ubigi.com/rates-and-coverage/malaysia-data-plans/malaysia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "my-yes",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"YTL\" on https://cellulardata.ubigi.com/rates-and-coverage/malaysia-data-plans/malaysia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MZ": {
+      "networks": [
+        {
+          "op": "mz-movitel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movitel\" on https://cellulardata.ubigi.com/rates-and-coverage/mozambique-data-plans/mozambique-3gb-15-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "NC": {
+      "networks": [
+        {
+          "op": "nc-mobilis",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"OPT\" on https://cellulardata.ubigi.com/rates-and-coverage/new-caledonia-data-plans/new-caledonia-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "NG": {
+      "networks": [
+        {
+          "op": "ng-mtn",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://cellulardata.ubigi.com/rates-and-coverage/nigeria-data-plans/nigeria-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "NI": {
+      "networks": [
+        {
+          "op": "ni-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo Nicaragua\" on https://cellulardata.ubigi.com/rates-and-coverage/nicaragua-data-plans/nicaragua-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "NO": {
+      "networks": [
+        {
+          "op": "no-ice",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"ICE\" on https://cellulardata.ubigi.com/rates-and-coverage/norway-data-plans/norway-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "no-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia\" on https://cellulardata.ubigi.com/rates-and-coverage/norway-data-plans/norway-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "NP": {
+      "networks": [
+        {
+          "op": "np-ncell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ncell\" on https://cellulardata.ubigi.com/rates-and-coverage/nepal-data-plans/nepal-3gb-15-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "OM": {
+      "networks": [
+        {
+          "op": "om-omantel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Omantel\" on https://cellulardata.ubigi.com/rates-and-coverage/oman-data-plans/oman-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "PA": {
+      "networks": [
+        {
+          "op": "pa-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo Panama\" on https://cellulardata.ubigi.com/rates-and-coverage/panama-data-plans/panama-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "PF": {
+      "networks": [
+        {
+          "op": "pf-vini",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vini Mobile\" on https://cellulardata.ubigi.com/rates-and-coverage/french-polynesia-data-plans/french-polynesia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "PH": {
+      "networks": [
+        {
+          "op": "ph-dito",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Dito\" on https://cellulardata.ubigi.com/rates-and-coverage/philippines-data-plans/philippines-10gb-30-days/ (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ph-smart",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Smart\" on https://cellulardata.ubigi.com/rates-and-coverage/philippines-data-plans/philippines-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "PK": {
+      "networks": [
+        {
+          "op": "pk-jazz",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Jazz Pakistan\" on https://cellulardata.ubigi.com/rates-and-coverage/pakistan-data-plans/pakistan-10gb-30-days/ (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "pk-zong",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zong\" on https://cellulardata.ubigi.com/rates-and-coverage/pakistan-data-plans/pakistan-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "PS": {
+      "networks": [
+        {
+          "op": "ps-ooredoo",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo\" on https://cellulardata.ubigi.com/rates-and-coverage/palestine-data-plans/palestine-10gb-30-days/ (2G/3G only; collected 2026-12-21)"
+        }
+      ]
+    },
+    "PY": {
+      "networks": [
+        {
+          "op": "py-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://cellulardata.ubigi.com/rates-and-coverage/paraguay-data-plans/paraguay-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "QA": {
+      "networks": [
+        {
+          "op": "qa-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone Qatar\" on https://cellulardata.ubigi.com/rates-and-coverage/qatar-data-plans/qatar-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "RO": {
+      "networks": [
+        {
+          "op": "ro-digi-mobil",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digi\" on https://cellulardata.ubigi.com/rates-and-coverage/romania-data-plans/romania-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ro-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Romania\" on https://cellulardata.ubigi.com/rates-and-coverage/romania-data-plans/romania-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "RS": {
+      "networks": [
+        {
+          "op": "rs-yettel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Yettel\" on https://cellulardata.ubigi.com/rates-and-coverage/serbia-data-plans/serbia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "RU": {
+      "networks": [
+        {
+          "op": "ru-beeline",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Beeline\" on https://cellulardata.ubigi.com/rates-and-coverage/russia-data-plans/russia-10gb-30-days/ (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ru-t2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"T2\" on https://cellulardata.ubigi.com/rates-and-coverage/russia-data-plans/russia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "RW": {
+      "networks": [
+        {
+          "op": "rw-mtn-rwanda",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://cellulardata.ubigi.com/rates-and-coverage/rwanda-data-plans/rwanda-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SA": {
+      "networks": [
+        {
+          "op": "sa-zain-sa",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain Saudi Arabia\" on https://cellulardata.ubigi.com/rates-and-coverage/saudi-arabia-data-plans/saudi-arabia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SD": {
+      "networks": [
+        {
+          "op": "sd-zain-sd",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain\" on https://cellulardata.ubigi.com/rates-and-coverage/sudan-data-plans/sudan-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SE": {
+      "networks": [
+        {
+          "op": "se-tele2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele2\" on https://cellulardata.ubigi.com/rates-and-coverage/sweden-data-plans/sweden-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "se-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia\" on https://cellulardata.ubigi.com/rates-and-coverage/sweden-data-plans/sweden-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SG": {
+      "networks": [
+        {
+          "op": "sg-simba",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Simba\" on https://cellulardata.ubigi.com/rates-and-coverage/singapore-data-plans/singapore-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "sg-starhub",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"StarHub\" on https://cellulardata.ubigi.com/rates-and-coverage/singapore-data-plans/singapore-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SI": {
+      "networks": [
+        {
+          "op": "si-a1-si",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1 Slovenia\" on https://cellulardata.ubigi.com/rates-and-coverage/slovenia-data-plans/slovenia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SK": {
+      "networks": [
+        {
+          "op": "sk-o2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"O2 Slovakia\" on https://cellulardata.ubigi.com/rates-and-coverage/slovakia-data-plans/slovakia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "sk-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://cellulardata.ubigi.com/rates-and-coverage/slovakia-data-plans/slovakia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SN": {
+      "networks": [
+        {
+          "op": "sn-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Sonatel-Orange\" on https://cellulardata.ubigi.com/rates-and-coverage/senegal-data-plans/senegal-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SS": {
+      "networks": [
+        {
+          "op": "ss-mtn",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://cellulardata.ubigi.com/rates-and-coverage/south-sudan-data-plans/south-sudan-3gb-15-days/ (2G/3G only; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SV": {
+      "networks": [
+        {
+          "op": "sv-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://cellulardata.ubigi.com/rates-and-coverage/el-salvador-data-plans/el-salvador-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SZ": {
+      "networks": [
+        {
+          "op": "sz-mtn-eswatini",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN Eswatini\" on https://cellulardata.ubigi.com/rates-and-coverage/eswatini-data-plans/eswatini-10gb-7-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "TG": {
+      "networks": [
+        {
+          "op": "tg-togo-cell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"YAS\" on https://cellulardata.ubigi.com/rates-and-coverage/togo-data-plans/togo-1gb-7-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "TH": {
+      "networks": [
+        {
+          "op": "th-ais",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"AIS\" on https://cellulardata.ubigi.com/rates-and-coverage/thailand-data-plans/thailand-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "th-truemove-h",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"True Move\" on https://cellulardata.ubigi.com/rates-and-coverage/thailand-data-plans/thailand-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "TN": {
+      "networks": [
+        {
+          "op": "tn-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Tunisie\" on https://cellulardata.ubigi.com/rates-and-coverage/tunisia-data-plans/tunisia-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "TR": {
+      "networks": [
+        {
+          "op": "tr-turk-telekom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Turk Telecom\" on https://cellulardata.ubigi.com/rates-and-coverage/turkey-data-plans/turkey-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "tr-turkcell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Turkcell\" on https://cellulardata.ubigi.com/rates-and-coverage/turkey-data-plans/turkey-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "TW": {
+      "networks": [
+        {
+          "op": "tw-fareastone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"FET\" on https://cellulardata.ubigi.com/rates-and-coverage/taiwan-data-plans/taiwan-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "tw-taiwan-mobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Taiwan Mobile\" on https://cellulardata.ubigi.com/rates-and-coverage/taiwan-data-plans/taiwan-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "TZ": {
+      "networks": [
+        {
+          "op": "tz-halotel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Halotel\" on https://cellulardata.ubigi.com/rates-and-coverage/tanzania-data-plans/tanzania-25gb-30-days/ (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "tz-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Yas\" on https://cellulardata.ubigi.com/rates-and-coverage/tanzania-data-plans/tanzania-25gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "UA": {
+      "networks": [
+        {
+          "op": "ua-lifecell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"LifeCell\" on https://cellulardata.ubigi.com/rates-and-coverage/ukraine-data-plans/ukraine-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "UG": {
+      "networks": [
+        {
+          "op": "ug-mtn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://cellulardata.ubigi.com/rates-and-coverage/uganda-data-plans/uganda-3gb-15-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "UY": {
+      "networks": [
+        {
+          "op": "uy-antel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Antel\" on https://cellulardata.ubigi.com/rates-and-coverage/uruguay-data-plans/uruguay-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "UZ": {
+      "networks": [
+        {
+          "op": "uz-beeline",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Beelines\" on https://cellulardata.ubigi.com/rates-and-coverage/uzbekistan-data-plans/uzbekistan-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "uz-uzmobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Uztelecom\" on https://cellulardata.ubigi.com/rates-and-coverage/uzbekistan-data-plans/uzbekistan-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "VE": {
+      "networks": [
+        {
+          "op": "ve-movistar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://cellulardata.ubigi.com/rates-and-coverage/venezuela-data-plans/venezuela-10gb-30-days/ (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "VN": {
+      "networks": [
+        {
+          "op": "vn-vinaphone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"VNPT\" on https://cellulardata.ubigi.com/rates-and-coverage/vietnam-data-plans/vietnam-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "XK": {
+      "networks": [
+        {
+          "op": "xk-ipko",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"IPKO Kosovo\" on https://cellulardata.ubigi.com/rates-and-coverage/kosovo-data-plans/kosovo-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "ZA": {
+      "networks": [
+        {
+          "op": "za-mtn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://cellulardata.ubigi.com/rates-and-coverage/south-africa-data-plans/south-africa-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "za-telkom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telkom Afrique du Sud\" on https://cellulardata.ubigi.com/rates-and-coverage/south-africa-data-plans/south-africa-10gb-30-days/ (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "ZM": {
+      "networks": [
+        {
+          "op": "zm-mtn",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://cellulardata.ubigi.com/rates-and-coverage/zambia-data-plans/zambia-3gb-15-days/ (2G/3G only; collected 2026-12-21)"
+        }
+      ]
+    }
+  }
+}

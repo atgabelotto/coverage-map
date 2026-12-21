@@ -1,0 +1,2220 @@
+{
+  "id": "airalo",
+  "name": "Airalo country eSIMs",
+  "short": "Airalo",
+  "home": null,
+  "verified": "2026-12-21",
+  "source": "https://www.airalo.com",
+  "note": "Airalo product pages show a primary network and sometimes '+1 other' without naming it. Technology per network is not stated on the pages. Austria's page shows only the Airalo brand, not a carrier, so Austria is left out.",
+  "countries": {
+    "CA": {
+      "networks": [
+        {
+          "op": "bell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network on Canada eSIM page"
+        }
+      ]
+    },
+    "US": {
+      "networks": [
+        {
+          "op": "tmobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network on US eSIM page"
+        },
+        {
+          "op": "att",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "assumed",
+          "why": "Page lists '+1 other' network, unnamed"
+        }
+      ]
+    },
+    "FR": {
+      "networks": [
+        {
+          "op": "bouygues",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network on France eSIM page"
+        },
+        {
+          "op": "orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "assumed",
+          "why": "Page lists '+1 other' network, unnamed"
+        }
+      ]
+    },
+    "AU": {
+      "networks": [
+        {
+          "op": "optus",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network on Australia eSIM page"
+        }
+      ]
+    },
+    "BR": {
+      "networks": [
+        {
+          "op": "vivo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network on Brazil eSIM page"
+        }
+      ]
+    },
+    "DE": {
+      "networks": [
+        {
+          "op": "de-o2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network (O2) on Airalo eSIM page"
+        }
+      ]
+    },
+    "GB": {
+      "networks": [
+        {
+          "op": "gb-ee",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network (EE) on Airalo eSIM page"
+        }
+      ]
+    },
+    "CH": {
+      "networks": [
+        {
+          "op": "ch-sunrise",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network (Sunrise) on Airalo eSIM page"
+        }
+      ]
+    },
+    "ES": {
+      "networks": [
+        {
+          "op": "es-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network (Orange) on Airalo eSIM page"
+        }
+      ]
+    },
+    "IT": {
+      "networks": [
+        {
+          "op": "it-wind-tre",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network (Wind Tre) on Airalo eSIM page"
+        }
+      ]
+    },
+    "NL": {
+      "networks": [
+        {
+          "op": "nl-kpn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network (KPN) on Airalo eSIM page"
+        }
+      ]
+    },
+    "SE": {
+      "networks": [
+        {
+          "op": "se-3",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network (3) on Airalo eSIM page"
+        }
+      ]
+    },
+    "FI": {
+      "networks": [
+        {
+          "op": "fi-dna",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network (DNA) on Airalo eSIM page"
+        }
+      ]
+    },
+    "NO": {
+      "networks": [
+        {
+          "op": "no-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network (Telia) on Airalo eSIM page"
+        }
+      ]
+    },
+    "DK": {
+      "networks": [
+        {
+          "op": "dk-3",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network (3 DK) on Airalo eSIM page"
+        }
+      ]
+    },
+    "NZ": {
+      "networks": [
+        {
+          "op": "nz-spark",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network (Spark) on Airalo eSIM page"
+        }
+      ]
+    },
+    "MX": {
+      "networks": [
+        {
+          "op": "mx-at-t",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network (AT&T) on Airalo eSIM page"
+        },
+        {
+          "op": "mx-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Shown on Airalo Mexico eSIM page"
+        }
+      ]
+    },
+    "JP": {
+      "networks": [
+        {
+          "op": "jp-softbank",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network (SoftBank) on Airalo eSIM page"
+        }
+      ]
+    },
+    "CZ": {
+      "networks": [
+        {
+          "op": "cz-o2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Primary network (O2) on Airalo eSIM page"
+        }
+      ]
+    },
+    "AD": {
+      "networks": [
+        {
+          "op": "ad-som-mobiland",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Andorra Telecom\" on https://www.airalo.com/andorra-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Handi"
+        }
+      ]
+    },
+    "AE": {
+      "networks": [
+        {
+          "op": "ae-etisalat",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Etisalat\" on https://www.airalo.com/united-arab-emirates-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Burj Mobile; Coverage info: This eSIM is for travelers to the United Arab Emirates."
+        }
+      ]
+    },
+    "AL": {
+      "networks": [
+        {
+          "op": "al-one",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"One Albania\" on https://www.airalo.com/albania-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Hej Telecom"
+        }
+      ]
+    },
+    "AM": {
+      "networks": [
+        {
+          "op": "am-viva-armenia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTS - Vivacell\" on https://www.airalo.com/armenia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Arpi Telecom"
+        }
+      ]
+    },
+    "AO": {
+      "networks": [
+        {
+          "op": "ao-africell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Africell\" on https://www.airalo.com/angola-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Kamba"
+        }
+      ]
+    },
+    "AR": {
+      "networks": [
+        {
+          "op": "ar-movistar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://www.airalo.com/argentina-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Abrazo!"
+        }
+      ]
+    },
+    "AW": {
+      "networks": [
+        {
+          "op": "aw-digicel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel\" on https://www.airalo.com/aruba-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Noord Communications"
+        }
+      ]
+    },
+    "AZ": {
+      "networks": [
+        {
+          "op": "az-bakcell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Bakcell\" on https://www.airalo.com/azerbaijan-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Yaxsi Mobile"
+        }
+      ]
+    },
+    "BA": {
+      "networks": [
+        {
+          "op": "ba-bh-mobile",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"BH Telecom\" on https://www.airalo.com/bosnia-and-herzegovina-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Bosher"
+        }
+      ]
+    },
+    "BD": {
+      "networks": [
+        {
+          "op": "bd-banglalink",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Banglalink Digital\" on https://www.airalo.com/bangladesh-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Fatafati"
+        },
+        {
+          "op": "bd-grameenphone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"GrameenPhone\" on https://www.airalo.com/bangladesh-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Fatafati"
+        }
+      ]
+    },
+    "BE": {
+      "networks": [
+        {
+          "op": "be-base",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telenet\" on https://www.airalo.com/belgium-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Belganet, Belganet+"
+        }
+      ]
+    },
+    "BF": {
+      "networks": [
+        {
+          "op": "bf-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange BF\" on https://www.airalo.com/burkina-faso-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Volta"
+        }
+      ]
+    },
+    "BG": {
+      "networks": [
+        {
+          "op": "bg-vivacom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vivacom\" on https://www.airalo.com/bulgaria-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Bultel"
+        },
+        {
+          "op": "bg-yettel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Yettel\" on https://www.airalo.com/bulgaria-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Bultel"
+        }
+      ]
+    },
+    "BH": {
+      "networks": [
+        {
+          "op": "bh-stc",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"STC\" on https://www.airalo.com/bahrain-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Saar Mobile"
+        }
+      ]
+    },
+    "BN": {
+      "networks": [
+        {
+          "op": "bn-unn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"UNN\" on https://www.airalo.com/brunei-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Muara Mobile"
+        }
+      ]
+    },
+    "BO": {
+      "networks": [
+        {
+          "op": "bo-viva",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Nuevatel\" on https://www.airalo.com/bolivia-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): WA Mobile; Coverage info: eSIM covers La Paz, Santa Cruz and Cochabamba, with limited, mostly 3G coverage in rural and high-altitude areas such as the Uyuni salt flats."
+        },
+        {
+          "op": "bo-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"tigo\" on https://www.airalo.com/bolivia-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): WA Mobile; Coverage info: eSIM covers La Paz, Santa Cruz and Cochabamba, with limited, mostly 3G coverage in rural and high-altitude areas such as the Uyuni salt flats."
+        },
+        {
+          "op": "bo-entel",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Entel\" on https://www.airalo.com/bolivia-esim (2G/3G only; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): WA Mobile; Coverage info: eSIM covers La Paz, Santa Cruz and Cochabamba, with limited, mostly 3G coverage in rural and high-altitude areas such as the Uyuni salt flats."
+        }
+      ]
+    },
+    "BS": {
+      "networks": [
+        {
+          "op": "bs-btc",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"BTC\" on https://www.airalo.com/bahamas-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Jitney Mobile, Jitney Mobile+"
+        }
+      ]
+    },
+    "BW": {
+      "networks": [
+        {
+          "op": "bw-mascom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MASCOM\" on https://www.airalo.com/botswana-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Maun Telecom"
+        }
+      ]
+    },
+    "BY": {
+      "networks": [
+        {
+          "op": "by-life",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Life:)\" on https://www.airalo.com/belarus-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Norach Telecom"
+        },
+        {
+          "op": "by-mts",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTC\" on https://www.airalo.com/belarus-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Norach Telecom"
+        }
+      ]
+    },
+    "CD": {
+      "networks": [
+        {
+          "op": "cd-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://www.airalo.com/democratic-republic-of-the-congo-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Pondu Mobile"
+        }
+      ]
+    },
+    "CF": {
+      "networks": [
+        {
+          "op": "cf-orange",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://www.airalo.com/central-african-republic-esim (2G/3G only; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Chinko"
+        }
+      ]
+    },
+    "CG": {
+      "networks": [
+        {
+          "op": "cg-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://www.airalo.com/congo-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Sanghatel"
+        }
+      ]
+    },
+    "CI": {
+      "networks": [
+        {
+          "op": "ci-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://www.airalo.com/cote-divoire-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Nouchi! Mobile"
+        }
+      ]
+    },
+    "CL": {
+      "networks": [
+        {
+          "op": "cl-movistar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://www.airalo.com/chile-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Altoque"
+        },
+        {
+          "op": "cl-wom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"WOM\" on https://www.airalo.com/chile-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Altoque"
+        }
+      ]
+    },
+    "CM": {
+      "networks": [
+        {
+          "op": "cm-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://www.airalo.com/cameroon-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Kamtok Telecom"
+        }
+      ]
+    },
+    "CN": {
+      "networks": [
+        {
+          "op": "cn-china-unicom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"China Unicom\" on https://www.airalo.com/china-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Chinacom; Coverage info: Does not include Hong Kong or Macao — please choose a dedicated eSIM for those."
+        }
+      ]
+    },
+    "CR": {
+      "networks": [
+        {
+          "op": "cr-liberty",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Liberty\" on https://www.airalo.com/costa-rica-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Hot Telecom, Hot Telecom+; Coverage info: Only local calls and SMS are supported."
+        }
+      ]
+    },
+    "CV": {
+      "networks": [
+        {
+          "op": "cv-cvmovel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"CV MOVEL\" on https://www.airalo.com/cape-verde-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Fogotel"
+        }
+      ]
+    },
+    "CY": {
+      "networks": [
+        {
+          "op": "cy-cytamobile-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cyta\" on https://www.airalo.com/cyprus-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Dekanet"
+        },
+        {
+          "op": "cy-epic",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Epic\" on https://www.airalo.com/cyprus-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Dekanet"
+        }
+      ]
+    },
+    "DO": {
+      "networks": [
+        {
+          "op": "do-altice",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Altice\" on https://www.airalo.com/dominican-republic-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Acuntel"
+        }
+      ]
+    },
+    "DZ": {
+      "networks": [
+        {
+          "op": "dz-mobilis",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mobilis\" on https://www.airalo.com/algeria-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Algecom"
+        }
+      ]
+    },
+    "EC": {
+      "networks": [
+        {
+          "op": "ec-movistar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Otecel\" on https://www.airalo.com/ecuador-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Bacanet; Coverage info: This eSIM does not cover the Galapagos Island."
+        }
+      ]
+    },
+    "EE": {
+      "networks": [
+        {
+          "op": "ee-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia\" on https://www.airalo.com/estonia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Estekom"
+        },
+        {
+          "op": "ee-tele2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele2\" on https://www.airalo.com/estonia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Estekom"
+        }
+      ]
+    },
+    "EG": {
+      "networks": [
+        {
+          "op": "eg-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://www.airalo.com/egypt-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Giza Mobile"
+        }
+      ]
+    },
+    "ET": {
+      "networks": [
+        {
+          "op": "et-safari",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Safaricom\" on https://www.airalo.com/ethiopia-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Simien"
+        }
+      ]
+    },
+    "FJ": {
+      "networks": [
+        {
+          "op": "fj-digicel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel\" on https://www.airalo.com/fiji-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Vinaka Fiji"
+        },
+        {
+          "op": "fj-vodafone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://www.airalo.com/fiji-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Vinaka Fiji"
+        }
+      ]
+    },
+    "FO": {
+      "networks": [
+        {
+          "op": "fo-froya-tele",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"FT Samskifti\" on https://www.airalo.com/faroe-islands-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Kallur Digital"
+        }
+      ]
+    },
+    "GA": {
+      "networks": [
+        {
+          "op": "ga-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel Gabon\" on https://www.airalo.com/gabon-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Libreville"
+        }
+      ]
+    },
+    "GE": {
+      "networks": [
+        {
+          "op": "ge-cellfie",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cellfie\" on https://www.airalo.com/georgia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Gaumarjos!, Gaumarjos!+; Coverage info: Outgoing local calls and incoming international calls are supported."
+        }
+      ]
+    },
+    "GI": {
+      "networks": [
+        {
+          "op": "gi-gibtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Gibtelecom\" on https://www.airalo.com/gibraltar-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Gibnet"
+        }
+      ]
+    },
+    "GL": {
+      "networks": [
+        {
+          "op": "gl-tusass",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tusass\" on https://www.airalo.com/greenland-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Nuuk Mobile"
+        }
+      ]
+    },
+    "GN": {
+      "networks": [
+        {
+          "op": "gn-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://www.airalo.com/guinea-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Guinea Miyahu"
+        }
+      ]
+    },
+    "GR": {
+      "networks": [
+        {
+          "op": "gr-nova",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Nova\" on https://www.airalo.com/greece-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Meraki Mobile; Coverage info: Covers mainland Greece but also other Greek islands including Crete, Santorini, Mykonos, Rhodes, Corfu, Kos and more."
+        },
+        {
+          "op": "gr-vodafone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://www.airalo.com/greece-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Meraki Mobile; Coverage info: Covers mainland Greece but also other Greek islands including Crete, Santorini, Mykonos, Rhodes, Corfu, Kos and more."
+        }
+      ]
+    },
+    "GT": {
+      "networks": [
+        {
+          "op": "gt-tigo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://www.airalo.com/guatemala-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Tikal Mobile"
+        },
+        {
+          "op": "gt-claro",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://www.airalo.com/guatemala-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Tikal Mobile"
+        }
+      ]
+    },
+    "HK": {
+      "networks": [
+        {
+          "op": "hk-1o1o",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Hong Kong Telecommunications (HKT)\" on https://www.airalo.com/hong-kong-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Hkmobile; Coverage info: Airalo offers this eSIM on behalf of the MVNO Webbing HK."
+        }
+      ]
+    },
+    "HN": {
+      "networks": [
+        {
+          "op": "hn-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Celtel\" on https://www.airalo.com/honduras-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Honnet"
+        }
+      ]
+    },
+    "HR": {
+      "networks": [
+        {
+          "op": "hr-telemach",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telemach\" on https://www.airalo.com/croatia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Cronet; Coverage info: Covers the mainland and the Adriatic islands (Hvar, Brac, Korcula and the Dubrovnik area)."
+        },
+        {
+          "op": "hr-a1-hr",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1\" on https://www.airalo.com/croatia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Cronet; Coverage info: Covers the mainland and the Adriatic islands (Hvar, Brac, Korcula and the Dubrovnik area)."
+        }
+      ]
+    },
+    "HU": {
+      "networks": [
+        {
+          "op": "hu-one",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://www.airalo.com/hungary-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Szia!"
+        },
+        {
+          "op": "hu-yettel-hungary",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Yettel\" on https://www.airalo.com/hungary-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Szia!"
+        }
+      ]
+    },
+    "ID": {
+      "networks": [
+        {
+          "op": "id-indosat",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"INDOSAT\" on https://www.airalo.com/indonesia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Indotel; Coverage info: Covers includes, but not only, Bali, Java, Lombok and the Gili Islands."
+        },
+        {
+          "op": "id-telkomsel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telkomsel\" on https://www.airalo.com/indonesia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Indotel; Coverage info: Covers includes, but not only, Bali, Java, Lombok and the Gili Islands."
+        },
+        {
+          "op": "id-3",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"H3G CP\" on https://www.airalo.com/indonesia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Indotel; Coverage info: Covers includes, but not only, Bali, Java, Lombok and the Gili Islands."
+        }
+      ]
+    },
+    "IE": {
+      "networks": [
+        {
+          "op": "ie-3",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"3\" on https://www.airalo.com/ireland-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Fáilte; Coverage info: This eSIM does not work in the Northern Ireland."
+        }
+      ]
+    },
+    "IQ": {
+      "networks": [
+        {
+          "op": "iq-korek",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Korek\" on https://www.airalo.com/iraq-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Babel Mobile"
+        },
+        {
+          "op": "iq-zain",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain\" on https://www.airalo.com/iraq-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Babel Mobile"
+        }
+      ]
+    },
+    "IS": {
+      "networks": [
+        {
+          "op": "is-siminn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Simmin\" on https://www.airalo.com/iceland-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Nenna Mobile"
+        },
+        {
+          "op": "is-nova",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Nova\" on https://www.airalo.com/iceland-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Nenna Mobile"
+        }
+      ]
+    },
+    "JM": {
+      "networks": [
+        {
+          "op": "jm-flow",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Flow\" on https://www.airalo.com/jamaica-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Jamcomm"
+        }
+      ]
+    },
+    "JO": {
+      "networks": [
+        {
+          "op": "jo-zain-jo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain JO\" on https://www.airalo.com/jordan-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Jornet"
+        }
+      ]
+    },
+    "KE": {
+      "networks": [
+        {
+          "op": "ke-safaricom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Safaricom\" on https://www.airalo.com/kenya-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Nakuru Mobile"
+        }
+      ]
+    },
+    "KG": {
+      "networks": [
+        {
+          "op": "kg-beeline",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Beeline\" on https://www.airalo.com/kyrgyzstan-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Doské"
+        }
+      ]
+    },
+    "KH": {
+      "networks": [
+        {
+          "op": "kh-smart",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Smart\" on https://www.airalo.com/cambodia-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Connect Cambodia"
+        }
+      ]
+    },
+    "KR": {
+      "networks": [
+        {
+          "op": "kr-sktelecom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"SK\" on https://www.airalo.com/south-korea-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): '짱 Jjang"
+        }
+      ]
+    },
+    "KW": {
+      "networks": [
+        {
+          "op": "kw-zain-kw",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain\" on https://www.airalo.com/kuwait-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Liberation Mobile"
+        },
+        {
+          "op": "kw-stc",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"STC\" on https://www.airalo.com/kuwait-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Liberation Mobile"
+        }
+      ]
+    },
+    "KY": {
+      "networks": [
+        {
+          "op": "ky-flow",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Flow\" on https://www.airalo.com/cayman-islands-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Atlantis Telecom, Atlantis Telecom+"
+        }
+      ]
+    },
+    "KZ": {
+      "networks": [
+        {
+          "op": "kz-beeline",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Beeline\" on https://www.airalo.com/kazakhstan-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Kazaknet"
+        },
+        {
+          "op": "kz-tele2-kz",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele 2\" on https://www.airalo.com/kazakhstan-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Kazaknet"
+        }
+      ]
+    },
+    "LA": {
+      "networks": [
+        {
+          "op": "la-etl",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"ETL\" on https://www.airalo.com/laos-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Pak Ou Mobile"
+        }
+      ]
+    },
+    "LB": {
+      "networks": [
+        {
+          "op": "lb-alfa",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Alfa\" on https://www.airalo.com/lebanon-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Salbeh"
+        },
+        {
+          "op": "lb-touch",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Touch\" on https://www.airalo.com/lebanon-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Salbeh"
+        }
+      ]
+    },
+    "LC": {
+      "networks": [
+        {
+          "op": "lc-digicel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel\" on https://www.airalo.com/saint-lucia-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Lucnet"
+        }
+      ]
+    },
+    "LI": {
+      "networks": [
+        {
+          "op": "li-fl1",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telecom Liechtenstein\" on https://www.airalo.com/liechtenstein-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Lie Mobile"
+        }
+      ]
+    },
+    "LK": {
+      "networks": [
+        {
+          "op": "lk-hutch",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Hutch\" on https://www.airalo.com/sri-lanka-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Ella+; Coverage info: Your Sri Lankan address will be required via SMS after activating your eSIM. This a regulatory requirement of Sri Lanka. International outgoing calls are not included."
+        }
+      ]
+    },
+    "LS": {
+      "networks": [
+        {
+          "op": "ls-vodacom",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodacom\" on https://www.airalo.com/lesotho-esim (2G/3G only; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Maloti"
+        }
+      ]
+    },
+    "LT": {
+      "networks": [
+        {
+          "op": "lt-tele2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele2\" on https://www.airalo.com/lithuania-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Lila Mobile"
+        }
+      ]
+    },
+    "LU": {
+      "networks": [
+        {
+          "op": "lu-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://www.airalo.com/luxembourg-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Luxcom"
+        }
+      ]
+    },
+    "LV": {
+      "networks": [
+        {
+          "op": "lv-tele2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele2\" on https://www.airalo.com/latvia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Labitel"
+        },
+        {
+          "op": "lv-lmt",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"LMT\" on https://www.airalo.com/latvia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Labitel"
+        }
+      ]
+    },
+    "MA": {
+      "networks": [
+        {
+          "op": "ma-orange-morocco",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://www.airalo.com/morocco-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Choukran"
+        }
+      ]
+    },
+    "MC": {
+      "networks": [
+        {
+          "op": "mc-monaco-telecom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Monaco Telecom\" on https://www.airalo.com/monaco-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Monaco; Coverage info: You can add a top-up to this eSIM within 120 days from when it was activated. Adding a new package will reset this period. France is not covered by this eSIM."
+        }
+      ]
+    },
+    "MD": {
+      "networks": [
+        {
+          "op": "md-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://www.airalo.com/moldova-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Soroca Mobile"
+        }
+      ]
+    },
+    "ME": {
+      "networks": [
+        {
+          "op": "me-m-tel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTEL\" on https://www.airalo.com/montenegro-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Jezero"
+        }
+      ]
+    },
+    "MG": {
+      "networks": [
+        {
+          "op": "mg-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://www.airalo.com/madagascar-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Madacom; Coverage info: eSIM covers Antananarivo and main towns, with limited 3G or no coverage in rural areas, smaller islands and national parks."
+        }
+      ]
+    },
+    "MK": {
+      "networks": [
+        {
+          "op": "mk-a1-mk",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1\" on https://www.airalo.com/macedonia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Matka Mobile"
+        },
+        {
+          "op": "mk-telekom-mk",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Makedonski Telekom\" on https://www.airalo.com/macedonia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Matka Mobile"
+        }
+      ]
+    },
+    "ML": {
+      "networks": [
+        {
+          "op": "ml-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://www.airalo.com/mali-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Mali Connected"
+        }
+      ]
+    },
+    "MN": {
+      "networks": [
+        {
+          "op": "mn-mobicom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mobicom\" on https://www.airalo.com/mongolia-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Mongo Mobile & Fiber"
+        }
+      ]
+    },
+    "MO": {
+      "networks": [
+        {
+          "op": "mo-ctm",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"CTM\" on https://www.airalo.com/macao-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Macao Mobile"
+        }
+      ]
+    },
+    "MT": {
+      "networks": [
+        {
+          "op": "mt-go",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"GO\" on https://www.airalo.com/malta-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Maltafone"
+        },
+        {
+          "op": "mt-melita",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Melita\" on https://www.airalo.com/malta-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Maltafone"
+        },
+        {
+          "op": "mt-epic",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Epic\" on https://www.airalo.com/malta-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Maltafone"
+        }
+      ]
+    },
+    "MU": {
+      "networks": [
+        {
+          "op": "mu-emtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Emtel\" on https://www.airalo.com/mauritius-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Mornecom"
+        }
+      ]
+    },
+    "MV": {
+      "networks": [
+        {
+          "op": "mv-dhiraagu",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Dhiraagu\" on https://www.airalo.com/maldives-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Maldives Tourist eSIM; Coverage info: Calls: only local calls are allowed. SMS: outgoing local SMS and incoming international SMS are included."
+        }
+      ]
+    },
+    "MY": {
+      "networks": [
+        {
+          "op": "my-maxis",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Maxis\" on https://www.airalo.com/malaysia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Sambungkan; Coverage info: Covers Peninsular Malaysia and Borneo (Sabah & Sarawak), but also Langkawi and Penang."
+        }
+      ]
+    },
+    "MZ": {
+      "networks": [
+        {
+          "op": "mz-vodacom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodacom\" on https://www.airalo.com/mozambique-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Nacala"
+        }
+      ]
+    },
+    "NE": {
+      "networks": [
+        {
+          "op": "ne-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Celtel\" on https://www.airalo.com/niger-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Letecom"
+        }
+      ]
+    },
+    "NG": {
+      "networks": [
+        {
+          "op": "ng-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://www.airalo.com/nigeria-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Nigercell"
+        },
+        {
+          "op": "ng-glo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Glo\" on https://www.airalo.com/nigeria-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Nigercell"
+        },
+        {
+          "op": "ng-mtn",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://www.airalo.com/nigeria-esim (2G/3G only; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Nigercell"
+        }
+      ]
+    },
+    "NI": {
+      "networks": [
+        {
+          "op": "ni-claro",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://www.airalo.com/nicaragua-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Nicarcell"
+        },
+        {
+          "op": "ni-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://www.airalo.com/nicaragua-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Nicarcell"
+        }
+      ]
+    },
+    "NP": {
+      "networks": [
+        {
+          "op": "np-ncell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ncell\" on https://www.airalo.com/nepal-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Patancell"
+        }
+      ]
+    },
+    "OM": {
+      "networks": [
+        {
+          "op": "om-omantel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Omantel\" on https://www.airalo.com/oman-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Omancom"
+        }
+      ]
+    },
+    "PE": {
+      "networks": [
+        {
+          "op": "pe-movistar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://www.airalo.com/peru-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Habla Telefon"
+        }
+      ]
+    },
+    "PH": {
+      "networks": [
+        {
+          "op": "ph-smart",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Smart\" on https://www.airalo.com/philippines-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Alpas Mobile; Coverage info: Covers the main islands, including Cebu, Bohol, Palawan and Boracay."
+        }
+      ]
+    },
+    "PK": {
+      "networks": [
+        {
+          "op": "pk-zong",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zong\" on https://www.airalo.com/pakistan-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Sheesh"
+        },
+        {
+          "op": "pk-jazz",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Jazz\" on https://www.airalo.com/pakistan-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Sheesh"
+        }
+      ]
+    },
+    "PL": {
+      "networks": [
+        {
+          "op": "pl-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://www.airalo.com/poland-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Lekko"
+        },
+        {
+          "op": "pl-plus",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Plus\" on https://www.airalo.com/poland-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Lekko"
+        },
+        {
+          "op": "pl-play",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"P4\" on https://www.airalo.com/poland-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Lekko"
+        }
+      ]
+    },
+    "PS": {
+      "networks": [
+        {
+          "op": "ps-ooredoo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo\" on https://www.airalo.com/palestine-state-of-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Tine Mobile"
+        }
+      ]
+    },
+    "PT": {
+      "networks": [
+        {
+          "op": "pt-nos",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"NOS\" on https://www.airalo.com/portugal-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Fofo Mobil; Coverage info: Coverage also includes Madeira and the Azores."
+        },
+        {
+          "op": "pt-meo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MEO\" on https://www.airalo.com/portugal-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Fofo Mobil; Coverage info: Coverage also includes Madeira and the Azores."
+        }
+      ]
+    },
+    "PY": {
+      "networks": [
+        {
+          "op": "py-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://www.airalo.com/paraguay-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Triple Communications"
+        },
+        {
+          "op": "py-claro",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://www.airalo.com/paraguay-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Triple Communications"
+        }
+      ]
+    },
+    "QA": {
+      "networks": [
+        {
+          "op": "qa-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://www.airalo.com/qatar-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Pearl Mobile"
+        }
+      ]
+    },
+    "RO": {
+      "networks": [
+        {
+          "op": "ro-digi-mobil",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digi\" on https://www.airalo.com/romania-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Noroc"
+        },
+        {
+          "op": "ro-telekom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telekom\" on https://www.airalo.com/romania-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Noroc"
+        },
+        {
+          "op": "ro-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://www.airalo.com/romania-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Noroc"
+        },
+        {
+          "op": "ro-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://www.airalo.com/romania-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Noroc"
+        }
+      ]
+    },
+    "RS": {
+      "networks": [
+        {
+          "op": "rs-a1-srb",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1\" on https://www.airalo.com/serbia-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Serbia Mobile"
+        }
+      ]
+    },
+    "RW": {
+      "networks": [
+        {
+          "op": "rw-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo Ruwanda\" on https://www.airalo.com/rwanda-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Peace Mobile"
+        }
+      ]
+    },
+    "SD": {
+      "networks": [
+        {
+          "op": "sd-zain-sd",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain\" on https://www.airalo.com/sudan-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Afiya"
+        }
+      ]
+    },
+    "SG": {
+      "networks": [
+        {
+          "op": "sg-singtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Singtel\" on https://www.airalo.com/singapore-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Connect Lah!"
+        },
+        {
+          "op": "sg-m1",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"M1\" on https://www.airalo.com/singapore-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Connect Lah!"
+        }
+      ]
+    },
+    "SI": {
+      "networks": [
+        {
+          "op": "si-a1-si",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1 Slovenija, d.d.\" on https://www.airalo.com/slovenia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Živjo"
+        },
+        {
+          "op": "si-telemach",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telemach\" on https://www.airalo.com/slovenia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Živjo"
+        }
+      ]
+    },
+    "SK": {
+      "networks": [
+        {
+          "op": "sk-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://www.airalo.com/slovakia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Dobrý deň"
+        },
+        {
+          "op": "sk-o2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"O2\" on https://www.airalo.com/slovakia-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Dobrý deň"
+        }
+      ]
+    },
+    "SR": {
+      "networks": [
+        {
+          "op": "sr-telesur",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telesur\" on https://www.airalo.com/suriname-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Pondocom"
+        }
+      ]
+    },
+    "SV": {
+      "networks": [
+        {
+          "op": "sv-movistar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://www.airalo.com/el-salvador-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Chivo"
+        }
+      ]
+    },
+    "SZ": {
+      "networks": [
+        {
+          "op": "sz-mtn-eswatini",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://www.airalo.com/eswatini-esim (2G/3G only; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Eswatini Communications"
+        }
+      ]
+    },
+    "TD": {
+      "networks": [
+        {
+          "op": "td-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://www.airalo.com/chad-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): First Well"
+        }
+      ]
+    },
+    "TG": {
+      "networks": [
+        {
+          "op": "tg-moov",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Moov Africa Togo\" on https://www.airalo.com/togo-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Atakora Mobile"
+        }
+      ]
+    },
+    "TH": {
+      "networks": [
+        {
+          "op": "th-truemove-h",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"dtac\" on https://www.airalo.com/thailand-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Maew; Coverage info: Covers the mainland and islands, including Phuket, Koh Samui, Krabi and Phi Phi."
+        },
+        {
+          "op": "th-ais",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Advanced Wireless Network Company Limited\" on https://www.airalo.com/thailand-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Maew; Coverage info: Covers the mainland and islands, including Phuket, Koh Samui, Krabi and Phi Phi."
+        }
+      ]
+    },
+    "TN": {
+      "networks": [
+        {
+          "op": "tn-ooredoo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo\" on https://www.airalo.com/tunisia-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): El Jem Communications"
+        }
+      ]
+    },
+    "TR": {
+      "networks": [
+        {
+          "op": "tr-turk-telekom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Turk Telekom (Avea)\" on https://www.airalo.com/turkey-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Merhaba; Coverage info: This eSIM does not cover Northern Cyprus. If you plan to use your eSIM data for 91 days (accumulated) or more in a 120-day period, you must register your device’s IMEI number on Turkey’s Central Equipment Identification Register (CEIR) and pay a one-time tax. You currently can’t purchase eSIMs in Turkey. For seamless connectivity, please purchase and install your eSIM before you travel."
+        }
+      ]
+    },
+    "TW": {
+      "networks": [
+        {
+          "op": "tw-taiwan-mobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Taiwan Mobile\" on https://www.airalo.com/taiwan-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Xie Xie"
+        }
+      ]
+    },
+    "TZ": {
+      "networks": [
+        {
+          "op": "tz-halotel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Halotel\" on https://www.airalo.com/tanzania-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Tanzacomm; Coverage info: Covers mainland Tanzania and Zanzibar."
+        },
+        {
+          "op": "tz-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://www.airalo.com/tanzania-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Tanzacomm; Coverage info: Covers mainland Tanzania and Zanzibar."
+        }
+      ]
+    },
+    "UA": {
+      "networks": [
+        {
+          "op": "ua-lifecell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Astelit\" on https://www.airalo.com/ukraine-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Lavranet"
+        },
+        {
+          "op": "ua-kyivstar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Kyivstar\" on https://www.airalo.com/ukraine-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Lavranet"
+        },
+        {
+          "op": "ua-vodafone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://www.airalo.com/ukraine-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Lavranet"
+        }
+      ]
+    },
+    "UG": {
+      "networks": [
+        {
+          "op": "ug-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://www.airalo.com/uganda-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Ugish!"
+        }
+      ]
+    },
+    "UZ": {
+      "networks": [
+        {
+          "op": "uz-beeline",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Unitel\" on https://www.airalo.com/uzbekistan-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Uzbeknet"
+        }
+      ]
+    },
+    "VE": {
+      "networks": [
+        {
+          "op": "ve-movistar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telefonica Moviles Venezuela\" on https://www.airalo.com/venezuela-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Aragua"
+        }
+      ]
+    },
+    "VG": {
+      "networks": [
+        {
+          "op": "vg-digicel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel\" on https://www.airalo.com/british-virgin-islands-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Jost Mobile"
+        },
+        {
+          "op": "vg-flow",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cable and Wireless (BVI) Ltd\" on https://www.airalo.com/british-virgin-islands-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Jost Mobile"
+        }
+      ]
+    },
+    "VN": {
+      "networks": [
+        {
+          "op": "vn-vinaphone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"VNPT\" on https://www.airalo.com/vietnam-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Xin Chao"
+        }
+      ]
+    },
+    "XK": {
+      "networks": [
+        {
+          "op": "xk-ipko",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Monaco Telecom\" on https://www.airalo.com/kosovo-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Plisi; Coverage info: This offer is for travelers to Kosovo.; XK is the user-assigned code commonly used for Kosovo"
+        }
+      ]
+    },
+    "ZA": {
+      "networks": [
+        {
+          "op": "za-vodacom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodacom\" on https://www.airalo.com/south-africa-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): CellSA"
+        },
+        {
+          "op": "za-mtn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://www.airalo.com/south-africa-esim (4G and 5G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): CellSA"
+        },
+        {
+          "op": "za-cell-c",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cell C\" on https://www.airalo.com/south-africa-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): CellSA"
+        },
+        {
+          "op": "za-telkom",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telkom\" on https://www.airalo.com/south-africa-esim (2G/3G only; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): CellSA"
+        }
+      ]
+    },
+    "ZM": {
+      "networks": [
+        {
+          "op": "zm-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://www.airalo.com/zambia-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Kafue Mobile"
+        }
+      ]
+    },
+    "ZW": {
+      "networks": [
+        {
+          "op": "zw-econet",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Econet\" on https://www.airalo.com/zimbabwe-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Zimcom; Coverage info: The coverage may not be available in the Victoria Falls region."
+        }
+      ]
+    },
+    "PA": {
+      "networks": [
+        {
+          "op": "pa-movil",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"+Movil - C&W PAN\" on https://www.airalo.com/panama-esim (4G; collected 2026-12-21). tech is the per-network service_type Airalo lists (its max speed on that network); Airalo eSIM brand(s): Pancell Digital"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,198 @@
+{
+ "_note": "Operator id -> MCC-MNC, display name, country. MCC-MNC per public registry (Wikipedia / ITU E.212).",
+ "att": {
+  "mccmnc": "310-410",
+  "name": "AT&T",
+  "cc": "US"
+ },
+ "tmobile": {
+  "mccmnc": "310-260",
+  "name": "T-Mobile",
+  "cc": "US"
+ },
+ "verizon": {
+  "mccmnc": "311-480",
+  "name": "Verizon",
+  "cc": "US"
+ },
+ "rogers": {
+  "mccmnc": "302-720",
+  "name": "Rogers",
+  "cc": "CA"
+ },
+ "bell": {
+  "mccmnc": "302-610",
+  "name": "Bell",
+  "cc": "CA"
+ },
+ "telus": {
+  "mccmnc": "302-220",
+  "name": "Telus",
+  "cc": "CA"
+ },
+ "freedom": {
+  "mccmnc": "302-490",
+  "name": "Freedom Mobile",
+  "cc": "CA"
+ },
+ "videotron": {
+  "mccmnc": "302-500",
+  "name": "Vidéotron",
+  "cc": "CA"
+ },
+ "sasktel": {
+  "mccmnc": "302-780",
+  "name": "SaskTel",
+  "cc": "CA"
+ },
+ "eastlink": {
+  "mccmnc": "302-270",
+  "name": "Eastlink",
+  "cc": "CA"
+ },
+ "orange": {
+  "mccmnc": "208-01",
+  "name": "Orange",
+  "cc": "FR"
+ },
+ "sfr": {
+  "mccmnc": "208-10",
+  "name": "SFR",
+  "cc": "FR"
+ },
+ "bouygues": {
+  "mccmnc": "208-20",
+  "name": "Bouygues Telecom",
+  "cc": "FR"
+ },
+ "free": {
+  "mccmnc": "208-15",
+  "name": "Free Mobile",
+  "cc": "FR"
+ },
+ "a1": {
+  "mccmnc": "232-01",
+  "name": "A1",
+  "cc": "AT"
+ },
+ "magenta": {
+  "mccmnc": "232-03",
+  "name": "Magenta Telekom",
+  "cc": "AT"
+ },
+ "drei": {
+  "mccmnc": "232-05",
+  "name": "Drei",
+  "cc": "AT"
+ },
+ "telstra": {
+  "mccmnc": "505-01",
+  "name": "Telstra",
+  "cc": "AU"
+ },
+ "optus": {
+  "mccmnc": "505-02",
+  "name": "Optus",
+  "cc": "AU"
+ },
+ "tpg": {
+  "mccmnc": "505-03",
+  "name": "TPG (Vodafone)",
+  "cc": "AU"
+ },
+ "vivo": {
+  "mccmnc": "724-06",
+  "name": "Vivo",
+  "cc": "BR"
+ },
+ "claro": {
+  "mccmnc": "724-05",
+  "name": "Claro",
+  "cc": "BR"
+ },
+ "tim": {
+  "mccmnc": "724-02",
+  "name": "TIM",
+  "cc": "BR"
+ },
+ "co-claro": {
+  "mccmnc": "732-101",
+  "name": "Claro",
+  "cc": "CO"
+ },
+ "co-movistar": {
+  "mccmnc": "732-123",
+  "name": "Movistar",
+  "cc": "CO"
+ },
+ "co-tigo": {
+  "mccmnc": "732-103",
+  "name": "Tigo",
+  "cc": "CO"
+ },
+ "co-wom": {
+  "mccmnc": "732-360",
+  "name": "WOM",
+  "cc": "CO"
+ },
+ "pe-claro": {
+  "mccmnc": "716-10",
+  "name": "Claro",
+  "cc": "PE"
+ },
+ "pe-movistar": {
+  "mccmnc": "716-06",
+  "name": "Integratel (Movistar)",
+  "cc": "PE"
+ },
+ "pe-entel": {
+  "mccmnc": "716-17",
+  "name": "Entel",
+  "cc": "PE"
+ },
+ "pe-bitel": {
+  "mccmnc": "716-15",
+  "name": "Bitel",
+  "cc": "PE"
+ },
+ "pl-orange": {
+  "mccmnc": "260-03",
+  "name": "Orange",
+  "cc": "PL"
+ },
+ "pl-t-mobile": {
+  "mccmnc": "260-02",
+  "name": "T-Mobile",
+  "cc": "PL"
+ },
+ "pl-play": {
+  "mccmnc": "260-06",
+  "name": "Play",
+  "cc": "PL"
+ },
+ "pl-plus": {
+  "mccmnc": "260-01",
+  "name": "Plus",
+  "cc": "PL"
+ },
+ "pt-meo": {
+  "mccmnc": "268-06",
+  "name": "MEO",
+  "cc": "PT"
+ },
+ "pt-nos": {
+  "mccmnc": "268-03",
+  "name": "NOS",
+  "cc": "PT"
+ },
+ "pt-vodafone": {
+  "mccmnc": "268-01",
+  "name": "Vodafone",
+  "cc": "PT"
+ },
+ "pt-digi-pt": {
+  "mccmnc": "268-02",
+  "name": "DIGI",
+  "cc": "PT"
+ }
+}

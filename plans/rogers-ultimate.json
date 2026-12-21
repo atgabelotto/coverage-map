@@ -1,0 +1,266 @@
+{
+  "id": "rogers-ultimate",
+  "name": "Rogers 5G+ Ultimate",
+  "short": "Ultimate",
+  "home": "CA",
+  "verified": "2026-12-21",
+  "source": "https://www.rogers.com/plans",
+  "note": "Rogers' 5G+ Ultimate plan includes data, talk and text in 64 destinations (61 countries: England, Scotland, Wales and Northern Ireland are listed separately). Rogers does not name its partner networks except AT&T in the US and Swisscom in Switzerland (Rogers press releases), so the rest are assumed: the 3 largest networks in each country. Rogers' 5G FAQ says 5G roaming is offered only in the US, on select devices.",
+  "price": {
+    "text": "$95/mo with Internet or TV and Auto-Pay ($115 before incentives)",
+    "url": "https://www.rogers.com/plans",
+    "checked": "2026-12-21"
+  },
+  "default": {
+    "largest": 3,
+    "tech": [
+      "4G"
+    ],
+    "status": "assumed",
+    "only": [
+      "AE",
+      "AR",
+      "AT",
+      "AU",
+      "AW",
+      "BB",
+      "BE",
+      "BQ",
+      "BR",
+      "BS",
+      "CH",
+      "CN",
+      "CO",
+      "CR",
+      "CU",
+      "CW",
+      "CZ",
+      "DE",
+      "DK",
+      "DO",
+      "EG",
+      "ES",
+      "FR",
+      "GB",
+      "GP",
+      "GR",
+      "HK",
+      "HR",
+      "HU",
+      "ID",
+      "IE",
+      "IL",
+      "IN",
+      "IS",
+      "IT",
+      "JM",
+      "JP",
+      "KR",
+      "LK",
+      "MA",
+      "MX",
+      "NL",
+      "NZ",
+      "PA",
+      "PH",
+      "PK",
+      "PL",
+      "PT",
+      "QA",
+      "SA",
+      "SE",
+      "SG",
+      "SX",
+      "TH",
+      "TR",
+      "TT",
+      "TW",
+      "UA",
+      "US",
+      "VA",
+      "VN"
+    ],
+    "why": "One of the 64 destinations included in Rogers 5G+ Ultimate. Rogers names no partners, so the 3 largest networks are assumed; 4G because Rogers' 5G FAQ says 5G roaming is US only"
+  },
+  "countries": {
+    "CA": {
+      "networks": [
+        {
+          "op": "rogers",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Home network"
+        }
+      ]
+    },
+    "US": {
+      "networks": [
+        {
+          "op": "att",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Named as Rogers' LTE roaming partner in a Rogers press release (2013-09-27); Rogers' 5G FAQ says 5G roaming is offered in the US on select devices"
+        },
+        {
+          "op": "tmobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "assumed",
+          "why": "Not named by Rogers"
+        }
+      ]
+    },
+    "CH": {
+      "networks": [
+        {
+          "op": "ch-swisscom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Named as Rogers' LTE roaming partner in a Rogers press release (2013-08-09)"
+        }
+      ]
+    },
+    "AT": {
+      "networks": [
+        {
+          "op": "a1",
+          "tech": [
+            "4G"
+          ],
+          "status": "assumed",
+          "why": "Not named by Rogers (4G: Rogers' 5G FAQ says 5G roaming is US only)"
+        },
+        {
+          "op": "magenta",
+          "tech": [
+            "4G"
+          ],
+          "status": "assumed",
+          "why": "Not named by Rogers (4G: Rogers' 5G FAQ says 5G roaming is US only)"
+        },
+        {
+          "op": "drei",
+          "tech": [
+            "4G"
+          ],
+          "status": "assumed",
+          "why": "Not named by Rogers (4G: Rogers' 5G FAQ says 5G roaming is US only)"
+        }
+      ]
+    },
+    "AU": {
+      "networks": [
+        {
+          "op": "telstra",
+          "tech": [
+            "4G"
+          ],
+          "status": "assumed",
+          "why": "Not named by Rogers (4G: Rogers' 5G FAQ says 5G roaming is US only)"
+        },
+        {
+          "op": "optus",
+          "tech": [
+            "4G"
+          ],
+          "status": "assumed",
+          "why": "Not named by Rogers (4G: Rogers' 5G FAQ says 5G roaming is US only)"
+        },
+        {
+          "op": "tpg",
+          "tech": [
+            "4G"
+          ],
+          "status": "assumed",
+          "why": "Not named by Rogers (4G: Rogers' 5G FAQ says 5G roaming is US only)"
+        }
+      ]
+    },
+    "BR": {
+      "networks": [
+        {
+          "op": "claro",
+          "tech": [
+            "4G"
+          ],
+          "status": "assumed",
+          "why": "Not named by Rogers (4G: Rogers' 5G FAQ says 5G roaming is US only)"
+        },
+        {
+          "op": "tim",
+          "tech": [
+            "4G"
+          ],
+          "status": "assumed",
+          "why": "Not named by Rogers (4G: Rogers' 5G FAQ says 5G roaming is US only)"
+        },
+        {
+          "op": "vivo",
+          "tech": [
+            "4G"
+          ],
+          "status": "assumed",
+          "why": "Not named by Rogers (4G: Rogers' 5G FAQ says 5G roaming is US only)"
+        }
+      ]
+    },
+    "FR": {
+      "networks": [
+        {
+          "op": "orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "assumed",
+          "why": "Not named by Rogers (4G: Rogers' 5G FAQ says 5G roaming is US only)"
+        },
+        {
+          "op": "sfr",
+          "tech": [
+            "4G"
+          ],
+          "status": "assumed",
+          "why": "Not named by Rogers (4G: Rogers' 5G FAQ says 5G roaming is US only)"
+        },
+        {
+          "op": "bouygues",
+          "tech": [
+            "4G"
+          ],
+          "status": "assumed",
+          "why": "Not named by Rogers (4G: Rogers' 5G FAQ says 5G roaming is US only)"
+        }
+      ]
+    },
+    "MX": {
+      "networks": [
+        {
+          "op": "mx-telcel",
+          "tech": [
+            "4G"
+          ],
+          "status": "assumed",
+          "why": "Commonly reported, not named by Rogers (4G: Rogers' 5G FAQ says 5G roaming is US only)"
+        },
+        {
+          "op": "mx-at-t",
+          "tech": [
+            "4G"
+          ],
+          "status": "assumed",
+          "why": "Commonly reported, not named by Rogers (4G: Rogers' 5G FAQ says 5G roaming is US only)"
+        }
+      ]
+    }
+  }
+}

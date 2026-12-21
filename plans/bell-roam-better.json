@@ -1,0 +1,4238 @@
+{
+  "id": "bell-roam-better",
+  "name": "Bell Roam Better",
+  "short": "Bell",
+  "home": "CA",
+  "verified": "2026-12-21",
+  "source": "https://www.bell.ca/Mobility/Coverage_map/U_S_and_international.tab",
+  "note": "Partner networks and their 4G and 5G bands come from Bell's official roaming coverage tool (the destination lookup on bell.ca, served from bellroaming.korem.com). Bell says Roam Better works on \"certain Bell roaming partners\" and the tool lists all partners for each destination, so a listed partner may in rare cases be pay-per-use only. In the US Bell also lists smaller regional partners: AWN, Bug Tussel, CWW, CellularOne North East Arizona, CellularOne Texas, Commnet, Indigo Wireless, Limitless Mobile, Nemont, Union Wireless, Viaero, telna Mobile.",
+  "price": {
+    "text": "$13/day in the US, $16/day in 200+ international destinations (CAD). Uses your plan data with 5 GB/day at max speed, plus unlimited talk and text to Canada and locally. Rising to $16 and $18 on Jan 7, 2027.",
+    "url": "https://www.bell.ca/Mobility/Roam-Better",
+    "checked": "2026-12-19"
+  },
+  "countries": {
+    "US": {
+      "networks": [
+        {
+          "op": "att",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"AT&T\" on Bell's official roaming coverage tool for USA, where Roam Better is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "tmobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"T-Mobile\" on Bell's official roaming coverage tool for USA, where Roam Better is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "verizon",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Verizon\" on Bell's official roaming coverage tool for USA, where Roam Better is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "FR": {
+      "networks": [
+        {
+          "op": "bouygues",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Bouygues\" on Bell's official roaming coverage tool for France, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "free",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Free\" on Bell's official roaming coverage tool for France, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on Bell's official roaming coverage tool for France, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "sfr",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"SFR\" on Bell's official roaming coverage tool for France, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "AT": {
+      "networks": [
+        {
+          "op": "drei",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"3\" (listed as \"3\") on Bell's official roaming coverage tool for Austria, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "a1",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1\" on Bell's official roaming coverage tool for Austria, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "magenta",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Magenta\" on Bell's official roaming coverage tool for Austria, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "AU": {
+      "networks": [
+        {
+          "op": "optus",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Optus\" on Bell's official roaming coverage tool for Australia, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "telstra",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telstra\" on Bell's official roaming coverage tool for Australia, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "tpg",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" (Vodafone Australia is run by TPG Telecom) on Bell's official roaming coverage tool for Australia, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "BR": {
+      "networks": [
+        {
+          "op": "claro",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on Bell's official roaming coverage tool for Brazil, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "tim",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"TIM\" on Bell's official roaming coverage tool for Brazil, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "vivo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"VIVO\" on Bell's official roaming coverage tool for Brazil, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "MX": {
+      "networks": [
+        {
+          "op": "mx-at-t",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"AT&T Mexico\" on Bell's official roaming coverage tool for Mexico, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "mx-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on Bell's official roaming coverage tool for Mexico, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "mx-telcel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telcel\" on Bell's official roaming coverage tool for Mexico, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "DE": {
+      "networks": [
+        {
+          "op": "de-o2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"O2\" on Bell's official roaming coverage tool for Germany, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "de-telekom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telekom\" on Bell's official roaming coverage tool for Germany, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "de-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on Bell's official roaming coverage tool for Germany, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "GB": {
+      "networks": [
+        {
+          "op": "gb-three",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"3\" (listed as \"3\") on Bell's official roaming coverage tool for United Kingdom, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "gb-ee",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"EE Limited\" on Bell's official roaming coverage tool for United Kingdom, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "gb-o2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"O2\" on Bell's official roaming coverage tool for United Kingdom, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "gb-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on Bell's official roaming coverage tool for United Kingdom, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "ES": {
+      "networks": [
+        {
+          "op": "es-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on Bell's official roaming coverage tool for Spain, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "es-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on Bell's official roaming coverage tool for Spain, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "es-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on Bell's official roaming coverage tool for Spain, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "IT": {
+      "networks": [
+        {
+          "op": "it-iliad",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Iliad\" on Bell's official roaming coverage tool for Italy, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "it-tim",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"TIM\" on Bell's official roaming coverage tool for Italy, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "it-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on Bell's official roaming coverage tool for Italy, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "it-windtre",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Wind 3\" on Bell's official roaming coverage tool for Italy, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "JP": {
+      "networks": [
+        {
+          "op": "jp-kddi",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"KDDI\" on Bell's official roaming coverage tool for Japan, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "jp-docomo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"NTT Docomo\" on Bell's official roaming coverage tool for Japan, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "jp-softbank",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Softbank\" on Bell's official roaming coverage tool for Japan, where Roam Better Intl is offered; bands shown: 4G only (no 5G band listed)"
+        }
+      ]
+    },
+    "NL": {
+      "networks": [
+        {
+          "op": "nl-kpn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"KPN\" on Bell's official roaming coverage tool for Netherlands, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "nl-odido",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Odido\" (Odido is the former T-Mobile Netherlands) on Bell's official roaming coverage tool for Netherlands, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "nl-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on Bell's official roaming coverage tool for Netherlands, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "CH": {
+      "networks": [
+        {
+          "op": "ch-salt",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Salt\" on Bell's official roaming coverage tool for Switzerland, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "ch-sunrise",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Sunrise\" on Bell's official roaming coverage tool for Switzerland, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "ch-swisscom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Swisscom\" on Bell's official roaming coverage tool for Switzerland, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "PT": {
+      "networks": [
+        {
+          "op": "pt-meo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MEO\" on Bell's official roaming coverage tool for Portugal, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "pt-nos",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"NOS\" on Bell's official roaming coverage tool for Portugal, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "pt-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on Bell's official roaming coverage tool for Portugal, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "GR": {
+      "networks": [
+        {
+          "op": "gr-nova",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Nova\" on Bell's official roaming coverage tool for Greece, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "gr-cosmote",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telekom gr\" (Telekom Greece is the Cosmote network) on Bell's official roaming coverage tool for Greece, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "gr-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on Bell's official roaming coverage tool for Greece, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "NZ": {
+      "networks": [
+        {
+          "op": "nz-2degrees",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"2degrees\" on Bell's official roaming coverage tool for New Zealand, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "nz-spark",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Spark NZ\" on Bell's official roaming coverage tool for New Zealand, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "nz-one",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" (listed as Vodafone, the network now branded One NZ) on Bell's official roaming coverage tool for New Zealand, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "CO": {
+      "networks": [
+        {
+          "op": "co-claro",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on Bell's official roaming coverage tool for Colombia, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "co-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on Bell's official roaming coverage tool for Colombia, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "co-tigo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on Bell's official roaming coverage tool for Colombia, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "PE": {
+      "networks": [
+        {
+          "op": "pe-bitel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Bitel\" on Bell's official roaming coverage tool for Peru, where Roam Better Intl is offered; bands shown: 4G only (no 5G band listed)"
+        },
+        {
+          "op": "pe-claro",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on Bell's official roaming coverage tool for Peru, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "pe-entel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Entel\" on Bell's official roaming coverage tool for Peru, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "pe-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on Bell's official roaming coverage tool for Peru, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "PL": {
+      "networks": [
+        {
+          "op": "pl-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on Bell's official roaming coverage tool for Poland, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "pl-play",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Play\" on Bell's official roaming coverage tool for Poland, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "pl-plus",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Plus\" on Bell's official roaming coverage tool for Poland, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        },
+        {
+          "op": "pl-t-mobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"T-Mobile\" on Bell's official roaming coverage tool for Poland, where Roam Better Intl is offered; bands shown: 4G and 5G"
+        }
+      ]
+    },
+    "AD": {
+      "networks": [
+        {
+          "op": "ad-som-mobiland",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Andorra Telecom\" on https://bellroaming.korem.com/getCountry?countryId=343&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "AE": {
+      "networks": [
+        {
+          "op": "ae-etisalat",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Etisalat\" on https://bellroaming.korem.com/getCountry?countryId=279&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ae-du",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"du\" on https://bellroaming.korem.com/getCountry?countryId=279&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "AF": {
+      "networks": [
+        {
+          "op": "af-awcc",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Afghan Wireless\" on https://bellroaming.korem.com/getCountry?countryId=22&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "AL": {
+      "networks": [
+        {
+          "op": "al-one",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"ALBtelecom\" on https://bellroaming.korem.com/getCountry?countryId=64&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "al-vodafone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://bellroaming.korem.com/getCountry?countryId=64&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "AM": {
+      "networks": [
+        {
+          "op": "am-team",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Team Telecom Armenia\" on https://bellroaming.korem.com/getCountry?countryId=73&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "am-ucom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ucom\" on https://bellroaming.korem.com/getCountry?countryId=73&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "am-viva-armenia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Viva Armenia\" on https://bellroaming.korem.com/getCountry?countryId=73&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "AR": {
+      "networks": [
+        {
+          "op": "ar-claro",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://bellroaming.korem.com/getCountry?countryId=72&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ar-movistar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://bellroaming.korem.com/getCountry?countryId=72&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ar-personal",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Personal\" on https://bellroaming.korem.com/getCountry?countryId=72&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "AW": {
+      "networks": [
+        {
+          "op": "aw-digicel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel\" on https://bellroaming.korem.com/getCountry?countryId=74&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "aw-setar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Setar\" on https://bellroaming.korem.com/getCountry?countryId=74&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "AZ": {
+      "networks": [
+        {
+          "op": "az-azercell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Azercell\" on https://bellroaming.korem.com/getCountry?countryId=76&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "az-bakcell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Bakcell\" on https://bellroaming.korem.com/getCountry?countryId=76&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BA": {
+      "networks": [
+        {
+          "op": "ba-bh-mobile",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"BH Telecom\" on https://bellroaming.korem.com/getCountry?countryId=89&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ba-ht-eronet",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"HT ERONET\" on https://bellroaming.korem.com/getCountry?countryId=89&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ba-m-tel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"m:tel\" on https://bellroaming.korem.com/getCountry?countryId=89&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BD": {
+      "networks": [
+        {
+          "op": "bd-banglalink",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Banglalink\" on https://bellroaming.korem.com/getCountry?countryId=79&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "bd-grameenphone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Grameenphone\" on https://bellroaming.korem.com/getCountry?countryId=79&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "bd-robi",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Robi\" on https://bellroaming.korem.com/getCountry?countryId=79&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BE": {
+      "networks": [
+        {
+          "op": "be-orange-belgium",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=82&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "be-proximus",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Proximus\" on https://bellroaming.korem.com/getCountry?countryId=82&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "be-base",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telenet\" on https://bellroaming.korem.com/getCountry?countryId=82&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BF": {
+      "networks": [
+        {
+          "op": "bf-moov",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Moov Africa BF\" on https://bellroaming.korem.com/getCountry?countryId=94&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "bf-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=94&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BG": {
+      "networks": [
+        {
+          "op": "bg-a1-bg",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1\" on https://bellroaming.korem.com/getCountry?countryId=93&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "bg-vivacom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vivacom\" on https://bellroaming.korem.com/getCountry?countryId=93&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "bg-yettel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Yettel\" on https://bellroaming.korem.com/getCountry?countryId=93&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BH": {
+      "networks": [
+        {
+          "op": "bh-batelco",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Batelco\" on https://bellroaming.korem.com/getCountry?countryId=78&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "bh-stc",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"STC\" on https://bellroaming.korem.com/getCountry?countryId=78&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "bh-zain-bh",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain\" on https://bellroaming.korem.com/getCountry?countryId=78&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BJ": {
+      "networks": [
+        {
+          "op": "bj-mtn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://bellroaming.korem.com/getCountry?countryId=84&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "bj-moov",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Moov\" on https://bellroaming.korem.com/getCountry?countryId=84&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BM": {
+      "networks": [
+        {
+          "op": "bm-one",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"One\" on https://bellroaming.korem.com/getCountry?countryId=85&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BN": {
+      "networks": [
+        {
+          "op": "bn-unn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"UNN\" on https://bellroaming.korem.com/getCountry?countryId=92&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BO": {
+      "networks": [
+        {
+          "op": "bo-entel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Entel\" on https://bellroaming.korem.com/getCountry?countryId=87&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "bo-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://bellroaming.korem.com/getCountry?countryId=87&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "bo-viva",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"VIVA\" on https://bellroaming.korem.com/getCountry?countryId=87&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BS": {
+      "networks": [
+        {
+          "op": "bs-btc",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"BTC\" on https://bellroaming.korem.com/getCountry?countryId=77&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "bs-aliv",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"aliv\" on https://bellroaming.korem.com/getCountry?countryId=77&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BW": {
+      "networks": [
+        {
+          "op": "bw-mascom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mascom\" on https://bellroaming.korem.com/getCountry?countryId=302&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "bw-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=302&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BY": {
+      "networks": [
+        {
+          "op": "by-a1",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1\" on https://bellroaming.korem.com/getCountry?countryId=81&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "by-mts",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTS\" on https://bellroaming.korem.com/getCountry?countryId=81&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "by-life",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"life :)\" on https://bellroaming.korem.com/getCountry?countryId=81&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "BZ": {
+      "networks": [
+        {
+          "op": "bz-digicell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"DigiCell\" on https://bellroaming.korem.com/getCountry?countryId=83&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CD": {
+      "networks": [
+        {
+          "op": "cd-africell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Africell\" on https://bellroaming.korem.com/getCountry?countryId=105&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "cd-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://bellroaming.korem.com/getCountry?countryId=105&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "cd-orange-rdc",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=105&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "cd-vodacom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodacom\" on https://bellroaming.korem.com/getCountry?countryId=105&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CF": {
+      "networks": [
+        {
+          "op": "cf-orange",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=99&lang=en&callback=cb (2G/3G only; collected 2026-12-21). Bell shows no data checkmark for: Telecel"
+        }
+      ]
+    },
+    "CG": {
+      "networks": [
+        {
+          "op": "cg-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://bellroaming.korem.com/getCountry?countryId=104&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CI": {
+      "networks": [
+        {
+          "op": "ci-mtn",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://bellroaming.korem.com/getCountry?countryId=108&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ci-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=108&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CL": {
+      "networks": [
+        {
+          "op": "cl-claro",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://bellroaming.korem.com/getCountry?countryId=101&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "cl-entel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Entel PCS\" on https://bellroaming.korem.com/getCountry?countryId=101&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "cl-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://bellroaming.korem.com/getCountry?countryId=101&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "cl-wom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"WOM\" on https://bellroaming.korem.com/getCountry?countryId=101&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CM": {
+      "networks": [
+        {
+          "op": "cm-mtn-cameroon",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://bellroaming.korem.com/getCountry?countryId=97&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "cm-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=97&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CN": {
+      "networks": [
+        {
+          "op": "cn-china-mobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"China Mobile\" on https://bellroaming.korem.com/getCountry?countryId=102&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "cn-china-telecom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"China Telecom\" on https://bellroaming.korem.com/getCountry?countryId=102&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "cn-china-unicom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"China Unicom\" on https://bellroaming.korem.com/getCountry?countryId=102&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CR": {
+      "networks": [
+        {
+          "op": "cr-claro",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://bellroaming.korem.com/getCountry?countryId=107&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "cr-kolbi-ice",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Kolbi (I.C.E.)\" on https://bellroaming.korem.com/getCountry?countryId=107&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "cr-liberty",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Liberty\" on https://bellroaming.korem.com/getCountry?countryId=107&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CU": {
+      "networks": [
+        {
+          "op": "cu-cubacel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cubacel\" on https://bellroaming.korem.com/getCountry?countryId=111&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CV": {
+      "networks": [
+        {
+          "op": "cv-cvmovel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"CVMovel\" on https://bellroaming.korem.com/getCountry?countryId=382&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "cv-t",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Unitel T+\" on https://bellroaming.korem.com/getCountry?countryId=382&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CY": {
+      "networks": [
+        {
+          "op": "cy-cytamobile-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cyta\" on https://bellroaming.korem.com/getCountry?countryId=113&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "cy-primetel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Primetel\" on https://bellroaming.korem.com/getCountry?countryId=113&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "cy-epic",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"epic\" on https://bellroaming.korem.com/getCountry?countryId=113&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "CZ": {
+      "networks": [
+        {
+          "op": "cz-o2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"O2\" on https://bellroaming.korem.com/getCountry?countryId=114&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "cz-t-mobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"T-Mobile\" on https://bellroaming.korem.com/getCountry?countryId=114&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "cz-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://bellroaming.korem.com/getCountry?countryId=114&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "DK": {
+      "networks": [
+        {
+          "op": "dk-3",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"3\" on https://bellroaming.korem.com/getCountry?countryId=115&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "dk-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Norlys\" on https://bellroaming.korem.com/getCountry?countryId=115&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "dk-tdc",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"TDC Mobil\" on https://bellroaming.korem.com/getCountry?countryId=115&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "dk-telenor",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telenor\" on https://bellroaming.korem.com/getCountry?countryId=115&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "DO": {
+      "networks": [
+        {
+          "op": "do-altice",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Altice\" on https://bellroaming.korem.com/getCountry?countryId=117&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "do-claro",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://bellroaming.korem.com/getCountry?countryId=117&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "DZ": {
+      "networks": [
+        {
+          "op": "dz-djezzy",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Djezzy\" on https://bellroaming.korem.com/getCountry?countryId=66&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "dz-mobilis",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mobilis\" on https://bellroaming.korem.com/getCountry?countryId=66&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "dz-ooredoo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"ooredoo\" on https://bellroaming.korem.com/getCountry?countryId=66&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "EC": {
+      "networks": [
+        {
+          "op": "ec-cnt-mobile",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"CNT\" on https://bellroaming.korem.com/getCountry?countryId=118&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ec-claro",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://bellroaming.korem.com/getCountry?countryId=118&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ec-movistar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://bellroaming.korem.com/getCountry?countryId=118&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "EE": {
+      "networks": [
+        {
+          "op": "ee-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"EMT\" on https://bellroaming.korem.com/getCountry?countryId=121&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ee-elisa",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Elisa\" on https://bellroaming.korem.com/getCountry?countryId=121&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ee-tele2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele2\" on https://bellroaming.korem.com/getCountry?countryId=121&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "EG": {
+      "networks": [
+        {
+          "op": "eg-e",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Etisalat\" on https://bellroaming.korem.com/getCountry?countryId=119&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "eg-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=119&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "eg-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://bellroaming.korem.com/getCountry?countryId=119&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "ET": {
+      "networks": [
+        {
+          "op": "et-safari",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Safaricom\" on https://bellroaming.korem.com/getCountry?countryId=122&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "FI": {
+      "networks": [
+        {
+          "op": "fi-dna",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"DNA\" on https://bellroaming.korem.com/getCountry?countryId=126&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "fi-elisa",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Elisa\" on https://bellroaming.korem.com/getCountry?countryId=126&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "fi-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Sonera\" on https://bellroaming.korem.com/getCountry?countryId=126&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "FJ": {
+      "networks": [
+        {
+          "op": "fj-digicel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel\" on https://bellroaming.korem.com/getCountry?countryId=125&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "fj-vodafone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://bellroaming.korem.com/getCountry?countryId=125&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "FO": {
+      "networks": [
+        {
+          "op": "fo-froya-tele",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Faroese Telecom\" on https://bellroaming.korem.com/getCountry?countryId=124&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "GA": {
+      "networks": [
+        {
+          "op": "ga-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://bellroaming.korem.com/getCountry?countryId=131&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ga-libertis",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Moov Africa Gabon Telecom\" on https://bellroaming.korem.com/getCountry?countryId=131&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "GE": {
+      "networks": [
+        {
+          "op": "ge-cellfie",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cellfie\" on https://bellroaming.korem.com/getCountry?countryId=133&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ge-magti",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Magticom\" on https://bellroaming.korem.com/getCountry?countryId=133&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ge-geocell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Silknet\" on https://bellroaming.korem.com/getCountry?countryId=133&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "GH": {
+      "networks": [
+        {
+          "op": "gh-mtn",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://bellroaming.korem.com/getCountry?countryId=137&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "gh-vodafone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telecel\" on https://bellroaming.korem.com/getCountry?countryId=137&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "GI": {
+      "networks": [
+        {
+          "op": "gi-gibtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Gibtel\" on https://bellroaming.korem.com/getCountry?countryId=138&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "GL": {
+      "networks": [
+        {
+          "op": "gl-tusass",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tusass\" on https://bellroaming.korem.com/getCountry?countryId=140&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "GN": {
+      "networks": [
+        {
+          "op": "gn-mtn",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN-Areeba\" on https://bellroaming.korem.com/getCountry?countryId=146&lang=en&callback=cb (2G/3G only; collected 2026-12-21)"
+        },
+        {
+          "op": "gn-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=146&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "GT": {
+      "networks": [
+        {
+          "op": "gt-claro",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://bellroaming.korem.com/getCountry?countryId=144&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "gt-tigo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://bellroaming.korem.com/getCountry?countryId=144&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "HK": {
+      "networks": [
+        {
+          "op": "hk-3",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"3\" on https://bellroaming.korem.com/getCountry?countryId=152&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "hk-1o1o",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"CSL\" on https://bellroaming.korem.com/getCountry?countryId=152&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "hk-cmcc-hk",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"China Mobile\" on https://bellroaming.korem.com/getCountry?countryId=152&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "hk-smartone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"SmarTone\" on https://bellroaming.korem.com/getCountry?countryId=152&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "HN": {
+      "networks": [
+        {
+          "op": "hn-claro",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://bellroaming.korem.com/getCountry?countryId=150&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "hn-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://bellroaming.korem.com/getCountry?countryId=150&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "HR": {
+      "networks": [
+        {
+          "op": "hr-a1-hr",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1\" on https://bellroaming.korem.com/getCountry?countryId=109&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "hr-ht-hr",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Hrvatski Telekom (HT)\" on https://bellroaming.korem.com/getCountry?countryId=109&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "hr-telemach",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telemach\" on https://bellroaming.korem.com/getCountry?countryId=109&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "HU": {
+      "networks": [
+        {
+          "op": "hu-telekom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"T-Mobile\" on https://bellroaming.korem.com/getCountry?countryId=153&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "hu-one",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://bellroaming.korem.com/getCountry?countryId=153&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "hu-yettel-hungary",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Yettel\" on https://bellroaming.korem.com/getCountry?countryId=153&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "ID": {
+      "networks": [
+        {
+          "op": "id-3",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"3\" on https://bellroaming.korem.com/getCountry?countryId=157&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "id-indosat",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Indosat\" on https://bellroaming.korem.com/getCountry?countryId=157&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "id-smartfren",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Smartfren\" on https://bellroaming.korem.com/getCountry?countryId=157&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "id-telkomsel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telkomsel\" on https://bellroaming.korem.com/getCountry?countryId=157&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "id-xl",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"XL\" on https://bellroaming.korem.com/getCountry?countryId=157&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "IE": {
+      "networks": [
+        {
+          "op": "ie-3",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"3\" on https://bellroaming.korem.com/getCountry?countryId=160&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ie-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://bellroaming.korem.com/getCountry?countryId=160&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ie-eir",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"eir\" on https://bellroaming.korem.com/getCountry?countryId=160&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "IL": {
+      "networks": [
+        {
+          "op": "il-cellcom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cellcom\" on https://bellroaming.korem.com/getCountry?countryId=162&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "il-hot-mobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"HOT mobile\" on https://bellroaming.korem.com/getCountry?countryId=162&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "il-partner",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Partner\" on https://bellroaming.korem.com/getCountry?countryId=162&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "il-pelephone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Pelephone\" on https://bellroaming.korem.com/getCountry?countryId=162&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "IQ": {
+      "networks": [
+        {
+          "op": "iq-asia-cell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Asiacell\" on https://bellroaming.korem.com/getCountry?countryId=159&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "iq-korek",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Korek\" on https://bellroaming.korem.com/getCountry?countryId=159&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "iq-zain",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain\" on https://bellroaming.korem.com/getCountry?countryId=159&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "IS": {
+      "networks": [
+        {
+          "op": "is-nova",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Nova\" on https://bellroaming.korem.com/getCountry?countryId=154&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "is-syn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Syn\" on https://bellroaming.korem.com/getCountry?countryId=154&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "is-siminn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Síminn\" on https://bellroaming.korem.com/getCountry?countryId=154&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "JM": {
+      "networks": [
+        {
+          "op": "jm-flow",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"FLOW\" on https://bellroaming.korem.com/getCountry?countryId=164&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "JO": {
+      "networks": [
+        {
+          "op": "jo-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=167&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "jo-umniah",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Umniah\" on https://bellroaming.korem.com/getCountry?countryId=167&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "jo-zain-jo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain\" on https://bellroaming.korem.com/getCountry?countryId=167&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "KE": {
+      "networks": [
+        {
+          "op": "ke-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://bellroaming.korem.com/getCountry?countryId=169&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ke-safaricom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Safaricom\" on https://bellroaming.korem.com/getCountry?countryId=169&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ke-telkom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telkom\" on https://bellroaming.korem.com/getCountry?countryId=169&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "KG": {
+      "networks": [
+        {
+          "op": "kg-beeline",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Beeline\" on https://bellroaming.korem.com/getCountry?countryId=172&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "kg-megacom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Megacom\" on https://bellroaming.korem.com/getCountry?countryId=172&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "kg-o",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"O!\" on https://bellroaming.korem.com/getCountry?countryId=172&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "KH": {
+      "networks": [
+        {
+          "op": "kh-cellcard",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cellcard\" on https://bellroaming.korem.com/getCountry?countryId=96&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "kh-smart",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Smart\" on https://bellroaming.korem.com/getCountry?countryId=96&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "kh-metfone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"metfone\" on https://bellroaming.korem.com/getCountry?countryId=96&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "KN": {
+      "networks": [
+        {
+          "op": "kn-flow",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"FLOW\" on https://bellroaming.korem.com/getCountry?countryId=261&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "KR": {
+      "networks": [
+        {
+          "op": "kr-olleh",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"KTF\" on https://bellroaming.korem.com/getCountry?countryId=255&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "kr-lg-u",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"LGU+\" on https://bellroaming.korem.com/getCountry?countryId=255&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "kr-sktelecom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"SK Telecom\" on https://bellroaming.korem.com/getCountry?countryId=255&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "KW": {
+      "networks": [
+        {
+          "op": "kw-ooredoo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo\" on https://bellroaming.korem.com/getCountry?countryId=171&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "kw-stc",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"VIVA\" on https://bellroaming.korem.com/getCountry?countryId=171&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "kw-zain-kw",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain\" on https://bellroaming.korem.com/getCountry?countryId=171&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "KY": {
+      "networks": [
+        {
+          "op": "ky-flow",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"FLOW\" on https://bellroaming.korem.com/getCountry?countryId=98&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "KZ": {
+      "networks": [
+        {
+          "op": "kz-beeline",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Beeline\" on https://bellroaming.korem.com/getCountry?countryId=168&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "kz-kcell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"K'cell\" on https://bellroaming.korem.com/getCountry?countryId=168&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "LA": {
+      "networks": [
+        {
+          "op": "la-laotel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Lao Telecom\" on https://bellroaming.korem.com/getCountry?countryId=182&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "LC": {
+      "networks": [
+        {
+          "op": "lc-digicel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel\" on https://bellroaming.korem.com/getCountry?countryId=262&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "LI": {
+      "networks": [
+        {
+          "op": "li-swisscom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Swisscom\" on https://bellroaming.korem.com/getCountry?countryId=186&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "li-fl1",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telekom Liechtenstein AG\" on https://bellroaming.korem.com/getCountry?countryId=186&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "LK": {
+      "networks": [
+        {
+          "op": "lk-dialog",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Dialog\" on https://bellroaming.korem.com/getCountry?countryId=258&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "lk-hutch",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Hutch\" on https://bellroaming.korem.com/getCountry?countryId=258&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "lk-sltmobitel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mobitel\" on https://bellroaming.korem.com/getCountry?countryId=258&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "LR": {
+      "networks": [
+        {
+          "op": "lr-lonestar-cell-mtn",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://bellroaming.korem.com/getCountry?countryId=185&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "LS": {
+      "networks": [
+        {
+          "op": "ls-econet-telecom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Econet Telecom Lesotho\" on https://bellroaming.korem.com/getCountry?countryId=582&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ls-vodacom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodacom\" on https://bellroaming.korem.com/getCountry?countryId=582&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "LT": {
+      "networks": [
+        {
+          "op": "lt-bite",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Bite\" on https://bellroaming.korem.com/getCountry?countryId=187&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "lt-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Omnitel\" on https://bellroaming.korem.com/getCountry?countryId=187&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "lt-tele2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele2\" on https://bellroaming.korem.com/getCountry?countryId=187&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "LU": {
+      "networks": [
+        {
+          "op": "lu-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=188&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "lu-post",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"POST\" on https://bellroaming.korem.com/getCountry?countryId=188&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "lu-tango",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tango\" on https://bellroaming.korem.com/getCountry?countryId=188&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "LV": {
+      "networks": [
+        {
+          "op": "lv-bite",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Bite\" on https://bellroaming.korem.com/getCountry?countryId=183&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "lv-lmt",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"LMT\" on https://bellroaming.korem.com/getCountry?countryId=183&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "lv-tele2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele2\" on https://bellroaming.korem.com/getCountry?countryId=183&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MA": {
+      "networks": [
+        {
+          "op": "ma-iam",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"IAM\" on https://bellroaming.korem.com/getCountry?countryId=206&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ma-orange-morocco",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=206&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ma-inwi",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"inwi\" on https://bellroaming.korem.com/getCountry?countryId=206&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MC": {
+      "networks": [
+        {
+          "op": "mc-monaco-telecom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Monaco Telecom\" on https://bellroaming.korem.com/getCountry?countryId=202&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MD": {
+      "networks": [
+        {
+          "op": "md-moldcell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Moldcell\" on https://bellroaming.korem.com/getCountry?countryId=201&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "md-moldtelecom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Moldtelecom\" on https://bellroaming.korem.com/getCountry?countryId=201&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "md-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=201&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "ME": {
+      "networks": [
+        {
+          "op": "me-one",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"One\" on https://bellroaming.korem.com/getCountry?countryId=204&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "me-telekom-me",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"T-Mobile\" on https://bellroaming.korem.com/getCountry?countryId=204&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "me-m-tel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"m:tel\" on https://bellroaming.korem.com/getCountry?countryId=204&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MG": {
+      "networks": [
+        {
+          "op": "mg-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://bellroaming.korem.com/getCountry?countryId=191&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "mg-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=191&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "mg-telma",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Yas\" on https://bellroaming.korem.com/getCountry?countryId=191&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MK": {
+      "networks": [
+        {
+          "op": "mk-a1-mk",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1\" on https://bellroaming.korem.com/getCountry?countryId=190&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "mk-telekom-mk",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"T-Mobile\" on https://bellroaming.korem.com/getCountry?countryId=190&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "ML": {
+      "networks": [
+        {
+          "op": "ml-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=194&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MM": {
+      "networks": [
+        {
+          "op": "mm-atom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Atom\" on https://bellroaming.korem.com/getCountry?countryId=742&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "mm-mpt",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MPT\" on https://bellroaming.korem.com/getCountry?countryId=742&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "mm-mytel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mytel\" on https://bellroaming.korem.com/getCountry?countryId=742&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MN": {
+      "networks": [
+        {
+          "op": "mn-mobicom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MobiCom\" on https://bellroaming.korem.com/getCountry?countryId=203&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MO": {
+      "networks": [
+        {
+          "op": "mo-ctm",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"CTM\" on https://bellroaming.korem.com/getCountry?countryId=189&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MT": {
+      "networks": [
+        {
+          "op": "mt-melita",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Melita\" on https://bellroaming.korem.com/getCountry?countryId=195&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "mt-epic",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"epic\" on https://bellroaming.korem.com/getCountry?countryId=195&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "mt-go",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"go mobile\" on https://bellroaming.korem.com/getCountry?countryId=195&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MU": {
+      "networks": [
+        {
+          "op": "mu-emtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Emtel\" on https://bellroaming.korem.com/getCountry?countryId=198&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "mu-my-t",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"myt\" on https://bellroaming.korem.com/getCountry?countryId=198&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MW": {
+      "networks": [
+        {
+          "op": "mw-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://bellroaming.korem.com/getCountry?countryId=362&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "mw-tnm",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"TNM\" on https://bellroaming.korem.com/getCountry?countryId=362&lang=en&callback=cb (2G/3G only; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MY": {
+      "networks": [
+        {
+          "op": "my-celcom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Celcom\" on https://bellroaming.korem.com/getCountry?countryId=192&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "my-digi",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"DiGi\" on https://bellroaming.korem.com/getCountry?countryId=192&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "my-maxis",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Maxis\" on https://bellroaming.korem.com/getCountry?countryId=192&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "my-u-mobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"U Mobile\" on https://bellroaming.korem.com/getCountry?countryId=192&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "MZ": {
+      "networks": [
+        {
+          "op": "mz-movitel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movitel\" on https://bellroaming.korem.com/getCountry?countryId=207&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "mz-vodacom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodacom\" on https://bellroaming.korem.com/getCountry?countryId=207&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "mz-tmcel",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"mcel\" on https://bellroaming.korem.com/getCountry?countryId=207&lang=en&callback=cb (2G/3G only; collected 2026-12-21)"
+        }
+      ]
+    },
+    "NA": {
+      "networks": [
+        {
+          "op": "na-mtc",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTC\" on https://bellroaming.korem.com/getCountry?countryId=208&lang=en&callback=cb (2G/3G only; collected 2026-12-21)"
+        },
+        {
+          "op": "na-tn-mobile",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"tn mobile\" on https://bellroaming.korem.com/getCountry?countryId=208&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "NE": {
+      "networks": [
+        {
+          "op": "ne-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://bellroaming.korem.com/getCountry?countryId=215&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ne-moov",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Moov\" on https://bellroaming.korem.com/getCountry?countryId=215&lang=en&callback=cb (2G/3G only; collected 2026-12-21)"
+        }
+      ]
+    },
+    "NG": {
+      "networks": [
+        {
+          "op": "ng-9mobile",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"9mobile\" on https://bellroaming.korem.com/getCountry?countryId=216&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ng-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://bellroaming.korem.com/getCountry?countryId=216&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ng-glo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Glo\" on https://bellroaming.korem.com/getCountry?countryId=216&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ng-mtn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://bellroaming.korem.com/getCountry?countryId=216&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "NI": {
+      "networks": [
+        {
+          "op": "ni-claro",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://bellroaming.korem.com/getCountry?countryId=214&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ni-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://bellroaming.korem.com/getCountry?countryId=214&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "NO": {
+      "networks": [
+        {
+          "op": "no-telenor",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telenor\" on https://bellroaming.korem.com/getCountry?countryId=218&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "no-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia\" on https://bellroaming.korem.com/getCountry?countryId=218&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "NP": {
+      "networks": [
+        {
+          "op": "np-ncell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ncell\" on https://bellroaming.korem.com/getCountry?countryId=210&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "np-namaste",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Nepal Telecom\" on https://bellroaming.korem.com/getCountry?countryId=210&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "OM": {
+      "networks": [
+        {
+          "op": "om-omantel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Oman Mobile\" on https://bellroaming.korem.com/getCountry?countryId=219&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "om-ooredoo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo\" on https://bellroaming.korem.com/getCountry?countryId=219&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "om-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://bellroaming.korem.com/getCountry?countryId=219&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "PA": {
+      "networks": [
+        {
+          "op": "pa-movil",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cable & Wireless\" on https://bellroaming.korem.com/getCountry?countryId=222&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "pa-tigo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://bellroaming.korem.com/getCountry?countryId=222&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "PF": {
+      "networks": [
+        {
+          "op": "pf-vini",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"VINI\" on https://bellroaming.korem.com/getCountry?countryId=129&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "PG": {
+      "networks": [
+        {
+          "op": "pg-citifon",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telikom\" on https://bellroaming.korem.com/getCountry?countryId=223&lang=en&callback=cb (2G/3G only; collected 2026-12-21)"
+        }
+      ]
+    },
+    "PH": {
+      "networks": [
+        {
+          "op": "ph-globe",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Globe\" on https://bellroaming.korem.com/getCountry?countryId=226&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ph-smart",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Smart\" on https://bellroaming.korem.com/getCountry?countryId=226&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "PK": {
+      "networks": [
+        {
+          "op": "pk-jazz",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mobilink\" on https://bellroaming.korem.com/getCountry?countryId=220&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "pk-telenor",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telenor\" on https://bellroaming.korem.com/getCountry?countryId=220&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "pk-ufone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ufone\" on https://bellroaming.korem.com/getCountry?countryId=220&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "pk-zong",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zong\" on https://bellroaming.korem.com/getCountry?countryId=220&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "PR": {
+      "networks": [
+        {
+          "op": "pr-claro-puerto-rico",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://bellroaming.korem.com/getCountry?countryId=229&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "PS": {
+      "networks": [
+        {
+          "op": "ps-jawwal",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Jawwal\" on https://bellroaming.korem.com/getCountry?countryId=221&lang=en&callback=cb (2G/3G only; collected 2026-12-21)"
+        },
+        {
+          "op": "ps-ooredoo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo\" on https://bellroaming.korem.com/getCountry?countryId=221&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "PY": {
+      "networks": [
+        {
+          "op": "py-claro",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://bellroaming.korem.com/getCountry?countryId=224&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "py-personal",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Personal\" on https://bellroaming.korem.com/getCountry?countryId=224&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "py-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://bellroaming.korem.com/getCountry?countryId=224&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "py-vox",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"VOX\" on https://bellroaming.korem.com/getCountry?countryId=224&lang=en&callback=cb (2G/3G only; collected 2026-12-21)"
+        }
+      ]
+    },
+    "QA": {
+      "networks": [
+        {
+          "op": "qa-ooredoo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo\" on https://bellroaming.korem.com/getCountry?countryId=230&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "qa-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://bellroaming.korem.com/getCountry?countryId=230&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "RO": {
+      "networks": [
+        {
+          "op": "ro-digi-mobil",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"DIGI\" on https://bellroaming.korem.com/getCountry?countryId=234&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ro-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=234&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ro-telekom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telekom\" on https://bellroaming.korem.com/getCountry?countryId=234&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ro-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://bellroaming.korem.com/getCountry?countryId=234&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "RS": {
+      "networks": [
+        {
+          "op": "rs-a1-srb",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1\" on https://bellroaming.korem.com/getCountry?countryId=247&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "rs-yettel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Yettel\" on https://bellroaming.korem.com/getCountry?countryId=247&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "rs-mt-s",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"mts\" on https://bellroaming.korem.com/getCountry?countryId=247&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "RU": {
+      "networks": [
+        {
+          "op": "ru-motiv",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Motiv\" on https://bellroaming.korem.com/getCountry?countryId=237&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "RW": {
+      "networks": [
+        {
+          "op": "rw-airtel",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://bellroaming.korem.com/getCountry?countryId=241&lang=en&callback=cb (2G/3G only; collected 2026-12-21)"
+        },
+        {
+          "op": "rw-mtn-rwanda",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://bellroaming.korem.com/getCountry?countryId=241&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SA": {
+      "networks": [
+        {
+          "op": "sa-mobily",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mobily\" on https://bellroaming.korem.com/getCountry?countryId=245&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "sa-al-jawal-stc",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"STC\" on https://bellroaming.korem.com/getCountry?countryId=245&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "sa-zain-sa",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain\" on https://bellroaming.korem.com/getCountry?countryId=245&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SB": {
+      "networks": [
+        {
+          "op": "sb-breeze",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Our Telekom\" on https://bellroaming.korem.com/getCountry?countryId=253&lang=en&callback=cb (2G/3G only; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SD": {
+      "networks": [
+        {
+          "op": "sd-mtn",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://bellroaming.korem.com/getCountry?countryId=462&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "sd-sudani-one",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Sudatel\" on https://bellroaming.korem.com/getCountry?countryId=462&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "sd-zain-sd",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain\" on https://bellroaming.korem.com/getCountry?countryId=462&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SE": {
+      "networks": [
+        {
+          "op": "se-3",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"3\" on https://bellroaming.korem.com/getCountry?countryId=268&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "se-tele2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele2\" on https://bellroaming.korem.com/getCountry?countryId=268&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "se-telenor",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telenor\" on https://bellroaming.korem.com/getCountry?countryId=268&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "se-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia\" on https://bellroaming.korem.com/getCountry?countryId=268&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SG": {
+      "networks": [
+        {
+          "op": "sg-m1",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"M1 Limited\" on https://bellroaming.korem.com/getCountry?countryId=250&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "sg-singtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"SingTel\" on https://bellroaming.korem.com/getCountry?countryId=250&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "sg-starhub",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"StarHub\" on https://bellroaming.korem.com/getCountry?countryId=250&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SI": {
+      "networks": [
+        {
+          "op": "si-a1-si",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1 Slovenija\" on https://bellroaming.korem.com/getCountry?countryId=252&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "si-mobitel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mobitel\" on https://bellroaming.korem.com/getCountry?countryId=252&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "si-telemach",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telemach Mobil\" on https://bellroaming.korem.com/getCountry?countryId=252&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SK": {
+      "networks": [
+        {
+          "op": "sk-o2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"O2\" on https://bellroaming.korem.com/getCountry?countryId=251&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "sk-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=251&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "sk-telekom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telekom\" on https://bellroaming.korem.com/getCountry?countryId=251&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SN": {
+      "networks": [
+        {
+          "op": "sn-expresso",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Expresso\" on https://bellroaming.korem.com/getCountry?countryId=246&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "sn-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=246&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SR": {
+      "networks": [
+        {
+          "op": "sr-telesur",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telesur\" on https://bellroaming.korem.com/getCountry?countryId=267&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SS": {
+      "networks": [
+        {
+          "op": "ss-mtn",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://bellroaming.korem.com/getCountry?countryId=256&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ss-zain",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain\" on https://bellroaming.korem.com/getCountry?countryId=256&lang=en&callback=cb (2G/3G only; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SV": {
+      "networks": [
+        {
+          "op": "sv-claro",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://bellroaming.korem.com/getCountry?countryId=120&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "sv-digicel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel\" on https://bellroaming.korem.com/getCountry?countryId=120&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "sv-movistar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://bellroaming.korem.com/getCountry?countryId=120&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "sv-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://bellroaming.korem.com/getCountry?countryId=120&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "SZ": {
+      "networks": [
+        {
+          "op": "sz-mtn-eswatini",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://bellroaming.korem.com/getCountry?countryId=542&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "TD": {
+      "networks": [
+        {
+          "op": "td-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://bellroaming.korem.com/getCountry?countryId=100&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "td-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Moov Africa Chad\" on https://bellroaming.korem.com/getCountry?countryId=100&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "TG": {
+      "networks": [
+        {
+          "op": "tg-moov",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Moov Africa\" on https://bellroaming.korem.com/getCountry?countryId=275&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "tg-togo-cell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Togocel\" on https://bellroaming.korem.com/getCountry?countryId=275&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "TH": {
+      "networks": [
+        {
+          "op": "th-ais",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Advanced Wireless Network\" on https://bellroaming.korem.com/getCountry?countryId=274&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "th-truemove-h",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"DTAC\" on https://bellroaming.korem.com/getCountry?countryId=274&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "TJ": {
+      "networks": [
+        {
+          "op": "tj-babilon-m",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Babilon\" on https://bellroaming.korem.com/getCountry?countryId=272&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "tj-tcell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tcell\" on https://bellroaming.korem.com/getCountry?countryId=272&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "TN": {
+      "networks": [
+        {
+          "op": "tn-ooredoo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo\" on https://bellroaming.korem.com/getCountry?countryId=238&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "tn-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://bellroaming.korem.com/getCountry?countryId=238&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "tn-tunicell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tuntel\" on https://bellroaming.korem.com/getCountry?countryId=238&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "TR": {
+      "networks": [
+        {
+          "op": "tr-turk-telekom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Turk Telecom\" on https://bellroaming.korem.com/getCountry?countryId=236&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "tr-turkcell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Turkcell\" on https://bellroaming.korem.com/getCountry?countryId=236&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "tr-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://bellroaming.korem.com/getCountry?countryId=236&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "TW": {
+      "networks": [
+        {
+          "op": "tw-chunghwa",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Chunghwa\" on https://bellroaming.korem.com/getCountry?countryId=271&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "tw-fareastone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Far EasTone\" on https://bellroaming.korem.com/getCountry?countryId=271&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "tw-taiwan-mobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Taiwan Mobile\" on https://bellroaming.korem.com/getCountry?countryId=271&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "TZ": {
+      "networks": [
+        {
+          "op": "tz-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://bellroaming.korem.com/getCountry?countryId=273&lang=en&callback=cb (4G and 5G; collected 2026-12-21). Bell also lists Zanzibar separately; see sub_destinations"
+        },
+        {
+          "op": "tz-halotel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Halotel\" on https://bellroaming.korem.com/getCountry?countryId=273&lang=en&callback=cb (4G and 5G; collected 2026-12-21). Bell also lists Zanzibar separately; see sub_destinations"
+        },
+        {
+          "op": "tz-vodacom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodacom\" on https://bellroaming.korem.com/getCountry?countryId=273&lang=en&callback=cb (4G and 5G; collected 2026-12-21). Bell also lists Zanzibar separately; see sub_destinations"
+        },
+        {
+          "op": "tz-tigo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Yas\" on https://bellroaming.korem.com/getCountry?countryId=273&lang=en&callback=cb (4G and 5G; collected 2026-12-21). Bell also lists Zanzibar separately; see sub_destinations"
+        }
+      ]
+    },
+    "UA": {
+      "networks": [
+        {
+          "op": "ua-kyivstar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Kyivstar\" on https://bellroaming.korem.com/getCountry?countryId=235&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ua-vodafone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://bellroaming.korem.com/getCountry?countryId=235&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ua-lifecell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"lifecell\" on https://bellroaming.korem.com/getCountry?countryId=235&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "UG": {
+      "networks": [
+        {
+          "op": "ug-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://bellroaming.korem.com/getCountry?countryId=278&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ug-mtn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://bellroaming.korem.com/getCountry?countryId=278&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "ug-uganda-telecom",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Uganda Telecom\" on https://bellroaming.korem.com/getCountry?countryId=278&lang=en&callback=cb (2G/3G only; collected 2026-12-21)"
+        }
+      ]
+    },
+    "UY": {
+      "networks": [
+        {
+          "op": "uy-antel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Antel\" on https://bellroaming.korem.com/getCountry?countryId=151&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "uy-claro",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://bellroaming.korem.com/getCountry?countryId=151&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "UZ": {
+      "networks": [
+        {
+          "op": "uz-ucell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ucell\" on https://bellroaming.korem.com/getCountry?countryId=281&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "uz-beeline",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Unitel\" on https://bellroaming.korem.com/getCountry?countryId=281&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "uz-uzmobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Uzmobile\" on https://bellroaming.korem.com/getCountry?countryId=281&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "VC": {
+      "networks": [
+        {
+          "op": "vc-flow",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"FLOW\" on https://bellroaming.korem.com/getCountry?countryId=266&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "VE": {
+      "networks": [
+        {
+          "op": "ve-digitel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digitel\" on https://bellroaming.korem.com/getCountry?countryId=134&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "ve-movistar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://bellroaming.korem.com/getCountry?countryId=134&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "VG": {
+      "networks": [
+        {
+          "op": "vg-digicel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel\" on https://bellroaming.korem.com/getCountry?countryId=91&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "vg-flow",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"FLOW\" on https://bellroaming.korem.com/getCountry?countryId=91&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "VI": {
+      "networks": [
+        {
+          "op": "vi-liberty",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Liberty Mobile\" on https://bellroaming.korem.com/getCountry?countryId=277&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "VN": {
+      "networks": [
+        {
+          "op": "vn-mobifone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MobiFone\" on https://bellroaming.korem.com/getCountry?countryId=130&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "vn-vietnamobile",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vietnamobile\" on https://bellroaming.korem.com/getCountry?countryId=130&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "vn-viettel-mobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Viettel\" on https://bellroaming.korem.com/getCountry?countryId=130&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "vn-vinaphone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vinaphone\" on https://bellroaming.korem.com/getCountry?countryId=130&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "XK": {
+      "networks": [
+        {
+          "op": "xk-ipko",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"IPKO\" on https://bellroaming.korem.com/getCountry?countryId=170&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "YE": {
+      "networks": [
+        {
+          "op": "ye-sabafon",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Sabafon\" on https://bellroaming.korem.com/getCountry?countryId=642&lang=en&callback=cb (2G/3G only; collected 2026-12-21)"
+        },
+        {
+          "op": "ye-you",
+          "tech": [
+            "3G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"YOU Telecom\" on https://bellroaming.korem.com/getCountry?countryId=642&lang=en&callback=cb (2G/3G only; collected 2026-12-21)"
+        }
+      ]
+    },
+    "ZA": {
+      "networks": [
+        {
+          "op": "za-cell-c",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cell C\" on https://bellroaming.korem.com/getCountry?countryId=254&lang=en&callback=cb (4G; collected 2026-12-21)"
+        },
+        {
+          "op": "za-mtn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://bellroaming.korem.com/getCountry?countryId=254&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "za-telkom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telkom\" on https://bellroaming.korem.com/getCountry?countryId=254&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "za-vodacom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodacom\" on https://bellroaming.korem.com/getCountry?countryId=254&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        }
+      ]
+    },
+    "ZM": {
+      "networks": [
+        {
+          "op": "zm-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://bellroaming.korem.com/getCountry?countryId=68&lang=en&callback=cb (4G and 5G; collected 2026-12-21)"
+        },
+        {
+          "op": "zm-mtn",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://bellroaming.korem.com/getCountry?countryId=68&lang=en&callback=cb (4G; collected 2026-12-21)"
+        }
+      ]
+    }
+  }
+}

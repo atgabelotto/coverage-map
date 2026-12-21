@@ -1,0 +1,2565 @@
+{
+  "id": "saily",
+  "name": "Saily",
+  "short": "Saily",
+  "home": null,
+  "verified": "2026-12-21",
+  "source": "https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country",
+  "note": "Networks come from Saily's official help center carrier list, updated December 2026. Mexico is not in that list, so it is left out. saily.com itself blocks automated access, so no price or 5G detail was checked.",
+  "price": null,
+  "countries": {
+    "US": {
+      "networks": [
+        {
+          "op": "tmobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses T-Mobile and Verizon. Tech not stated"
+        },
+        {
+          "op": "verizon",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses T-Mobile and Verizon. Tech not stated"
+        }
+      ]
+    },
+    "CA": {
+      "networks": [
+        {
+          "op": "bell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Bell, Rogers, SaskTel, Telus, Freedom Mobile, Ice Wireless, and Videotron. Tech not stated"
+        },
+        {
+          "op": "rogers",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Bell, Rogers, SaskTel, Telus, Freedom Mobile, Ice Wireless, and Videotron. Tech not stated"
+        },
+        {
+          "op": "sasktel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Bell, Rogers, SaskTel, Telus, Freedom Mobile, Ice Wireless, and Videotron. Tech not stated"
+        },
+        {
+          "op": "telus",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Bell, Rogers, SaskTel, Telus, Freedom Mobile, Ice Wireless, and Videotron. Tech not stated"
+        },
+        {
+          "op": "freedom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Bell, Rogers, SaskTel, Telus, Freedom Mobile, Ice Wireless, and Videotron. Tech not stated"
+        },
+        {
+          "op": "ca-ice",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Bell, Rogers, SaskTel, Telus, Freedom Mobile, Ice Wireless, and Videotron. Tech not stated"
+        },
+        {
+          "op": "videotron",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Bell, Rogers, SaskTel, Telus, Freedom Mobile, Ice Wireless, and Videotron. Tech not stated"
+        }
+      ]
+    },
+    "FR": {
+      "networks": [
+        {
+          "op": "bouygues",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Bouygues Telecom, Free Mobile, Orange, and SFR. Tech not stated"
+        },
+        {
+          "op": "free",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Bouygues Telecom, Free Mobile, Orange, and SFR. Tech not stated"
+        },
+        {
+          "op": "orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Bouygues Telecom, Free Mobile, Orange, and SFR. Tech not stated"
+        },
+        {
+          "op": "sfr",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Bouygues Telecom, Free Mobile, Orange, and SFR. Tech not stated"
+        }
+      ]
+    },
+    "AT": {
+      "networks": [
+        {
+          "op": "drei",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses 3 Austria and A1. Tech not stated"
+        },
+        {
+          "op": "a1",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses 3 Austria and A1. Tech not stated"
+        }
+      ]
+    },
+    "AU": {
+      "networks": [
+        {
+          "op": "optus",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Optus and Telstra. Tech not stated"
+        },
+        {
+          "op": "telstra",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Optus and Telstra. Tech not stated"
+        }
+      ]
+    },
+    "BR": {
+      "networks": [
+        {
+          "op": "tim",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses TIM and Vivo. Tech not stated"
+        },
+        {
+          "op": "vivo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses TIM and Vivo. Tech not stated"
+        }
+      ]
+    },
+    "DE": {
+      "networks": [
+        {
+          "op": "de-o2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses O2 and Vodafone. Tech not stated"
+        },
+        {
+          "op": "de-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses O2 and Vodafone. Tech not stated"
+        }
+      ]
+    },
+    "GB": {
+      "networks": [
+        {
+          "op": "gb-o2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses O2, Vodafone, and Three. Tech not stated"
+        },
+        {
+          "op": "gb-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses O2, Vodafone, and Three. Tech not stated"
+        },
+        {
+          "op": "gb-three",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses O2, Vodafone, and Three. Tech not stated"
+        }
+      ]
+    },
+    "ES": {
+      "networks": [
+        {
+          "op": "es-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Movistar, Orange, and Vodafone. Tech not stated"
+        },
+        {
+          "op": "es-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Movistar, Orange, and Vodafone. Tech not stated"
+        },
+        {
+          "op": "es-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Movistar, Orange, and Vodafone. Tech not stated"
+        }
+      ]
+    },
+    "IT": {
+      "networks": [
+        {
+          "op": "it-iliad",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Iliad, TIM, and WindTre. Tech not stated"
+        },
+        {
+          "op": "it-tim",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Iliad, TIM, and WindTre. Tech not stated"
+        },
+        {
+          "op": "it-windtre",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Iliad, TIM, and WindTre. Tech not stated"
+        }
+      ]
+    },
+    "JP": {
+      "networks": [
+        {
+          "op": "jp-kddi",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses au, Rakuten Mobile, and SoftBank; au is the KDDI network. Tech not stated"
+        },
+        {
+          "op": "jp-rakuten",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses au, Rakuten Mobile, and SoftBank. Tech not stated"
+        },
+        {
+          "op": "jp-softbank",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses au, Rakuten Mobile, and SoftBank. Tech not stated"
+        }
+      ]
+    },
+    "NL": {
+      "networks": [
+        {
+          "op": "nl-kpn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses KPN and Vodafone. Tech not stated"
+        },
+        {
+          "op": "nl-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses KPN and Vodafone. Tech not stated"
+        }
+      ]
+    },
+    "CH": {
+      "networks": [
+        {
+          "op": "ch-salt",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Salt and Sunrise. Tech not stated"
+        },
+        {
+          "op": "ch-sunrise",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Salt and Sunrise. Tech not stated"
+        }
+      ]
+    },
+    "PT": {
+      "networks": [
+        {
+          "op": "pt-meo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses MEO, NOS, and Vodafone. Tech not stated"
+        },
+        {
+          "op": "pt-nos",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses MEO, NOS, and Vodafone. Tech not stated"
+        },
+        {
+          "op": "pt-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses MEO, NOS, and Vodafone. Tech not stated"
+        }
+      ]
+    },
+    "GR": {
+      "networks": [
+        {
+          "op": "gr-nova",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses NOVA. Tech not stated"
+        }
+      ]
+    },
+    "NZ": {
+      "networks": [
+        {
+          "op": "nz-spark",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Spark. Tech not stated"
+        }
+      ]
+    },
+    "CO": {
+      "networks": [
+        {
+          "op": "co-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Movistar and Tigo. Tech not stated"
+        },
+        {
+          "op": "co-tigo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Movistar and Tigo. Tech not stated"
+        }
+      ]
+    },
+    "PE": {
+      "networks": [
+        {
+          "op": "pe-entel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Entel and Integra Technologies Group. Tech not stated"
+        },
+        {
+          "op": "pe-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Entel and Integra Technologies Group. Tech not stated"
+        }
+      ]
+    },
+    "PL": {
+      "networks": [
+        {
+          "op": "pl-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Orange, PLAY, and Plus. Tech not stated"
+        },
+        {
+          "op": "pl-play",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Orange, PLAY, and Plus. Tech not stated"
+        },
+        {
+          "op": "pl-plus",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Saily help center article \"What network providers does Saily use in each country?\" (updated Dec 2026) says Saily uses Orange, PLAY, and Plus. Tech not stated"
+        }
+      ]
+    },
+    "AD": {
+      "networks": [
+        {
+          "op": "ad-som-mobiland",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Andorra Telecom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#andorra (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "AL": {
+      "networks": [
+        {
+          "op": "al-one",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"One\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#albania (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "AM": {
+      "networks": [
+        {
+          "op": "am-viva-armenia",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Viva\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#armenia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "AO": {
+      "networks": [
+        {
+          "op": "ao-africell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Africell\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#angola (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "AR": {
+      "networks": [
+        {
+          "op": "ar-claro",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#argentina (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "ar-movistar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#argentina (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "AW": {
+      "networks": [
+        {
+          "op": "aw-digicel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#aruba (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "AZ": {
+      "networks": [
+        {
+          "op": "az-bakcell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Bakcell\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#azerbaijan (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "BA": {
+      "networks": [
+        {
+          "op": "ba-bh-mobile",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"BH Telecom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#bosnia-and-herzegovina (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "ba-ht-eronet",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"HT Eronet\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#bosnia-and-herzegovina (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "BE": {
+      "networks": [
+        {
+          "op": "be-proximus",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Proximus\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#belgium (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "be-base",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telenet\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#belgium (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "BF": {
+      "networks": [
+        {
+          "op": "bf-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#burkina-faso (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "BG": {
+      "networks": [
+        {
+          "op": "bg-a1-bg",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#bulgaria (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "bg-vivacom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vivacom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#bulgaria (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "BH": {
+      "networks": [
+        {
+          "op": "bh-stc",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"stc\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#bahrain (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "BI": {
+      "networks": [
+        {
+          "op": "bi-lumitel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Lumitel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#burundi (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "BJ": {
+      "networks": [
+        {
+          "op": "bj-mtn",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#benin (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "BN": {
+      "networks": [
+        {
+          "op": "bn-unn",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"UNN\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#brunei (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "BO": {
+      "networks": [
+        {
+          "op": "bo-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#bolivia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "BS": {
+      "networks": [
+        {
+          "op": "bs-aliv",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Aliv\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#bahamas (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "bs-btc",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"BTC\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#bahamas (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "BZ": {
+      "networks": [
+        {
+          "op": "bz-digicell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"DigiCell\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#belize (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "CD": {
+      "networks": [
+        {
+          "op": "cd-africell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Africell\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#democratic-republic-of-the-congo (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "cd-vodacom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodacom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#democratic-republic-of-the-congo (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "CI": {
+      "networks": [
+        {
+          "op": "ci-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#cote-d-ivoire (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "CL": {
+      "networks": [
+        {
+          "op": "cl-entel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Entel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#chile (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "cl-movistar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#chile (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "CM": {
+      "networks": [
+        {
+          "op": "cm-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#cameroon (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "CN": {
+      "networks": [
+        {
+          "op": "cn-china-telecom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"China Telecom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#china (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "cn-china-unicom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"China Unicom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#china (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "CV": {
+      "networks": [
+        {
+          "op": "cv-cvmovel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"CVTelecom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#cape-verde (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "cv-t",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Unitel T+\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#cape-verde (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "CY": {
+      "networks": [
+        {
+          "op": "cy-epic",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Epic\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#cyprus (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge). Provider note: NOTE: Saily Cyprus plans cover southern Cyprus only."
+        },
+        {
+          "op": "cy-primetel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"PrimeTel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#cyprus (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge). Provider note: NOTE: Saily Cyprus plans cover southern Cyprus only."
+        }
+      ]
+    },
+    "CZ": {
+      "networks": [
+        {
+          "op": "cz-o2",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"O2\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#czech-republic (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "cz-vodafone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#czech-republic (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "DK": {
+      "networks": [
+        {
+          "op": "dk-3",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"3 Denmark\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#denmark (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "dk-telia",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Norlys\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#denmark (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "DO": {
+      "networks": [
+        {
+          "op": "do-altice",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Altice\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#dominican-republic (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "do-claro",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#dominican-republic (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "EC": {
+      "networks": [
+        {
+          "op": "ec-movistar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#ecuador (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge). Provider note: The Saily Ecuador plan includes limited coverage in the Galapagos Islands."
+        }
+      ]
+    },
+    "EE": {
+      "networks": [
+        {
+          "op": "ee-tele2",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele2\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#estonia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "ee-telia",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#estonia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "EG": {
+      "networks": [
+        {
+          "op": "eg-e",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Etisalat\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#egypt (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "eg-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#egypt (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "eg-vodafone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#egypt (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "ET": {
+      "networks": [
+        {
+          "op": "et-safari",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Safaricom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#ethiopia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "FI": {
+      "networks": [
+        {
+          "op": "fi-dna",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"DNA\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#finland (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "fi-elisa",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Elisa\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#finland (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "fi-telia",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#finland (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "FJ": {
+      "networks": [
+        {
+          "op": "fj-digicel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#fiji (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge). Provider note: The Saily Fiji plan also covers Nauru."
+        },
+        {
+          "op": "fj-vodafone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#fiji (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge). Provider note: The Saily Fiji plan also covers Nauru."
+        }
+      ]
+    },
+    "FO": {
+      "networks": [
+        {
+          "op": "fo-froya-tele",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Foroya Tele\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#faroe-islands (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "GA": {
+      "networks": [
+        {
+          "op": "ga-libertis",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Gabon Telecom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#gabon (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "ga-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#gabon (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "GE": {
+      "networks": [
+        {
+          "op": "ge-cellfie",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cellfie Mobile\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#georgia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "ge-geocell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Silknet\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#georgia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "GL": {
+      "networks": [
+        {
+          "op": "gl-tusass",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tusass\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#greenland (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "GQ": {
+      "networks": [
+        {
+          "op": "gq-muni",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MUNI\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#equatorial-guinea (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "GT": {
+      "networks": [
+        {
+          "op": "gt-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#guatemala (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "HK": {
+      "networks": [
+        {
+          "op": "hk-1o1o",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"HKT\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#hong-kong (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "HN": {
+      "networks": [
+        {
+          "op": "hn-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#honduras (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "HR": {
+      "networks": [
+        {
+          "op": "hr-a1-hr",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#croatia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "hr-telemach",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telemach\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#croatia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "HU": {
+      "networks": [
+        {
+          "op": "hu-one",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"One\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#hungary (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "hu-yettel-hungary",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Yettel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#hungary (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "ID": {
+      "networks": [
+        {
+          "op": "id-indosat",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Indosat\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#indonesia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "id-xl",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"XL Axiata\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#indonesia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "IE": {
+      "networks": [
+        {
+          "op": "ie-3",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"3 Ireland\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#ireland (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "ie-eir",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"eir\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#ireland (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "IL": {
+      "networks": [
+        {
+          "op": "il-cellcom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cellcom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#israel (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "il-hot-mobile",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Hot Mobile\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#israel (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "il-pelephone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Pelephone\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#israel (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "IS": {
+      "networks": [
+        {
+          "op": "is-nova",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Nova\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#iceland (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "is-siminn",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Siminn\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#iceland (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "JM": {
+      "networks": [
+        {
+          "op": "jm-flow",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"FLOW\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#jamaica (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "JO": {
+      "networks": [
+        {
+          "op": "jo-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#jordan (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "jo-umniah",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Umniah\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#jordan (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "jo-zain-jo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#jordan (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "KE": {
+      "networks": [
+        {
+          "op": "ke-safaricom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Safaricom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#kenya (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "KG": {
+      "networks": [
+        {
+          "op": "kg-beeline",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Beeline\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#kyrgyzstan (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "kg-megacom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mega\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#kyrgyzstan (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "KH": {
+      "networks": [
+        {
+          "op": "kh-cellcard",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cellcard\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#cambodia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "kh-metfone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"metfone\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#cambodia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "KN": {
+      "networks": [
+        {
+          "op": "kn-flow",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"FLOW\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#saint-kitts-and-nevis (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "KR": {
+      "networks": [
+        {
+          "op": "kr-olleh",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"KT\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#south-korea (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "kr-sktelecom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"SK Telecom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#south-korea (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "kr-lg-u",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"LG Uplus\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#south-korea (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "KW": {
+      "networks": [
+        {
+          "op": "kw-stc",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"stc\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#kuwait (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "kw-zain-kw",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#kuwait (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "KY": {
+      "networks": [
+        {
+          "op": "ky-flow",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"FLOW\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#cayman-islands (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "KZ": {
+      "networks": [
+        {
+          "op": "kz-kcell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Kcell\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#kazakhstan (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "kz-tele2-kz",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele2\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#kazakhstan (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "kz-beeline",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Beeline\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#kazakhstan (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "LA": {
+      "networks": [
+        {
+          "op": "la-laotel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Lao Telecom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#laos (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "LB": {
+      "networks": [
+        {
+          "op": "lb-alfa",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Alfa\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#lebanon (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "lb-touch",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Touch\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#lebanon (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "LI": {
+      "networks": [
+        {
+          "op": "li-fl1",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telecom Liechtenstein\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#liechtenstein (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "LK": {
+      "networks": [
+        {
+          "op": "lk-dialog",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Dialog\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#sri-lanka (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "lk-sltmobitel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mobitel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#sri-lanka (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "lk-hutch",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Hutch\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#sri-lanka (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "LT": {
+      "networks": [
+        {
+          "op": "lt-tele2",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele2\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#lithuania (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "lt-telia",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#lithuania (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "LU": {
+      "networks": [
+        {
+          "op": "lu-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#luxembourg (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "lu-post",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"POST\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#luxembourg (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "lu-tango",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tango\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#luxembourg (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "LV": {
+      "networks": [
+        {
+          "op": "lv-lmt",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"LMT\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#latvia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "lv-tele2",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele2\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#latvia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "MA": {
+      "networks": [
+        {
+          "op": "ma-orange-morocco",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#morocco (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "MC": {
+      "networks": [
+        {
+          "op": "mc-monaco-telecom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Monaco Telecom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#monaco (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "MD": {
+      "networks": [
+        {
+          "op": "md-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#moldova (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "md-moldcell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Moldcell\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#moldova (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "ME": {
+      "networks": [
+        {
+          "op": "me-telekom-me",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Crnogorski Telekom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#montenegro (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "me-m-tel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"m:tel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#montenegro (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "me-one",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"One\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#montenegro (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "MG": {
+      "networks": [
+        {
+          "op": "mg-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#madagascar (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "mg-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#madagascar (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "mg-telma",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Yas\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#madagascar (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "MK": {
+      "networks": [
+        {
+          "op": "mk-a1-mk",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#north-macedonia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "MN": {
+      "networks": [
+        {
+          "op": "mn-mobicom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MobiCom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#mongolia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "MO": {
+      "networks": [
+        {
+          "op": "mo-china-telecom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"China Telecom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#macau (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "mo-ctm",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"CTM\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#macau (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "MT": {
+      "networks": [
+        {
+          "op": "mt-epic",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Epic\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#malta (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "mt-melita",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Melita\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#malta (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "MV": {
+      "networks": [
+        {
+          "op": "mv-dhiraagu",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Dhiraagu\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#maldives (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "mv-ooredoo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#maldives (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "MW": {
+      "networks": [
+        {
+          "op": "mw-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#malawi (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "MY": {
+      "networks": [
+        {
+          "op": "my-maxis",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Maxis\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#malaysia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "my-u-mobile",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"U Mobile\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#malaysia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "MZ": {
+      "networks": [
+        {
+          "op": "mz-vodacom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodacom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#mozambique (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "NA": {
+      "networks": [
+        {
+          "op": "na-tn-mobile",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"tn mobile\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#namibia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "NC": {
+      "networks": [
+        {
+          "op": "nc-mobilis",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"OPT\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#new-caledonia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "NG": {
+      "networks": [
+        {
+          "op": "ng-glo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Glo\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#nigeria (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "NI": {
+      "networks": [
+        {
+          "op": "ni-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#nicaragua (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "NO": {
+      "networks": [
+        {
+          "op": "no-telenor",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telenor\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#norway (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "no-telia",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#norway (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "NP": {
+      "networks": [
+        {
+          "op": "np-namaste",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Nepal Telecom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#nepal (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "OM": {
+      "networks": [
+        {
+          "op": "om-omantel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Omantel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#oman (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "om-ooredoo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#oman (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "PA": {
+      "networks": [
+        {
+          "op": "pa-movil",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cable & Wireless\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#panama (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "pa-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#panama (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "PF": {
+      "networks": [
+        {
+          "op": "pf-vini",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Onati\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#french-polynesia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge). Provider note: The Saily French Polynesia plan also covers Tahiti."
+        }
+      ]
+    },
+    "PH": {
+      "networks": [
+        {
+          "op": "ph-globe",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Globe\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#philippines (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "ph-smart",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Smart\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#philippines (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "PS": {
+      "networks": [
+        {
+          "op": "ps-ooredoo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#palestine (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "PY": {
+      "networks": [
+        {
+          "op": "py-claro",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#paraguay (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "py-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#paraguay (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "QA": {
+      "networks": [
+        {
+          "op": "qa-ooredoo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#qatar (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "qa-vodafone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#qatar (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "RO": {
+      "networks": [
+        {
+          "op": "ro-digi-mobil",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digi\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#romania (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "ro-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#romania (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "ro-telekom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telekom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#romania (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "ro-vodafone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#romania (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "RS": {
+      "networks": [
+        {
+          "op": "rs-a1-srb",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#serbia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "RW": {
+      "networks": [
+        {
+          "op": "rw-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#rwanda (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "SA": {
+      "networks": [
+        {
+          "op": "sa-mobily",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mobily\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#saudi-arabia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "sa-al-jawal-stc",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"stc\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#saudi-arabia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "sa-zain-sa",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#saudi-arabia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "SE": {
+      "networks": [
+        {
+          "op": "se-3",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"3 Sweden\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#sweden (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "se-tele2",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele2\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#sweden (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "se-telenor",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telenor\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#sweden (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "se-telia",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#sweden (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "SG": {
+      "networks": [
+        {
+          "op": "sg-singtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Singtel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#singapore (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "sg-m1",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"M1\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#singapore (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "SI": {
+      "networks": [
+        {
+          "op": "si-a1-si",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#slovenia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "si-telemach",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telemach\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#slovenia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "SK": {
+      "networks": [
+        {
+          "op": "sk-o2",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"O2\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#slovakia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "sk-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#slovakia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "SN": {
+      "networks": [
+        {
+          "op": "sn-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#senegal (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "SV": {
+      "networks": [
+        {
+          "op": "sv-digicel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#el-salvador (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "sv-tigo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#el-salvador (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "SZ": {
+      "networks": [
+        {
+          "op": "sz-mtn-eswatini",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#eswatini (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "TD": {
+      "networks": [
+        {
+          "op": "td-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#chad (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "TH": {
+      "networks": [
+        {
+          "op": "th-ais",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"AIS\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#thailand (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "th-truemove-h",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"TrueMove H\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#thailand (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "TN": {
+      "networks": [
+        {
+          "op": "tn-ooredoo",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#tunisia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "tn-orange",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#tunisia (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "TR": {
+      "networks": [
+        {
+          "op": "tr-turk-telekom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Türk Telekom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#turkey (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "tr-turkcell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Turkcell\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#turkey (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "TW": {
+      "networks": [
+        {
+          "op": "tw-chunghwa",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Chunghwa Telecom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#taiwan (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "tw-fareastone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Far EasTone\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#taiwan (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "tw-taiwan-mobile",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Taiwan Mobile\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#taiwan (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "TZ": {
+      "networks": [
+        {
+          "op": "tz-vodacom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodacom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#tanzania (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge). Provider note: The Saily Tanzania plan also covers Zanzibar."
+        }
+      ]
+    },
+    "UA": {
+      "networks": [
+        {
+          "op": "ua-lifecell",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"lifecell\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#ukraine (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "UG": {
+      "networks": [
+        {
+          "op": "ug-airtel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#uganda (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "ug-mtn",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#uganda (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "VC": {
+      "networks": [
+        {
+          "op": "vc-flow",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"FLOW\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#saint-vincent-and-the-grenadines (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "VE": {
+      "networks": [
+        {
+          "op": "ve-digitel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digitel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#venezuela (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "ve-movistar",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#venezuela (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "VG": {
+      "networks": [
+        {
+          "op": "vg-digicel",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#british-virgin-islands (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "vg-flow",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"FLOW\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#british-virgin-islands (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "VN": {
+      "networks": [
+        {
+          "op": "vn-viettel-mobile",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Viettel\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#vietnam (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "vn-vinaphone",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vinaphone\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#vietnam (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    },
+    "ZA": {
+      "networks": [
+        {
+          "op": "za-cell-c",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cell C\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#south-africa (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "za-mtn",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#south-africa (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        },
+        {
+          "op": "za-vodacom",
+          "tech": [
+            "4G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodacom\" on https://support.saily.com/hc/en-us/articles/32694859270044-What-network-providers-does-Saily-use-in-each-country#south-africa (4G; collected 2026-12-21). tech not stated (help article lists networks only; saily.com country pages blocked by Cloudflare challenge)"
+        }
+      ]
+    }
+  }
+}

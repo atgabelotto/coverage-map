@@ -1,0 +1,2827 @@
+{
+  "id": "holafly",
+  "name": "Holafly",
+  "short": "Holafly",
+  "home": null,
+  "verified": "2026-12-21",
+  "source": "https://esim.holafly.com/esim-france/",
+  "note": "Networks come from the \"Networks\" line on each Holafly country eSIM page. Holafly says 5G where available for every country but never per network, so 5G is not confirmed for any single network.",
+  "price": {
+    "text": "$27.50 USD for France, 7 days, unlimited data (data only, hotspot limited)",
+    "url": "https://esim.holafly.com/esim-france/",
+    "checked": "2026-12-19"
+  },
+  "countries": {
+    "US": {
+      "networks": [
+        {
+          "op": "att",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-usa lists \"Networks: AT&T / T-Mobile\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "tmobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-usa lists \"Networks: AT&T / T-Mobile\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "CA": {
+      "networks": [
+        {
+          "op": "bell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-canada lists \"Networks: Bell / Telus\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "telus",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-canada lists \"Networks: Bell / Telus\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "FR": {
+      "networks": [
+        {
+          "op": "orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-france lists \"Networks: Orange France / SFR / Bouygues Télécom / Free Mobile\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "sfr",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-france lists \"Networks: Orange France / SFR / Bouygues Télécom / Free Mobile\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "bouygues",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-france lists \"Networks: Orange France / SFR / Bouygues Télécom / Free Mobile\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "free",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-france lists \"Networks: Orange France / SFR / Bouygues Télécom / Free Mobile\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "AT": {
+      "networks": [
+        {
+          "op": "drei",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-austria lists \"Networks: 3 Austria\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "AU": {
+      "networks": [
+        {
+          "op": "optus",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-australia lists \"Networks: Optus\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "BR": {
+      "networks": [
+        {
+          "op": "claro",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-brazil lists \"Networks: Claro, TIM, Vivo\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "tim",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-brazil lists \"Networks: Claro, TIM, Vivo\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "vivo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-brazil lists \"Networks: Claro, TIM, Vivo\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "MX": {
+      "networks": [
+        {
+          "op": "mx-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-mexico lists \"Networks: Movistar Mexico / Telcel\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "mx-telcel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-mexico lists \"Networks: Movistar Mexico / Telcel\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "DE": {
+      "networks": [
+        {
+          "op": "de-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-germany lists \"Networks: Vodafone Germany / Telefónica Germany GmbH & Co. OHG\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "de-o2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-germany lists \"Networks: Vodafone Germany / Telefónica Germany GmbH & Co. OHG\"; Telefónica Germany runs the O2 network. Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "GB": {
+      "networks": [
+        {
+          "op": "gb-ee",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-united-kingdom lists \"Networks: Orange UK / T-Mobile UK / H3G UK / VirginMediaO2 UK / Vodafone UK\"; Orange UK and T-Mobile UK are the old brands of the EE network. Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "gb-three",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-united-kingdom lists \"Networks: Orange UK / T-Mobile UK / H3G UK / VirginMediaO2 UK / Vodafone UK\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "gb-o2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-united-kingdom lists \"Networks: Orange UK / T-Mobile UK / H3G UK / VirginMediaO2 UK / Vodafone UK\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "gb-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-united-kingdom lists \"Networks: Orange UK / T-Mobile UK / H3G UK / VirginMediaO2 UK / Vodafone UK\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "ES": {
+      "networks": [
+        {
+          "op": "es-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-spain lists \"Networks: Orange / Movistar / Vodafone España / Yoigo\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "es-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-spain lists \"Networks: Orange / Movistar / Vodafone España / Yoigo\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "es-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-spain lists \"Networks: Orange / Movistar / Vodafone España / Yoigo\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "es-yoigo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-spain lists \"Networks: Orange / Movistar / Vodafone España / Yoigo\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "IT": {
+      "networks": [
+        {
+          "op": "it-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-italy lists \"Networks: Vodafone Italy / WINDTRE\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "it-windtre",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-italy lists \"Networks: Vodafone Italy / WINDTRE\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "JP": {
+      "networks": [
+        {
+          "op": "jp-kddi",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-japan lists \"Networks: KDDI / Softbank\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "jp-softbank",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-japan lists \"Networks: KDDI / Softbank\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "NL": {
+      "networks": [
+        {
+          "op": "nl-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-netherlands lists \"Networks: Vodafone Netherlands / KPN Mobile The Netherlands B.V.\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "nl-kpn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-netherlands lists \"Networks: Vodafone Netherlands / KPN Mobile The Netherlands B.V.\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "CH": {
+      "networks": [
+        {
+          "op": "ch-salt",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-switzerland lists \"Networks: SALT MOBILE / Sunrise / Swisscom\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "ch-sunrise",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-switzerland lists \"Networks: SALT MOBILE / Sunrise / Swisscom\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "ch-swisscom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-switzerland lists \"Networks: SALT MOBILE / Sunrise / Swisscom\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "PT": {
+      "networks": [
+        {
+          "op": "pt-meo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-portugal lists \"Networks: MEO / NOS / Vodafone Portugal\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "pt-nos",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-portugal lists \"Networks: MEO / NOS / Vodafone Portugal\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "pt-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-portugal lists \"Networks: MEO / NOS / Vodafone Portugal\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "GR": {
+      "networks": [
+        {
+          "op": "gr-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-greece lists \"Networks: Vodafone Greece / NOVA\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "gr-nova",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-greece lists \"Networks: Vodafone Greece / NOVA\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "NZ": {
+      "networks": [
+        {
+          "op": "nz-spark",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-new-zealand lists \"Networks: Spark\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "CO": {
+      "networks": [
+        {
+          "op": "co-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-colombia lists \"Networks: Telefonica\"; Telefonica is the Movistar network in Colombia. Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "PE": {
+      "networks": [
+        {
+          "op": "pe-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-peru lists \"Networks: Movistar Peru / Claro Peru\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "pe-claro",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-peru lists \"Networks: Movistar Peru / Claro Peru\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "PL": {
+      "networks": [
+        {
+          "op": "pl-plus",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-poland lists \"Networks: Plus / Orange Poland / PLAY\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "pl-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-poland lists \"Networks: Plus / Orange Poland / PLAY\". Page says 5G where available but does not say which network has 5G"
+        },
+        {
+          "op": "pl-play",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Holafly page esim-poland lists \"Networks: Plus / Orange Poland / PLAY\". Page says 5G where available but does not say which network has 5G"
+        }
+      ]
+    },
+    "AD": {
+      "networks": [
+        {
+          "op": "ad-som-mobiland",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Andorra Telecom\" on https://esim.holafly.com/esim-andorra/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "AE": {
+      "networks": [
+        {
+          "op": "ae-du",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"DU\" on https://esim.holafly.com/esim-arab-emirates/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "AL": {
+      "networks": [
+        {
+          "op": "al-one",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"One Albania sh.a\" on https://esim.holafly.com/esim-albania/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network. Page lists 'One Albania sh.a' twice; deduplicated."
+        },
+        {
+          "op": "al-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone Albania\" on https://esim.holafly.com/esim-albania/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network. Page lists 'One Albania sh.a' twice; deduplicated."
+        }
+      ]
+    },
+    "AM": {
+      "networks": [
+        {
+          "op": "am-team",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Team Telecom Armenia\" on https://esim.holafly.com/esim-armenia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "am-viva-armenia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Viva-MTS\" on https://esim.holafly.com/esim-armenia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "AR": {
+      "networks": [
+        {
+          "op": "ar-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telefonica\" on https://esim.holafly.com/esim-argentina/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "AW": {
+      "networks": [
+        {
+          "op": "aw-digicel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel\" on https://esim.holafly.com/esim-aruba/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "AZ": {
+      "networks": [
+        {
+          "op": "az-bakcell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Bakcell Limited Liable Company\" on https://esim.holafly.com/esim-azerbaijan/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "az-azercell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Azercell Telecom LLC\" on https://esim.holafly.com/esim-azerbaijan/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "BA": {
+      "networks": [
+        {
+          "op": "ba-ht-eronet",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"HT Eronet\" on https://esim.holafly.com/esim-bosnia-and-herzegovina/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "ba-bh-mobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"BH Telecom JSC Sarajevo\" on https://esim.holafly.com/esim-bosnia-and-herzegovina/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "BD": {
+      "networks": [
+        {
+          "op": "bd-grameenphone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"GrameenPhone\" on https://esim.holafly.com/esim-bangladesh/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "BE": {
+      "networks": [
+        {
+          "op": "be-base",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telenet Group NV\" on https://esim.holafly.com/esim-belgium/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "be-orange-belgium",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"ORANGE Belgium NV\" on https://esim.holafly.com/esim-belgium/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "be-proximus",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Proximus PLC\" on https://esim.holafly.com/esim-belgium/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "BF": {
+      "networks": [
+        {
+          "op": "bf-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Burkina Faso S.A\" on https://esim.holafly.com/esim-burkina-faso/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "BG": {
+      "networks": [
+        {
+          "op": "bg-a1-bg",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1 Bulgarie\" on https://esim.holafly.com/esim-bulgaria/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "bg-vivacom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"VIVACOM\" on https://esim.holafly.com/esim-bulgaria/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "bg-yettel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telenor Bulgarie\" on https://esim.holafly.com/esim-bulgaria/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "BH": {
+      "networks": [
+        {
+          "op": "bh-stc",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"stc Bahrain\" on https://esim.holafly.com/esim-bahrain/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "BJ": {
+      "networks": [
+        {
+          "op": "bj-mtn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN BENIN\" on https://esim.holafly.com/esim-benin/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "BN": {
+      "networks": [
+        {
+          "op": "bn-unn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"UNN\" on https://esim.holafly.com/esim-brunei/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "BO": {
+      "networks": [
+        {
+          "op": "bo-tigo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo Bolivia\" on https://esim.holafly.com/esim-bolivia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "BS": {
+      "networks": [
+        {
+          "op": "bs-aliv",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Aliv\" on https://esim.holafly.com/esim-bahamas/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "BW": {
+      "networks": [
+        {
+          "op": "bw-mascom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mascom Wireless (Pty) Limited\" on https://esim.holafly.com/esim-botswana/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "bw-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Botswana\" on https://esim.holafly.com/esim-botswana/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "BY": {
+      "networks": [
+        {
+          "op": "by-a1",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"FE Velcom\" on https://esim.holafly.com/esim-belarus/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "by-mts",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTS\" on https://esim.holafly.com/esim-belarus/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "BZ": {
+      "networks": [
+        {
+          "op": "bz-digicell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"DigiCell\" on https://esim.holafly.com/esim-belize/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "CD": {
+      "networks": [
+        {
+          "op": "cd-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel DRC\" on https://esim.holafly.com/esim-democratic-republic-of-congo/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "cd-orange-rdc",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange RDC sarl\" on https://esim.holafly.com/esim-democratic-republic-of-congo/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "CF": {
+      "networks": [
+        {
+          "op": "cf-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Central African Republic\" on https://esim.holafly.com/esim-central-african-republic/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "CG": {
+      "networks": [
+        {
+          "op": "cg-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Warid Congo\" on https://esim.holafly.com/esim-republic-of-congo/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "CI": {
+      "networks": [
+        {
+          "op": "ci-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Côte d'Ivoire\" on https://esim.holafly.com/esim-ivory-coast/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "CL": {
+      "networks": [
+        {
+          "op": "cl-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telefonica\" on https://esim.holafly.com/esim-chile/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "CM": {
+      "networks": [
+        {
+          "op": "cm-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Cameroon\" on https://esim.holafly.com/esim-cameroon/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "CN": {
+      "networks": [
+        {
+          "op": "cn-china-mobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"CMCC\" on https://esim.holafly.com/esim-china/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "CR": {
+      "networks": [
+        {
+          "op": "cr-claro",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro\" on https://esim.holafly.com/esim-costa-rica/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "cr-liberty",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Liberty\" on https://esim.holafly.com/esim-costa-rica/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "CY": {
+      "networks": [
+        {
+          "op": "cy-cytamobile-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cyprus Telecommunications Authority\" on https://esim.holafly.com/esim-cyprus/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "cy-primetel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"PrimeTel PLC\" on https://esim.holafly.com/esim-cyprus/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "CZ": {
+      "networks": [
+        {
+          "op": "cz-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone Czech Republic\" on https://esim.holafly.com/esim-czech-republic/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "cz-o2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"O2 Czech Republic\" on https://esim.holafly.com/esim-czech-republic/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "DK": {
+      "networks": [
+        {
+          "op": "dk-3",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"3 Denmark\" on https://esim.holafly.com/esim-denmark/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "dk-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia Denmark\" on https://esim.holafly.com/esim-denmark/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "DO": {
+      "networks": [
+        {
+          "op": "do-altice",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Altice Dominican Republic\" on https://esim.holafly.com/esim-dominican-republic/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "DZ": {
+      "networks": [
+        {
+          "op": "dz-djezzy",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Djezzy\" on https://esim.holafly.com/esim-algeria/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "dz-ooredoo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo Algérie\" on https://esim.holafly.com/esim-algeria/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "EC": {
+      "networks": [
+        {
+          "op": "ec-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar Ecuador\" on https://esim.holafly.com/esim-ecuador/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "EE": {
+      "networks": [
+        {
+          "op": "ee-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia Eesti\" on https://esim.holafly.com/esim-estonia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "ee-elisa",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Elisa Eesti\" on https://esim.holafly.com/esim-estonia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "EG": {
+      "networks": [
+        {
+          "op": "eg-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange (MobiNil)\" on https://esim.holafly.com/esim-egypt/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "FI": {
+      "networks": [
+        {
+          "op": "fi-dna",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"DNA\" on https://esim.holafly.com/esim-finland/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "fi-elisa",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Elisa Finland\" on https://esim.holafly.com/esim-finland/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "fi-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia Finland\" on https://esim.holafly.com/esim-finland/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "FJ": {
+      "networks": [
+        {
+          "op": "fj-digicel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel\" on https://esim.holafly.com/esim-fiji/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "FO": {
+      "networks": [
+        {
+          "op": "fo-froya-tele",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Faroese Telecom\" on https://esim.holafly.com/esim-faroe-islands/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "GA": {
+      "networks": [
+        {
+          "op": "ga-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel Gabon S.A.\" on https://esim.holafly.com/esim-gabon/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "GE": {
+      "networks": [
+        {
+          "op": "ge-magti",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Magticom Ltd\" on https://esim.holafly.com/esim-georgia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "ge-cellfie",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Beeline Georgia\" on https://esim.holafly.com/esim-georgia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "GH": {
+      "networks": [
+        {
+          "op": "gh-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone Ghana\" on https://esim.holafly.com/esim-ghana/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "GI": {
+      "networks": [
+        {
+          "op": "gi-gibtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Gibtelecom\" on https://esim.holafly.com/esim-gibraltar/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "GL": {
+      "networks": [
+        {
+          "op": "gl-tusass",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele Greenland\" on https://esim.holafly.com/esim-greenland/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "GN": {
+      "networks": [
+        {
+          "op": "gn-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Guinée Conakry\" on https://esim.holafly.com/esim-guinea/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "GT": {
+      "networks": [
+        {
+          "op": "gt-tigo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo Guatemala\" on https://esim.holafly.com/esim-guatemala/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "gt-claro",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telecomunicaciones de Guatemala\" on https://esim.holafly.com/esim-guatemala/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "HN": {
+      "networks": [
+        {
+          "op": "hn-tigo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo Honduras\" on https://esim.holafly.com/esim-honduras/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "hn-claro",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Servicios de Comunicaciones de Honduras S.A. de C.V\" on https://esim.holafly.com/esim-honduras/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "HR": {
+      "networks": [
+        {
+          "op": "hr-telemach",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telemach Croatia\" on https://esim.holafly.com/esim-croatia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "hr-a1-hr",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1 Hrvatska\" on https://esim.holafly.com/esim-croatia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "HU": {
+      "networks": [
+        {
+          "op": "hu-yettel-hungary",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Yettel Hungary\" on https://esim.holafly.com/esim-hungary/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "hu-one",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone Hungary\" on https://esim.holafly.com/esim-hungary/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "ID": {
+      "networks": [
+        {
+          "op": "id-xl",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"XL (Excelcom)\" on https://esim.holafly.com/esim-indonesia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "id-telkomsel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telkomsel\" on https://esim.holafly.com/esim-indonesia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "IE": {
+      "networks": [
+        {
+          "op": "ie-3",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"3 Ireland\" on https://esim.holafly.com/esim-ireland/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "ie-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone Ireland\" on https://esim.holafly.com/esim-ireland/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "IL": {
+      "networks": [
+        {
+          "op": "il-partner",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Partner Communications Company Ltd.\" on https://esim.holafly.com/esim-israel/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "il-pelephone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Pelephone\" on https://esim.holafly.com/esim-israel/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "il-hot-mobile",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Hot Mobile\" on https://esim.holafly.com/esim-israel/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "IR": {
+      "networks": [
+        {
+          "op": "ir-ir-tci-hamrah-e-avval",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MCI\" on https://esim.holafly.com/esim-iran/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "IS": {
+      "networks": [
+        {
+          "op": "is-nova",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Nova\" on https://esim.holafly.com/esim-iceland/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "is-syn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Syn\" on https://esim.holafly.com/esim-iceland/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "JO": {
+      "networks": [
+        {
+          "op": "jo-zain-jo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Zain Jordan\" on https://esim.holafly.com/esim-jordan/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "KE": {
+      "networks": [
+        {
+          "op": "ke-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel Kenya\" on https://esim.holafly.com/esim-kenya/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "KG": {
+      "networks": [
+        {
+          "op": "kg-beeline",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Beeline Kyrgystan\" on https://esim.holafly.com/esim-kyrgyzstan/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "KH": {
+      "networks": [
+        {
+          "op": "kh-metfone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Metfone (VTC)\" on https://esim.holafly.com/esim-cambodia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "KN": {
+      "networks": [
+        {
+          "op": "kn-flow",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"FLOW St Kitts & Nevis\" on https://esim.holafly.com/esim-saint-kitts-and-nevis/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "KR": {
+      "networks": [
+        {
+          "op": "kr-sktelecom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"SK Telecom\" on https://esim.holafly.com/esim-south-korea/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "kr-lg-u",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"LGU+\" on https://esim.holafly.com/esim-south-korea/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "KW": {
+      "networks": [
+        {
+          "op": "kw-ooredoo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo (Wataniya)\" on https://esim.holafly.com/esim-kuwait/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "KY": {
+      "networks": [
+        {
+          "op": "ky-flow",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"FLOW Cayman\" on https://esim.holafly.com/esim-british-cayman-island/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "KZ": {
+      "networks": [
+        {
+          "op": "kz-tele2-kz",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele2 Kazakhstan\" on https://esim.holafly.com/esim-kazakhstan/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "kz-beeline",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Beeline Kazakhstan\" on https://esim.holafly.com/esim-kazakhstan/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "LA": {
+      "networks": [
+        {
+          "op": "la-laotel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"LTC\" on https://esim.holafly.com/esim-laos/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "LC": {
+      "networks": [
+        {
+          "op": "lc-digicel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digicel\" on https://esim.holafly.com/esim-saint-lucia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "LI": {
+      "networks": [
+        {
+          "op": "li-fl1",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telecom Liechtenstein AG\" on https://esim.holafly.com/esim-liechtenstein/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "LK": {
+      "networks": [
+        {
+          "op": "lk-sltmobitel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mobitel (Pvt) Ltd\" on https://esim.holafly.com/esim-sri-lanka/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "lk-dialog",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Dialog Axiata PLC\" on https://esim.holafly.com/esim-sri-lanka/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "lk-hutch",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Hutch Sri Lanka\" on https://esim.holafly.com/esim-sri-lanka/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "LR": {
+      "networks": [
+        {
+          "op": "lr-lonestar-cell-mtn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Lonestar Communications Corporation\" on https://esim.holafly.com/esim-liberia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "LT": {
+      "networks": [
+        {
+          "op": "lt-bite",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Bite Lithuania\" on https://esim.holafly.com/esim-lithuania/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "lt-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia Lietuva\" on https://esim.holafly.com/esim-lithuania/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "LU": {
+      "networks": [
+        {
+          "op": "lu-post",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"POST Luxembourg\" on https://esim.holafly.com/esim-luxembourg/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "lu-tango",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Proximus Luxembourg S.A\" on https://esim.holafly.com/esim-luxembourg/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "lu-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Luxembourg\" on https://esim.holafly.com/esim-luxembourg/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "LV": {
+      "networks": [
+        {
+          "op": "lv-bite",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Bite Latvija\" on https://esim.holafly.com/esim-latvia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "lv-lmt",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Latvijas Mobilais Telefons\" on https://esim.holafly.com/esim-latvia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "MA": {
+      "networks": [
+        {
+          "op": "ma-inwi",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"INWI\" on https://esim.holafly.com/esim-morocco/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "ma-iam",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Maroc Telecom (IAM)\" on https://esim.holafly.com/esim-morocco/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "ma-orange-morocco",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Morocco\" on https://esim.holafly.com/esim-morocco/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "MC": {
+      "networks": [
+        {
+          "op": "mc-monaco-telecom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Monaco Telecom\" on https://esim.holafly.com/esim-monaco/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "MD": {
+      "networks": [
+        {
+          "op": "md-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Moldova\" on https://esim.holafly.com/esim-moldova/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "md-moldtelecom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Moldtelecom S.A.\" on https://esim.holafly.com/esim-moldova/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "md-moldcell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Moldcell S.A\" on https://esim.holafly.com/esim-moldova/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "ME": {
+      "networks": [
+        {
+          "op": "me-m-tel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTEL d.o.o. Podgorica\" on https://esim.holafly.com/esim-montenegro/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "me-one",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"One\" on https://esim.holafly.com/esim-montenegro/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "me-telekom-me",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Crnogorski Telekom a.d. Podgorica\" on https://esim.holafly.com/esim-montenegro/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "MG": {
+      "networks": [
+        {
+          "op": "mg-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel Madagascar\" on https://esim.holafly.com/esim-madagascar/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "MK": {
+      "networks": [
+        {
+          "op": "mk-a1-mk",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1 Makedonija DOOEL Skopje\" on https://esim.holafly.com/esim-north-macedonia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "mk-telekom-mk",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Makedonski Telekom AD - Skopje\" on https://esim.holafly.com/esim-north-macedonia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "ML": {
+      "networks": [
+        {
+          "op": "ml-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Mali SA\" on https://esim.holafly.com/esim-mali/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "MM": {
+      "networks": [
+        {
+          "op": "mm-mpt",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MPT GSM Network\" on https://esim.holafly.com/esim-myanmar/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "mm-mytel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mytel\" on https://esim.holafly.com/esim-myanmar/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "MN": {
+      "networks": [
+        {
+          "op": "mn-mobicom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mobicom Corporation\" on https://esim.holafly.com/esim-mongolia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "MT": {
+      "networks": [
+        {
+          "op": "mt-epic",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"EPIC\" on https://esim.holafly.com/esim-malta/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "mt-go",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Go Mobile\" on https://esim.holafly.com/esim-malta/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "mt-melita",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MELITA\" on https://esim.holafly.com/esim-malta/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "MU": {
+      "networks": [
+        {
+          "op": "mu-my-t",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"my.t\" on https://esim.holafly.com/esim-mauritius/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "MV": {
+      "networks": [
+        {
+          "op": "mv-dhiraagu",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Dhiraagu\" on https://esim.holafly.com/esim-maldives/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "MW": {
+      "networks": [
+        {
+          "op": "mw-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel Malawi\" on https://esim.holafly.com/esim-malawi/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "MY": {
+      "networks": [
+        {
+          "op": "my-celcom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Celcom\" on https://esim.holafly.com/esim-malaysia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "my-digi",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digi\" on https://esim.holafly.com/esim-malaysia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "MZ": {
+      "networks": [
+        {
+          "op": "mz-vodacom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodacom\" on https://esim.holafly.com/esim-mozambique/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "NE": {
+      "networks": [
+        {
+          "op": "ne-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel Niger\" on https://esim.holafly.com/esim-niger/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "NG": {
+      "networks": [
+        {
+          "op": "ng-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel Nigeria\" on https://esim.holafly.com/esim-nigeria/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "ng-mtn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN Nigeria\" on https://esim.holafly.com/esim-nigeria/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "NI": {
+      "networks": [
+        {
+          "op": "ni-tigo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo Nicaragua\" on https://esim.holafly.com/esim-nicaragua/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "NO": {
+      "networks": [
+        {
+          "op": "no-telenor",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telenor Norway\" on https://esim.holafly.com/esim-norway/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "no-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia Norway\" on https://esim.holafly.com/esim-norway/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "NP": {
+      "networks": [
+        {
+          "op": "np-namaste",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Nepal Telecom\" on https://esim.holafly.com/esim-nepal/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "np-ncell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ncell\" on https://esim.holafly.com/esim-nepal/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "OM": {
+      "networks": [
+        {
+          "op": "om-omantel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Omantel\" on https://esim.holafly.com/esim-oman/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "PA": {
+      "networks": [
+        {
+          "op": "pa-tigo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo\" on https://esim.holafly.com/esim-panama/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "PH": {
+      "networks": [
+        {
+          "op": "ph-globe",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Globe\" on https://esim.holafly.com/esim-philippines/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "PK": {
+      "networks": [
+        {
+          "op": "pk-zong",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"CMPak\" on https://esim.holafly.com/esim-pakistan/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "PR": {
+      "networks": [
+        {
+          "op": "pr-claro-puerto-rico",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro Puerto Rico\" on https://esim.holafly.com/esim-puerto-rico/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "PS": {
+      "networks": [
+        {
+          "op": "ps-ooredoo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo Palestine (Ex‐Watanya)\" on https://esim.holafly.com/esim-palestine/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network. Network names were run together on the page without a separator; split into two operators."
+        },
+        {
+          "op": "ps-jawwal",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Palestine Telecommunications Co. P.L.C (Jawwal)\" on https://esim.holafly.com/esim-palestine/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network. Network names were run together on the page without a separator; split into two operators."
+        }
+      ]
+    },
+    "PY": {
+      "networks": [
+        {
+          "op": "py-claro",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro Paraguay\" on https://esim.holafly.com/esim-paraguay/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "py-tigo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo Paraguay\" on https://esim.holafly.com/esim-paraguay/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "QA": {
+      "networks": [
+        {
+          "op": "qa-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://esim.holafly.com/esim-qatar/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "RO": {
+      "networks": [
+        {
+          "op": "ro-digi-mobil",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Digi Romania\" on https://esim.holafly.com/esim-romania/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "ro-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone Romania\" on https://esim.holafly.com/esim-romania/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "ro-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Romania\" on https://esim.holafly.com/esim-romania/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "RS": {
+      "networks": [
+        {
+          "op": "rs-a1-srb",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1 Serbia\" on https://esim.holafly.com/esim-serbia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "rs-yettel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Yettel Serbia\" on https://esim.holafly.com/esim-serbia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "rs-mt-s",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telekom Srbija a.d.\" on https://esim.holafly.com/esim-serbia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "RU": {
+      "networks": [
+        {
+          "op": "ru-mts",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTS\" on https://esim.holafly.com/esim-russia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "RW": {
+      "networks": [
+        {
+          "op": "rw-mtn-rwanda",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://esim.holafly.com/esim-rwanda/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "SA": {
+      "networks": [
+        {
+          "op": "sa-mobily",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Mobily (Etihad Etisalat)\" on https://esim.holafly.com/esim-saudi-arabia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "SD": {
+      "networks": [
+        {
+          "op": "sd-mtn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN\" on https://esim.holafly.com/esim-sudan/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "SE": {
+      "networks": [
+        {
+          "op": "se-tele2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tele2 Sweden\" on https://esim.holafly.com/esim-sweden/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "se-telia",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telia Sweden\" on https://esim.holafly.com/esim-sweden/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "se-telenor",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telenor Sweden\" on https://esim.holafly.com/esim-sweden/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "SG": {
+      "networks": [
+        {
+          "op": "sg-singtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Singtel\" on https://esim.holafly.com/esim-singapore/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "SI": {
+      "networks": [
+        {
+          "op": "si-a1-si",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"A1 Slovenija\" on https://esim.holafly.com/esim-slovenia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "si-mobitel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telekom Slovenije\" on https://esim.holafly.com/esim-slovenia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "si-telemach",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telemach\" on https://esim.holafly.com/esim-slovenia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "SK": {
+      "networks": [
+        {
+          "op": "sk-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Slovakia\" on https://esim.holafly.com/esim-slovakia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "sk-o2",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"O2 Slovakia\" on https://esim.holafly.com/esim-slovakia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "SN": {
+      "networks": [
+        {
+          "op": "sn-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Senegal\" on https://esim.holafly.com/esim-senegal/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "SV": {
+      "networks": [
+        {
+          "op": "sv-tigo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Tigo El Salvador\" on https://esim.holafly.com/esim-el-salvador/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "sv-claro",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"CTE Telecom Personal\" on https://esim.holafly.com/esim-el-salvador/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "sv-movistar",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Movistar El Salvador\" on https://esim.holafly.com/esim-el-salvador/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "TD": {
+      "networks": [
+        {
+          "op": "td-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel Chad\" on https://esim.holafly.com/esim-chad/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "TH": {
+      "networks": [
+        {
+          "op": "th-truemove-h",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"True\" on https://esim.holafly.com/esim-thailand/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "TN": {
+      "networks": [
+        {
+          "op": "tn-orange",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Orange Tunisia\" on https://esim.holafly.com/esim-tunisia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "tn-ooredoo",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Ooredoo Tunisia\" on https://esim.holafly.com/esim-tunisia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "TR": {
+      "networks": [
+        {
+          "op": "tr-turkcell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Turkcell Iletisim Hizmetleri A.S.\" on https://esim.holafly.com/esim-turkey/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "tr-turk-telekom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"TT Mobil Iletisim Hizmetleri A.S.\" on https://esim.holafly.com/esim-turkey/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "TZ": {
+      "networks": [
+        {
+          "op": "tz-vodacom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodacom\" on https://esim.holafly.com/esim-tanzania/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "UA": {
+      "networks": [
+        {
+          "op": "ua-lifecell",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Lifecell\" on https://esim.holafly.com/esim-ukraine/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "ua-vodafone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodafone\" on https://esim.holafly.com/esim-ukraine/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "UG": {
+      "networks": [
+        {
+          "op": "ug-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel Uganda\" on https://esim.holafly.com/esim-uganda/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "ug-mtn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN Uganda Ltd\" on https://esim.holafly.com/esim-uganda/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "UY": {
+      "networks": [
+        {
+          "op": "uy-claro",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Claro Uruguay\" on https://esim.holafly.com/esim-uruguay/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "uy-antel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Antel\" on https://esim.holafly.com/esim-uruguay/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "UZ": {
+      "networks": [
+        {
+          "op": "uz-beeline",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Beeline Uzbekistan\" on https://esim.holafly.com/esim-uzbekistan/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "VC": {
+      "networks": [
+        {
+          "op": "vc-flow",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"FLOW St. Vincent & the Grenadines\" on https://esim.holafly.com/esim-saint-vicent-and-the-granadines/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "VG": {
+      "networks": [
+        {
+          "op": "vg-flow",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Flow British Virgin Islands\" on https://esim.holafly.com/esim-british-virgin-island/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "VN": {
+      "networks": [
+        {
+          "op": "vn-vinaphone",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"GPC Vinaphone (VNPT)\" on https://esim.holafly.com/esim-vietnam/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to the listed network."
+        }
+      ]
+    },
+    "XK": {
+      "networks": [
+        {
+          "op": "xk-ipko",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"IPKO Telecommunications LLC\" on https://esim.holafly.com/esim-kosovo/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "YE": {
+      "networks": [
+        {
+          "op": "ye-sabafon",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Sabafon\" on https://esim.holafly.com/esim-yemen/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "ye-you",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"You Telecom\" on https://esim.holafly.com/esim-yemen/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "ZA": {
+      "networks": [
+        {
+          "op": "za-cell-c",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Cell C (Pty) Ltd\" on https://esim.holafly.com/esim-south-africa/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "za-mtn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN South Africa\" on https://esim.holafly.com/esim-south-africa/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "za-telkom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Telkom SA Ltd\" on https://esim.holafly.com/esim-south-africa/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "za-vodacom",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Vodacom\" on https://esim.holafly.com/esim-south-africa/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    },
+    "ZM": {
+      "networks": [
+        {
+          "op": "zm-mtn",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"MTN Zambia\" on https://esim.holafly.com/esim-zambia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        },
+        {
+          "op": "zm-airtel",
+          "tech": [
+            "4G",
+            "5G"
+          ],
+          "status": "confirmed",
+          "why": "Listed as \"Airtel Zambia\" on https://esim.holafly.com/esim-zambia/ (4G and 5G; collected 2026-12-21). Speed text says '5G networks where available, as well as 4G and LTE' (same template on every Holafly country page); it does not say which network carries 5G, so 4G+5G is given to every listed network."
+        }
+      ]
+    }
+  }
+}
