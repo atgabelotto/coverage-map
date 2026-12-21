@@ -1,0 +1,8 @@
+data/
+build/
+out/
+web/data/meta.json
+web/data/*.pmtiles
+__pycache__/
+.DS_Store
+.venv/
