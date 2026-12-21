@@ -10,7 +10,7 @@ S.headers["User-Agent"] = UA
 
 
 def req(method, url, tries=4, **kw):
-    kw.setdefault("timeout", 90)
+    kw["timeout"] = (15, kw.get("timeout", 90))   # give up quickly on a server that does not answer at all
     for i in range(tries):
         try:
             r = S.request(method, url, **kw)
@@ -20,8 +20,8 @@ def req(method, url, tries=4, **kw):
             if "charset" not in r.headers.get("Content-Type", "").lower():
                 r.encoding = "utf-8"   # requests would otherwise assume Latin-1
             return r
-        except (requests.ConnectionError, requests.Timeout):
-            if i == tries - 1:
+        except (requests.ConnectionError, requests.Timeout) as e:
+            if i == tries - 1 or (isinstance(e, requests.ConnectTimeout) and i >= 1):
                 raise
             time.sleep(5 * (i + 1))
 
