@@ -1,38 +1,14 @@
 {
  "checked": "2026-12-21",
  "updated": [
-  "US: FCC Broadband Data Collection, June 2026 (via Esri Living Atlas H3 copy)",
-  "FR: ARCEP Mon Réseau Mobile, Q3 2026 theoretical coverage",
-  "AT: Breitbandatlas (BMWKMS / RTR), Q2 2026 mobile availability, CC BY 3.0 AT",
-  "AU: ACCC Mobile Infrastructure Report data release 2026, CC BY 2.5 AU",
-  "BR: Anatel Dados Abertos, areas cobertas (Oct 2026), CC BY",
-  "PE: OSIPTEL, listado de centros poblados con cobertura móvil 2026-II",
-  "PL: UKE register of base station permits (bip.uke.gov.pl)",
-  "DE: Bundesnetzagentur Mobilfunk-Monitoring, June 2026 (dl-de/by-2-0, © Bundesnetzagentur), with OpenCelliD cell towers (CC BY-SA 4.0)",
-  "IT: AGCOM Broadband Map, mobile coverage published Jan 2026 (CC BY 4.0), with OpenCelliD cell towers (CC BY-SA 4.0)",
+  "OpenCelliD towers: 175 countries",
   "Starlink availability: 173 countries",
   "airalo: list checked, 0 countries changed",
+  "bell-roam-better: list checked, 0 countries changed",
   "holafly: list checked, 0 countries changed",
   "ubigi: list checked, 0 countries changed"
  ],
- "problems": {
-  "CA": {
-   "what": "could not check for new data: ConnectTimeout: HTTPSConnectionPool(host='ised-isde.canada.ca', port=443): Max retries exceeded with url: /app/scr/sittibc/web/api/openData/Map_Data_CSV.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='ised-isde.canada.ca', port=443) at 0x7f5a10e46c60>, 'Connection to ised-isde.canada.ca ti",
-   "runs": 1
-  },
-  "PT": {
-   "what": "could not check for new data: ConnectTimeout: HTTPSConnectionPool(host='dados.gov.pt', port=443): Max retries exceeded with url: /api/1/datasets/cobertura-da-rede-movel-de-comunicacoes-eletronicas/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dados.gov.pt', port=443) at 0x7f5a10bc4e60>, 'Connection to dados.gov.pt timed",
-   "runs": 1
-  },
-  "OpenCelliD": {
-   "what": "no key: add the OPENCELLID_KEY secret",
-   "runs": 1
-  },
-  "bell-roam-better": {
-   "what": "ConnectTimeout: HTTPSConnectionPool(host='bellroaming.korem.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='bellroaming.korem.com', port=443) at 0x7f59ffe67d70>, 'Connection to bellroaming.korem.com timed out. (connect timeout=90)'))",
-   "runs": 1
-  }
- },
+ "problems": {},
  "refused": [],
  "sources": {
   "BR": "20261010-3711277849",
